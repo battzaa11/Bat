@@ -1,0 +1,106 @@
+:root {
+  color-scheme: dark;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #0b0d12;
+  color: #e6e6e6;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  overscroll-behavior: none;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.login-screen {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+#login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: min(320px, 90vw);
+}
+
+#login-form h1 {
+  font-size: 20px;
+  margin: 0 0 8px;
+  text-align: center;
+  font-weight: 600;
+}
+
+#login-form input {
+  background: #161a22;
+  border: 1px solid #2a3140;
+  border-radius: 8px;
+  color: #e6e6e6;
+  padding: 12px;
+  font-size: 16px;
+}
+
+#login-form button {
+  background: #3b82f6;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.error {
+  color: #f87171;
+  min-height: 1.2em;
+  font-size: 13px;
+  text-align: center;
+  margin: 0;
+}
+
+#term-wrap {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+#terminal {
+  flex: 1;
+  min-height: 0;
+  padding: 4px;
+  box-sizing: border-box;
+}
+
+#keybar {
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+  padding: 6px 6px calc(6px + env(safe-area-inset-bottom));
+  background: #12151c;
+  border-top: 1px solid #232733;
+  -webkit-overflow-scrolling: touch;
+}
+
+#keybar button {
+  flex: 0 0 auto;
+  background: #1c212c;
+  border: 1px solid #2a3140;
+  color: #e6e6e6;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 13px;
+  font-family: Menlo, Consolas, monospace;
+}
+
+#keybar button.active {
+  background: #3b82f6;
+  border-color: #3b82f6;
+}

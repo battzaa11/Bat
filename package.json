@@ -1,0 +1,23 @@
+{
+  "name": "bat-terminal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Self-hosted, PWA-installable browser terminal for running Claude Code from iPad Safari",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "gen-token": "node scripts/gen-token.js"
+  },
+  "dependencies": {
+    "@xterm/addon-fit": "^0.11.0",
+    "@xterm/addon-web-links": "^0.12.0",
+    "@xterm/xterm": "^6.0.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "node-pty": "^1.0.0",
+    "ws": "^8.17.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

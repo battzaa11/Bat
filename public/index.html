@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="theme-color" content="#0b0d12" />
+<title>Bat Terminal</title>
+<link rel="manifest" href="/manifest.json" />
+<link rel="stylesheet" href="/vendor/xterm/css/xterm.css" />
+<link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div id="login" class="login-screen">
+    <form id="login-form">
+      <h1>Bat Terminal</h1>
+      <input
+        id="token-input"
+        type="password"
+        placeholder="Access token"
+        autocomplete="off"
+        autocapitalize="off"
+        autocorrect="off"
+        spellcheck="false"
+      />
+      <button type="submit">Connect</button>
+      <p id="login-error" class="error"></p>
+    </form>
+  </div>
+
+  <div id="term-wrap" class="hidden">
+    <div id="terminal"></div>
+    <div id="keybar">
+      <button data-key="Escape">esc</button>
+      <button data-key="Tab">tab</button>
+      <button data-toggle="ctrl">ctrl</button>
+      <button data-toggle="alt">alt</button>
+      <button data-key="ArrowUp">&uarr;</button>
+      <button data-key="ArrowDown">&darr;</button>
+      <button data-key="ArrowLeft">&larr;</button>
+      <button data-key="ArrowRight">&rarr;</button>
+      <button data-key="Home">home</button>
+      <button data-key="End">end</button>
+      <button data-key="PageUp">pgup</button>
+      <button data-key="PageDown">pgdn</button>
+      <button data-key="/">/</button>
+      <button data-key="-">-</button>
+      <button data-key="|">|</button>
+      <button data-key="~">~</button>
+    </div>
+  </div>
+
+  <script src="/vendor/xterm/lib/xterm.js"></script>
+  <script src="/vendor/xterm-addon-fit/lib/addon-fit.js"></script>
+  <script src="/vendor/xterm-addon-web-links/lib/addon-web-links.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
