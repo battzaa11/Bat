@@ -32,24 +32,79 @@ npm start
 
 By default it listens on `http://localhost:3000`.
 
-## Exposing it to your iPad
+## Exposing it to your iPad with Tailscale
 
 **Do not expose this directly to the public internet over plain HTTP.**
 Anyone with the token gets a full shell on the host — treat the token like an
-SSH password, and always serve it over TLS (`https://` / `wss://`).
+SSH password. Tailscale solves this by keeping traffic entirely on your
+private tailnet (a VPN mesh between your own devices) instead of the public
+internet, and can also hand you a real `https://` URL for free.
 
-Recommended options, easiest first:
+You need Tailscale installed and signed in on **two** devices: the host
+running `npm start`, and your iPad.
 
-- **Tailscale** (recommended): install Tailscale on the host and on the
-  iPad, then open `http://<host>.<your-tailnet>.ts.net:3000` from Safari.
-  Traffic stays on your private tailnet — no public exposure, and you can
-  skip TLS setup since it's not internet-facing. Enable Tailscale Serve/HTTPS
-  if you want a real `https://` URL.
+### 1. Install Tailscale on the host
+
+- **macOS**: `brew install --cask tailscale` (or the App Store app), then
+  open it and sign in. Or the CLI-only route:
+  ```bash
+  curl -fsSL https://tailscale.com/install.sh | sh
+  ```
+- **Linux**:
+  ```bash
+  curl -fsSL https://tailscale.com/install.sh | sh
+  sudo tailscale up
+  ```
+  Follow the printed login URL to authenticate.
+
+Verify it's connected:
+
+```bash
+tailscale status
+```
+
+### 2. Start Bat Terminal, then expose it over HTTPS
+
+```bash
+npm start                 # in one terminal, leave it running
+npm run serve:tailscale   # in another terminal, on the same host
+```
+
+The second command runs `tailscale serve --bg <port>` for you (reading
+`PORT` from `.env`, defaulting to 3000) and prints your tailnet's HTTPS URL,
+something like:
+
+```
+https://your-host-name.your-tailnet.ts.net/
+```
+
+That URL is only reachable from devices on your tailnet — nothing is public.
+Tailscale also terminates TLS for you, so the WebSocket automatically
+upgrades to `wss://` correctly.
+
+To stop exposing it later: `tailscale serve --https=443 off`.
+
+### 3. Install Tailscale on the iPad
+
+Install **Tailscale** from the App Store, sign in with the same account used
+on the host, and make sure it shows Connected.
+
+### 4. Connect from Safari
+
+Open the `https://your-host-name.your-tailnet.ts.net/` URL from step 2 in
+Safari on the iPad — see "Using it on iPad" below for entering the token and
+installing it as a home-screen app.
+
+### Alternatives to Tailscale
+
+If Tailscale doesn't fit (e.g. you want a link you can share without
+installing anything on the other device), two other options:
+
 - **Cloudflare Tunnel**: `cloudflared tunnel --url http://localhost:3000`
-  gives you a public HTTPS URL with TLS handled for you. Fine for solo use;
-  add Cloudflare Access in front of it if you want a second auth layer.
+  gives a public HTTPS URL with TLS handled for you. Add Cloudflare Access
+  in front if you want a second auth layer beyond the token.
 - **Reverse proxy with TLS** (Caddy, nginx): point a domain at the host and
-  let Caddy get you a Let's Encrypt cert automatically, proxying to
+  let Caddy fetch a Let's Encrypt cert automatically, proxying to
   `localhost:3000` (make sure WebSocket upgrade headers are passed through).
 
 ## Using it on iPad
