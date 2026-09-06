@@ -1,13 +1,13 @@
-name: Deploy Quest Tracker to GitHub Pages
+name: Deploy Reading Tracker to GitHub Pages
 
 on:
   push:
     branches:
-      - main
       - claude/ipad-terminal-alternative-m5su51
+      - claude/reading-tracker-app-r8ejmt
     paths:
-      - 'quest-tracker/**'
-      - '.github/workflows/deploy-quest-tracker.yml'
+      - 'reading-tracker/**'
+      - '.github/workflows/deploy-reading-tracker.yml'
   workflow_dispatch: {}
 
 permissions:
@@ -29,21 +29,21 @@ jobs:
         with:
           node-version: 20
           cache: npm
-          cache-dependency-path: quest-tracker/package-lock.json
+          cache-dependency-path: reading-tracker/package-lock.json
 
       - name: Install dependencies
-        working-directory: quest-tracker
+        working-directory: reading-tracker
         run: npm ci
 
       - name: Build
-        working-directory: quest-tracker
+        working-directory: reading-tracker
         run: npm run build
 
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: quest-tracker/dist
+          path: reading-tracker/dist
 
   deploy:
     needs: build
