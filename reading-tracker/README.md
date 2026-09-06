@@ -20,6 +20,22 @@ Then open the printed `http://localhost:5173` URL. `npm run build` produces
 a static `dist/` bundle you can host anywhere (Netlify, Vercel, GitHub
 Pages, or just serve it with any static file server).
 
+## Deploying to Netlify
+
+`netlify.toml` in this folder already has the build settings. This repo
+holds multiple apps, so when connecting it on Netlify:
+
+1. [app.netlify.com](https://app.netlify.com) → **Add new site** → **Import
+   an existing project** → GitHub → authorize Netlify for this repo
+   (`battzaa11/Bat`) if prompted.
+2. Pick the `battzaa11/Bat` repo and branch.
+3. Set **Base directory** to `reading-tracker` — Netlify will pick up
+   `netlify.toml`'s build command (`npm run build`) and publish directory
+   (`dist`) from there automatically.
+4. Deploy. You'll get a live `https://<random-name>.netlify.app` URL (free
+   to rename in Site settings), and it auto-redeploys on every future push
+   to this branch.
+
 ## Testing
 
 `tests/smoke.spec.js` is an end-to-end Playwright test covering the full
