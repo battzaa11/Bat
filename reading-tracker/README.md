@@ -1,0 +1,59 @@
+# Commonplace — a reading tracker
+
+A reading tracker built around Ryan Holiday's own reading system: read
+several books at once, capture the best passages/ideas from each one onto
+tagged "commonplace cards" (his index-card catalog), keep a running log of
+everything finished, and flag favorites to revisit later.
+
+Pure frontend — React + Vite + Tailwind CSS, persisted entirely in the
+browser's `localStorage`. No backend, no account, no network calls, no
+external book-lookup API (you type in title/author/pages yourself).
+
+## Running it
+
+```bash
+npm install
+npm run dev
+```
+
+Then open the printed `http://localhost:5173` URL. `npm run build` produces
+a static `dist/` bundle you can host anywhere (Netlify, Vercel, GitHub
+Pages, or just serve it with any static file server).
+
+## How it works
+
+- **Shelf** — books you're currently reading and books you want to read
+  next. Tap a book to open its detail view: change its status, mark it
+  finished (rating + a one-line take), toggle it as a favorite, and log a
+  reread pass once it's finished.
+- **Cards** — the commonplace box. Every passage or idea you've captured
+  from a book, tagged with one or more themes (Ego, Discipline, Death,
+  Stoicism, ...). Browse by theme, by source book, or search the text.
+- **Log** — every finished book, grouped by year, with a per-year count,
+  total pages, and average rating — like the annual reading list Ryan
+  Holiday publishes. Favorites that haven't been reread in a while surface
+  at the top under "Due for a Reread".
+
+### Reread-due threshold
+
+A favorite book is flagged as due for a reread once it's been more than
+`REREAD_DUE_MONTHS` (default 12) since it was finished or last reread.
+Tune this in `src/constants.js`.
+
+All state lives under the `reading-tracker-state-v1` key in `localStorage`
+— clearing site data resets it.
+
+## Project layout
+
+```
+src/
+  constants.js           Storage key, status labels, suggested themes, reread threshold
+  context/                Reducer + provider driving all library state
+  utils/                  Date helpers, localStorage helpers, yearly/reread stats
+  components/
+    layout/                 Sticky header, bottom tab nav
+    common/                  Shared UI: index-card surface, buttons, modals, tags, stars
+    shelf/                   Currently-reading/want-to-read lists, add form, book detail
+    cards/                   Commonplace card catalog, add/edit form, theme filter
+    log/                     Yearly reading log + reread-due list
+```
