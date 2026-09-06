@@ -20,6 +20,25 @@ Then open the printed `http://localhost:5173` URL. `npm run build` produces
 a static `dist/` bundle you can host anywhere (Netlify, Vercel, GitHub
 Pages, or just serve it with any static file server).
 
+## Testing
+
+`tests/smoke.spec.js` is an end-to-end Playwright test covering the full
+flow: add a book, capture a themed commonplace card, mark it finished with a
+rating and one-line take, confirm it's browsable by theme and by book in the
+Card Catalog, confirm it shows up in the yearly Reading Log, and confirm a
+backdated favorite surfaces under "Due for a Reread".
+
+```bash
+npm test
+```
+
+This starts its own dev server automatically (see `playwright.config.js`).
+If Playwright hasn't downloaded a browser yet, run `npx playwright install
+chromium` first — or, if Chromium is already installed elsewhere on the
+machine, point at it with
+`PLAYWRIGHT_CHROMIUM_EXECUTABLE=/path/to/chrome npm test` instead of
+downloading a second copy.
+
 ## How it works
 
 - **Shelf** — books you're currently reading and books you want to read
