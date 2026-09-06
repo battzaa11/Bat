@@ -3,7 +3,7 @@ name: Deploy Reading Tracker to GitHub Pages
 on:
   push:
     branches:
-      - main
+      - claude/ipad-terminal-alternative-m5su51
       - claude/reading-tracker-app-r8ejmt
     paths:
       - 'reading-tracker/**'
