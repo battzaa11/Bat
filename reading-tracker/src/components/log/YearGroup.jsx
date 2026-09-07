@@ -21,7 +21,7 @@ export default function YearGroup({ yearStat, onSelectBook }) {
             <div className="flex items-center justify-between gap-2">
               <div className="min-w-0">
                 <p className="truncate font-display text-sm font-semibold text-ink-900">
-                  {b.title} {b.isFavorite && <span title="Favorite">★</span>}
+                  {b.title} {b.isFavorite && <span className="text-amber-500" title="Favorite">★</span>}
                 </p>
                 <p className="truncate text-xs text-sepia-500">
                   {formatDisplayDate(b.dateFinished)}

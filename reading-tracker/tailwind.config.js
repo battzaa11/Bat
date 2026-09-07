@@ -5,34 +5,34 @@ export default {
     extend: {
       colors: {
         paper: {
-          DEFAULT: '#f2e9d8',
-          50: '#fdfbf5',
-          100: '#f8f1e2',
-          300: '#f2e9d8',
-          500: '#e6d7b8',
-          700: '#c7b088',
+          DEFAULT: '#f9fafb',
+          50: '#ffffff',
+          100: '#f9fafb',
+          300: '#f3f4f6',
+          500: '#e5e7eb',
+          700: '#d1d5db',
         },
         ink: {
-          DEFAULT: '#241c14',
-          900: '#1a140e',
-          700: '#3a2e21',
-          500: '#5c4c3a',
+          DEFAULT: '#111827',
+          900: '#111827',
+          700: '#374151',
+          500: '#6b7280',
         },
         sepia: {
-          DEFAULT: '#8a6f4e',
-          300: '#b39a76',
-          500: '#8a6f4e',
-          700: '#5e4a32',
+          DEFAULT: '#6b7280',
+          300: '#9ca3af',
+          500: '#6b7280',
+          700: '#4b5563',
         },
         rule: {
-          DEFAULT: '#a13d34',
-          500: '#a13d34',
-          700: '#7c2e27',
+          DEFAULT: '#059669',
+          500: '#059669',
+          700: '#047857',
         },
       },
       fontFamily: {
-        display: ['"Playfair Display"', 'ui-serif', 'Georgia', 'serif'],
-        body: ['"Source Serif 4"', 'ui-serif', 'Georgia', 'serif'],
+        display: ['"Inter"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        body: ['"Inter"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
       },
       keyframes: {
         popIn: {

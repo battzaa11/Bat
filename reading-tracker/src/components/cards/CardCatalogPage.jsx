@@ -38,13 +38,13 @@ export default function CardCatalogPage({ onSelectBook }) {
         value={query}
         onChange={(e) => setQuery(e.target.value)}
         placeholder="Search cards…"
-        className="w-full rounded-sm border border-sepia-700/30 bg-paper-50 px-3 py-2 text-sm text-ink-900"
+        className="w-full rounded-xl border border-sepia-700/30 bg-paper-50 px-3 py-2 text-sm text-ink-900 focus:outline-none focus:ring-2 focus:ring-rule/30 focus:border-rule"
       />
 
       <select
         value={bookFilter}
         onChange={(e) => setBookFilter(e.target.value)}
-        className="w-full rounded-sm border border-sepia-700/30 bg-paper-50 px-3 py-2 text-sm text-ink-900"
+        className="w-full rounded-xl border border-sepia-700/30 bg-paper-50 px-3 py-2 text-sm text-ink-900 focus:outline-none focus:ring-2 focus:ring-rule/30 focus:border-rule"
       >
         <option value="">All books</option>
         {state.books.map((b) => (

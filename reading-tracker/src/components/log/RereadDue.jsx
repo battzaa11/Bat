@@ -4,7 +4,7 @@ export default function RereadDue({ books, onSelectBook }) {
   if (books.length === 0) return null;
   return (
     <section>
-      <h2 className="mb-2 font-display text-xs font-bold uppercase tracking-widest text-rule">Due for a Reread</h2>
+      <h2 className="mb-2 font-display text-xs font-bold uppercase tracking-widest text-amber-600">Due for a Reread</h2>
       <div className="space-y-2">
         {books.map((b) => (
           <Card

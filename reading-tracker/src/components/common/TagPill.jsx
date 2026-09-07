@@ -4,8 +4,8 @@ export default function TagPill({ label, active = false, onClick, removable = fa
     <Tag
       type={onClick ? 'button' : undefined}
       onClick={onClick}
-      className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-xs font-medium ${
-        active ? 'border-rule bg-rule/10 text-rule' : 'border-sepia-700/40 text-sepia-700'
+      className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-medium ${
+        active ? 'border-rule bg-rule/10 text-rule-700' : 'border-sepia-700/30 text-sepia-700'
       }`}
     >
       {label}

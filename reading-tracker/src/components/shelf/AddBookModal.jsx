@@ -38,7 +38,7 @@ export default function AddBookModal({ open, onClose }) {
               autoFocus
               value={title}
               onChange={(e) => setTitle(e.target.value)}
-              className="w-full rounded-sm border border-sepia-700/30 bg-paper-50 px-3 py-2 text-sm text-ink-900"
+              className="w-full rounded-xl border border-sepia-700/30 bg-paper-50 px-3 py-2 text-sm text-ink-900 focus:outline-none focus:ring-2 focus:ring-rule/30 focus:border-rule"
               required
             />
           </div>
@@ -47,7 +47,7 @@ export default function AddBookModal({ open, onClose }) {
             <input
               value={author}
               onChange={(e) => setAuthor(e.target.value)}
-              className="w-full rounded-sm border border-sepia-700/30 bg-paper-50 px-3 py-2 text-sm text-ink-900"
+              className="w-full rounded-xl border border-sepia-700/30 bg-paper-50 px-3 py-2 text-sm text-ink-900 focus:outline-none focus:ring-2 focus:ring-rule/30 focus:border-rule"
             />
           </div>
           <div className="flex gap-3">
@@ -58,7 +58,7 @@ export default function AddBookModal({ open, onClose }) {
                 min="0"
                 value={pages}
                 onChange={(e) => setPages(e.target.value)}
-                className="w-full rounded-sm border border-sepia-700/30 bg-paper-50 px-3 py-2 text-sm text-ink-900"
+                className="w-full rounded-xl border border-sepia-700/30 bg-paper-50 px-3 py-2 text-sm text-ink-900 focus:outline-none focus:ring-2 focus:ring-rule/30 focus:border-rule"
               />
             </div>
             <div className="flex-1">
@@ -66,7 +66,7 @@ export default function AddBookModal({ open, onClose }) {
               <select
                 value={status}
                 onChange={(e) => setStatus(e.target.value)}
-                className="w-full rounded-sm border border-sepia-700/30 bg-paper-50 px-3 py-2 text-sm text-ink-900"
+                className="w-full rounded-xl border border-sepia-700/30 bg-paper-50 px-3 py-2 text-sm text-ink-900 focus:outline-none focus:ring-2 focus:ring-rule/30 focus:border-rule"
               >
                 {[STATUS.WANT, STATUS.READING].map((s) => (
                   <option key={s} value={s}>
