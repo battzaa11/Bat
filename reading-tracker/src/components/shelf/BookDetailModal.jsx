@@ -58,7 +58,7 @@ export default function BookDetailModal({ bookId, onClose }) {
           </div>
           <button
             onClick={() => dispatch({ type: 'TOGGLE_FAVORITE', id: book.id })}
-            className={`text-2xl ${book.isFavorite ? 'text-rule' : 'text-sepia-700/30'}`}
+            className={`text-2xl ${book.isFavorite ? 'text-amber-500' : 'text-paper-700'}`}
             title="Toggle favorite"
           >
             ★
@@ -104,7 +104,7 @@ export default function BookDetailModal({ bookId, onClose }) {
               value={take}
               onChange={(e) => setTake(e.target.value)}
               placeholder="What's the one thing worth remembering?"
-              className="w-full rounded-sm border border-sepia-700/30 bg-paper-50 px-3 py-2 text-sm text-ink-900"
+              className="w-full rounded-xl border border-sepia-700/30 bg-paper-50 px-3 py-2 text-sm text-ink-900 focus:outline-none focus:ring-2 focus:ring-rule/30 focus:border-rule"
             />
             <div className="flex justify-end gap-2">
               <Button variant="outline" onClick={() => setFinishing(false)}>
@@ -121,7 +121,7 @@ export default function BookDetailModal({ bookId, onClose }) {
             <input
               value={rereadNote}
               onChange={(e) => setRereadNote(e.target.value)}
-              className="w-full rounded-sm border border-sepia-700/30 bg-paper-50 px-3 py-2 text-sm text-ink-900"
+              className="w-full rounded-xl border border-sepia-700/30 bg-paper-50 px-3 py-2 text-sm text-ink-900 focus:outline-none focus:ring-2 focus:ring-rule/30 focus:border-rule"
             />
             <div className="flex justify-end gap-2">
               <Button variant="outline" onClick={() => setLogging(false)}>

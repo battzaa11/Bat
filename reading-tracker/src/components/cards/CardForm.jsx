@@ -60,7 +60,7 @@ export default function CardForm({ open, onClose, bookId = null }) {
                 value={selectedBookId}
                 onChange={(e) => setSelectedBookId(e.target.value)}
                 required
-                className="w-full rounded-sm border border-sepia-700/30 bg-paper-50 px-3 py-2 text-sm text-ink-900"
+                className="w-full rounded-xl border border-sepia-700/30 bg-paper-50 px-3 py-2 text-sm text-ink-900 focus:outline-none focus:ring-2 focus:ring-rule/30 focus:border-rule"
               >
                 <option value="" disabled>
                   Choose a book…
@@ -81,7 +81,7 @@ export default function CardForm({ open, onClose, bookId = null }) {
               onChange={(e) => setText(e.target.value)}
               rows={4}
               required
-              className="w-full rounded-sm border border-sepia-700/30 bg-paper-50 px-3 py-2 text-sm text-ink-900"
+              className="w-full rounded-xl border border-sepia-700/30 bg-paper-50 px-3 py-2 text-sm text-ink-900 focus:outline-none focus:ring-2 focus:ring-rule/30 focus:border-rule"
             />
           </div>
           <div>
@@ -91,7 +91,7 @@ export default function CardForm({ open, onClose, bookId = null }) {
               min="0"
               value={pageNumber}
               onChange={(e) => setPageNumber(e.target.value)}
-              className="w-32 rounded-sm border border-sepia-700/30 bg-paper-50 px-3 py-2 text-sm text-ink-900"
+              className="w-32 rounded-xl border border-sepia-700/30 bg-paper-50 px-3 py-2 text-sm text-ink-900 focus:outline-none focus:ring-2 focus:ring-rule/30 focus:border-rule"
             />
           </div>
           <div>
@@ -108,7 +108,7 @@ export default function CardForm({ open, onClose, bookId = null }) {
               onBlur={() => themeInput && addTheme(themeInput)}
               placeholder="Type a theme, press Enter"
               list="theme-suggestions"
-              className="w-full rounded-sm border border-sepia-700/30 bg-paper-50 px-3 py-2 text-sm text-ink-900"
+              className="w-full rounded-xl border border-sepia-700/30 bg-paper-50 px-3 py-2 text-sm text-ink-900 focus:outline-none focus:ring-2 focus:ring-rule/30 focus:border-rule"
             />
             <datalist id="theme-suggestions">
               {SUGGESTED_THEMES.map((t) => (
