@@ -1,0 +1,216 @@
+<title>สรุปหน้าเดียว</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;700&display=swap">
+
+<style>
+  :root {
+    --paper: #FFFFFF;
+    --ink: #1A1A1A;
+    --ink-2: #555555;
+    --ink-3: #888888;
+    --line: #DDDDDD;
+    --line-2: #BBBBBB;
+    --alert: #B02A16;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background: #EDEDED;
+    color: var(--ink);
+    font-family: Arial, "Noto Sans Thai", Helvetica, sans-serif;
+    font-size: 15px;
+    line-height: 1.72;
+    -webkit-font-smoothing: antialiased;
+    padding-block: 28px;
+    padding-inline: 16px;
+  }
+
+  .sheet {
+    background: var(--paper);
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 44px 48px 40px;
+    border: 1px solid var(--line);
+  }
+
+  @media (max-width: 620px) {
+    body { padding-block: 0; padding-inline: 0; }
+    .sheet { padding: 28px 20px 32px; border: none; }
+  }
+
+  /* head */
+
+  header { border-bottom: 2px solid var(--ink); padding-bottom: 14px; margin-bottom: 22px; }
+
+  h1 {
+    font-size: 21px;
+    font-weight: 700;
+    margin: 0 0 5px;
+    line-height: 1.35;
+    letter-spacing: -0.01em;
+  }
+
+  .sub { font-size: 13px; color: var(--ink-2); margin: 0; }
+
+  /* sections */
+
+  section { margin-bottom: 22px; }
+
+  h2 {
+    font-size: 14px;
+    font-weight: 700;
+    margin: 0 0 10px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid var(--line);
+    line-height: 1.5;
+  }
+
+  ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 9px; }
+
+  li { padding-left: 15px; position: relative; }
+
+  li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 10px;
+    width: 5px;
+    height: 5px;
+    background: var(--ink);
+    border-radius: 50%;
+  }
+
+  b { font-weight: 700; }
+
+  .why { color: var(--ink-2); }
+  .why::before { content: "— "; }
+
+  .no { color: var(--alert); font-weight: 700; }
+  .no-dot::before { background: var(--alert); }
+
+  /* numbers table */
+
+  table { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 2px; }
+  td { padding: 6px 0; border-bottom: 1px solid var(--line); }
+  td:last-child { text-align: right; font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  tr:last-child td { border-bottom: none; }
+
+  .takeaway {
+    margin-top: 10px;
+    padding: 10px 13px;
+    background: #F4F4F4;
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  /* footer */
+
+  footer {
+    margin-top: 26px;
+    padding-top: 12px;
+    border-top: 1px solid var(--line);
+    font-size: 11.5px;
+    color: var(--ink-3);
+    line-height: 1.6;
+  }
+
+  @media print {
+    @page { size: A4; margin: 13mm; }
+    body { background: #fff; padding: 0; font-size: 10.5pt; line-height: 1.55; }
+    .sheet { border: none; padding: 0; max-width: none; }
+    section { margin-bottom: 13px; break-inside: avoid; }
+    ul { gap: 5px; }
+    h1 { font-size: 15pt; }
+    h2 { font-size: 10.5pt; margin-bottom: 7px; }
+    .takeaway { background: none; border-left: 3px solid var(--line-2); }
+  }
+</style>
+
+<div class="sheet">
+
+  <header>
+    <h1>ไอติมโปรตีนสูง โคราช — สรุปหน้าเดียว</h1>
+    <p class="sub">ย่อจากเอกสาร &ldquo;เราเชื่ออะไร&rdquo; + &ldquo;ตลาดจริงเป็นยังไง&rdquo; &middot; 13 ก.ย. 2569</p>
+  </header>
+
+  <section>
+    <h2>1. เราจะทำอะไร</h2>
+    <ul>
+      <li><b>ขายไอติมโปรตีนสูง ตักสดต่อหน้า ตามงานอีเวนต์ในโคราช</b> เริ่ม มี.ค. 2570 สกู๊ปละ ฿120
+        <span class="why">ยังไม่เปิดร้าน ยังไม่วางขายในห้าง เพราะอีเวนต์คือวิธีทดสอบที่ถูกที่สุดและได้เห็นหน้าคนซื้อจริง</span></li>
+      <li><b>ทำชีสเองจากนมไทย</b> แทนการซื้อคอทเทจชีสนำเข้า
+        <span class="why">ถูกกว่า 3&ndash;4 เท่า และคุมความเนียนของเนื้อไอติมเองได้ ซึ่งเป็นจุดที่เราตั้งใจจะชนะ</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>2. เราเชื่ออะไร (และทำไมมันสำคัญ)</h2>
+    <ul>
+      <li><b>ของอร่อยไม่ต้องมีข้อแก้ตัว</b> เราจะไม่บอกว่ามันเป็นของสุขภาพ มันคือไอติม มีน้ำตาล แค่ทำมาดีกว่า
+        <span class="why">แบรนด์อื่นบอกว่า &ldquo;กินได้ไม่อ้วน&rdquo; ซึ่งลึก ๆ คนไม่เชื่อ พอจับได้ว่าโม้ เขาไม่กลับมา</span></li>
+      <li><b>ศัตรูคือความรู้สึกผิดหลังกินของหวาน</b> ไม่ใช่ไอติมเจ้าอื่น
+        <span class="why">คนอยากกินของหวานอยู่แล้ว เราแค่ทำให้เขากินได้โดยไม่ต้องคิดมาก</span></li>
+      <li class="no-dot"><span class="no">ห้ามพูดว่า &ldquo;วิ่งเสร็จแล้วกินได้&rdquo;</span> หรือ &ldquo;ไม่อ้วน&rdquo; เด็ดขาด
+        <span class="why">ลูกค้าเราไม่ได้ออกกำลังกายเพื่อไถ่โทษ เขาวิ่งเพราะสนุก กินเพราะสนุก พูดแบบนั้นคือลากเขากลับเข้าไปในเรื่องที่เขาเลิกคิดไปแล้ว</span></li>
+      <li><b>ความซื่อสัตย์คือกลยุทธ์ ไม่ใช่แค่ความดี</b>
+        <span class="why">โม้เกินจริงได้ยอดขายครั้งแรก ความซื่อสัตย์ได้ครั้งที่สอง &mdash; และทั้งธุรกิจนี้เดิมพันกับครั้งที่สอง</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>3. ตลาดบอกอะไร</h2>
+    <ul>
+      <li class="no-dot"><span class="no">ห้ามขาย &ldquo;โปรตีน&rdquo;</span> ให้ขาย &ldquo;ไอติมที่อร่อย&rdquo;
+        <span class="why">ถ้าคิดเป็นราคาต่อโปรตีน 1 กรัม เราแพงกว่าเวย์ผงสิบเท่า ลงไปแข่งตรงนั้นแพ้แน่นอน โปรตีนมีไว้ให้คนรู้สึกว่าเลือกอันนี้ก็ได้ ไม่ใช่เอาไว้ขาย</span></li>
+      <li><b>คู่แข่งจริงคือแก้วกาแฟหลังวิ่ง ราคา ฿60&ndash;150</b> ไม่ใช่ไอติมโปรตีนเจ้าอื่น
+        <span class="why">ไอติมโปรตีนไทยทุกเจ้าอยู่กรุงเทพ ขายออนไลน์เป็นถ้วย ไม่มีใครยืนอยู่ตรงหน้าคนที่เพิ่งวิ่งเสร็จเหมือนเรา</span></li>
+      <li><b>฿120 คือราคาแพงที่สุดในสนาม</b> เจลาโต้ทั่วไป ฿39&ndash;60 &middot; Guss Damn Good ฿85&ndash;95
+        <span class="why">Guss ขายในห้างกรุงเทพ มีแอร์ มี 16 สาขา คนรู้จัก ส่วนเราขายจากบูธกลางแดดในโคราชโดยไม่มีใครรู้จักชื่อ ส่วนต่างนี้ต้องมีอะไรมาจ่ายคืน</span></li>
+      <li class="no-dot"><span class="no">แต่ห้ามลดราคา</span> ถ้าอยากทดสอบ ให้ทำสกู๊ปเล็ก ฿89 แทน
+        <span class="why">ลดราคาครั้งเดียวคือบอกตลาดว่าราคาจริงคือราคาที่ลดแล้ว แล้วขึ้นกลับไม่ได้อีก</span></li>
+      <li><b>โคราชมีคนพอ แต่ต้องหาให้เจอ</b> เมืองมีคน 821,000 คน
+        <span class="why">เราไม่ได้ขายให้คนทั้งเมือง เราขายให้คนที่จ่ายค่ากาแฟแก้วละ ฿150 อยู่แล้วทุกสุดสัปดาห์ คำถามคือคนกลุ่มนั้นมีกี่คน ซึ่งตอบได้ด้วยการออกงานเท่านั้น</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>4. ตัวเลขที่ต้องรู้ตัว</h2>
+    <table>
+      <tr><td>ฤดูกาลแรก (10 อีเวนต์ &times; 200 สกู๊ป)</td><td>~฿240,000</td></tr>
+      <tr><td>ปีถัดไป ถ้าไปได้ดีมาก</td><td>~฿720,000</td></tr>
+      <tr><td>ร้าน Guss Damn Good 1 สาขา</td><td>~฿4,000,000</td></tr>
+    </table>
+    <div class="takeaway">
+      <b>แปลว่า:</b> ปีแรกยังไม่ใช่ธุรกิจที่เลี้ยงคนสองคนได้ มันคือ<b>การทดลองที่มีรายได้</b> ซึ่งไม่ผิด แต่ต้องเรียกให้ถูกชื่อ &mdash; และแปลว่าคำถาม &ldquo;จะโตต่อยังไง&rdquo; มีเดดไลน์อยู่ที่เดือนมิถุนายน
+    </div>
+  </section>
+
+  <section>
+    <h2>5. สิ่งที่วัดจริง ๆ คือ &ldquo;คนกลับมาซื้อซ้ำ&rdquo; ไม่ใช่ยอดขาย</h2>
+    <ul>
+      <li><b>เป้าคือ 30% ของคนที่ซื้อ ต้องกลับมาซื้ออีก</b>
+        <span class="why">ถ้าฤดูกาลแรกได้คนที่ซื้อซ้ำและจำเราได้สัก 600&ndash;700 คน นั่นคือทรัพย์สินชิ้นเดียวที่คู่แข่งลอกไม่ได้ &mdash; สูตรไอติมลอกได้ภายในเดือนเดียว แต่ความสัมพันธ์ลอกไม่ได้</span></li>
+      <li><b>ต้องมีระบบนับตั้งแต่สกู๊ปแรก</b> (LINE หรือบัตรสะสมแต้ม)
+        <span class="why">ไม่ใช่ค่อยมาทำตอนอีเวนต์ที่สาม เพราะข้อมูลที่หายไปเอากลับมาไม่ได้</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>6. สามเรื่องที่ยังไม่รู้ และตอบจากโต๊ะไม่ได้</h2>
+    <ul>
+      <li><b>คนโคราชยอมจ่าย ฿120 ไหม</b>
+        <span class="why">ไม่มีข้อมูลไหนตอบได้ นอกจากยื่นไอติมให้แล้วบอกราคา &mdash; และต้องเป็นคนแปลกหน้า ไม่ใช่เพื่อน เพราะเพื่อนจะไม่บอกความจริง</span></li>
+      <li><b>ไอติมจะตักขึ้นไหม</b>
+        <span class="why">โปรตีนทำให้ไอติมแข็งและเป็นเกล็ด ตัวที่แก้ได้คือไขมันกับน้ำตาล ซึ่งเรากำลังลดลง &mdash; ยังไม่เคยทดลองจริงสักครั้ง ถ้าข้อนี้ไม่ผ่าน ทุกอย่างข้างบนไม่มีความหมาย</span></li>
+      <li><b>ตลาดที่ยังว่างอยู่ ว่างเพราะไม่มีใครทำ หรือเพราะไม่มีคนอยากกิน</b>
+        <span class="why">แยกสองอย่างนี้ได้ทางเดียวคือดูตัวเลขซื้อซ้ำจากอีเวนต์จริง ไม่ใช่ยอดขายวันเปิดตัว</span></li>
+    </ul>
+  </section>
+
+  <footer>
+    ตัวเลขค้นเมื่อ 13 ก.ย. 2569 &mdash; ราคาไอติมและข้อมูลตลาดเปลี่ยนเร็ว ควรเช็คใหม่ก่อนใช้ตัดสินใจจริง &middot; รายละเอียดเต็มอยู่ในเอกสาร &ldquo;เราเชื่ออะไร&rdquo; และ &ldquo;ตลาดจริงเป็นยังไง&rdquo;
+  </footer>
+
+</div>
