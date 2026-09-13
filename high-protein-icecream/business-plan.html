@@ -1,0 +1,778 @@
+<title>First Scoop</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+
+<style>
+  :root {
+    --ground: #F2F5F7;
+    --surface: #FFFFFF;
+    --surface-2: #E9EEF2;
+    --ink: #121820;
+    --ink-2: #4A5663;
+    --ink-3: #74818E;
+    --line: #D6DEE5;
+    --line-2: #C2CDD6;
+    --cold: #16559E;
+    --cold-2: #1A6BC4;
+    --cold-soft: #E2EDF8;
+    --heat: #B8461B;
+    --heat-soft: #FBEADF;
+    --heat-line: #EBC3A9;
+
+    --f-display: "Newsreader", Georgia, "Times New Roman", serif;
+    --f-body: "IBM Plex Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+    --f-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+
+    --measure: 66ch;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ground: #0E1318;
+      --surface: #161D25;
+      --surface-2: #1E262F;
+      --ink: #E7EDF3;
+      --ink-2: #A3B1BE;
+      --ink-3: #7C8A97;
+      --line: #28323C;
+      --line-2: #36434F;
+      --cold: #7FB4EC;
+      --cold-2: #A0CAF5;
+      --cold-soft: #152738;
+      --heat: #E9926A;
+      --heat-soft: #2E1C13;
+      --heat-line: #4A2E1F;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --ground: #0E1318;
+    --surface: #161D25;
+    --surface-2: #1E262F;
+    --ink: #E7EDF3;
+    --ink-2: #A3B1BE;
+    --ink-3: #7C8A97;
+    --line: #28323C;
+    --line-2: #36434F;
+    --cold: #7FB4EC;
+    --cold-2: #A0CAF5;
+    --cold-soft: #152738;
+    --heat: #E9926A;
+    --heat-soft: #2E1C13;
+    --heat-line: #4A2E1F;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background: var(--ground);
+    color: var(--ink);
+    font-family: var(--f-body);
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    max-width: 820px;
+    margin: 0 auto;
+    padding-inline: 24px;
+    padding-block: 56px 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 56px;
+  }
+
+  /* ---- masthead ---- */
+
+  .masthead { display: flex; flex-direction: column; gap: 24px; }
+
+  .eyebrow {
+    font-family: var(--f-mono);
+    font-size: 0.688rem;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--cold);
+  }
+
+  h1 {
+    font-family: var(--f-display);
+    font-size: clamp(2.4rem, 6vw, 3.4rem);
+    font-weight: 500;
+    line-height: 1.06;
+    letter-spacing: -0.02em;
+    margin: 0;
+    text-wrap: balance;
+  }
+
+  .deck {
+    font-family: var(--f-display);
+    font-size: clamp(1.125rem, 2.4vw, 1.35rem);
+    font-style: italic;
+    line-height: 1.45;
+    color: var(--ink-2);
+    max-width: 34ch;
+    margin: 0;
+  }
+
+  .meta {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 18px 28px;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    padding-block: 18px;
+  }
+
+  .meta div { display: flex; flex-direction: column; gap: 3px; }
+
+  .meta dt, .meta .k {
+    font-family: var(--f-mono);
+    font-size: 0.688rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+  }
+
+  .meta .v { font-size: 0.938rem; color: var(--ink); }
+
+  .flag {
+    display: inline-block;
+    width: fit-content;
+    font-family: var(--f-mono);
+    font-size: 0.75rem;
+    padding: 2px 8px;
+    border-radius: 3px;
+    background: var(--cold-soft);
+    color: var(--cold);
+  }
+
+  /* ---- sections ---- */
+
+  section { display: flex; flex-direction: column; gap: 18px; }
+
+  h2 {
+    font-family: var(--f-display);
+    font-size: clamp(1.5rem, 3.4vw, 1.95rem);
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+    margin: 0;
+    text-wrap: balance;
+    padding-top: 22px;
+    border-top: 2px solid var(--ink);
+  }
+
+  h3 {
+    font-family: var(--f-body);
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.4;
+    margin: 0;
+    color: var(--ink);
+  }
+
+  p { margin: 0; max-width: var(--measure); }
+
+  a { color: var(--cold); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  a:focus-visible, summary:focus-visible {
+    outline: 2px solid var(--cold);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  strong { font-weight: 600; }
+  em { font-style: italic; }
+
+  .lede {
+    font-family: var(--f-display);
+    font-size: 1.25rem;
+    line-height: 1.5;
+    color: var(--ink);
+    max-width: 60ch;
+  }
+
+  ul, ol { margin: 0; padding-left: 1.15rem; max-width: var(--measure); display: flex; flex-direction: column; gap: 9px; }
+  li { padding-left: 2px; }
+  li::marker { color: var(--ink-3); }
+
+  /* ---- callouts ---- */
+
+  .note, .risk-box {
+    padding: 20px 22px;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .note {
+    background: var(--cold-soft);
+    border-left: 3px solid var(--cold);
+  }
+
+  .risk-box {
+    background: var(--heat-soft);
+    border-left: 3px solid var(--heat);
+  }
+
+  .note .tag, .risk-box .tag {
+    font-family: var(--f-mono);
+    font-size: 0.688rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .note .tag { color: var(--cold); }
+  .risk-box .tag { color: var(--heat); }
+  .note p, .risk-box p { max-width: 62ch; }
+
+  /* ---- tables ---- */
+
+  .scroll { overflow-x: auto; max-width: 100%; }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.938rem;
+    min-width: 480px;
+  }
+
+  caption {
+    text-align: left;
+    font-family: var(--f-mono);
+    font-size: 0.688rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+    padding-bottom: 10px;
+  }
+
+  th, td {
+    text-align: left;
+    padding: 10px 14px 10px 0;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+  }
+
+  thead th {
+    font-family: var(--f-mono);
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    color: var(--ink-3);
+    border-bottom: 1px solid var(--line-2);
+  }
+
+  td.num, th.num {
+    font-family: var(--f-mono);
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+    padding-right: 0;
+    white-space: nowrap;
+  }
+
+  tr.total td {
+    border-bottom: none;
+    border-top: 2px solid var(--ink);
+    font-weight: 600;
+    padding-top: 12px;
+  }
+
+  td.good { color: var(--cold); font-weight: 600; }
+  td.bad { color: var(--heat); font-weight: 600; }
+
+  /* ---- persona ---- */
+
+  .persona {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .persona-head { display: flex; flex-direction: column; gap: 4px; }
+
+  .persona-name {
+    font-family: var(--f-display);
+    font-size: 1.5rem;
+    font-weight: 500;
+    line-height: 1.2;
+  }
+
+  .persona-sub {
+    font-family: var(--f-mono);
+    font-size: 0.813rem;
+    color: var(--ink-3);
+  }
+
+  .traits { display: flex; flex-direction: column; gap: 12px; }
+
+  .trait {
+    display: grid;
+    grid-template-columns: 108px 1fr;
+    gap: 4px 18px;
+    align-items: baseline;
+    font-size: 0.938rem;
+  }
+
+  .trait .k {
+    font-family: var(--f-mono);
+    font-size: 0.688rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+  }
+
+  @media (max-width: 540px) {
+    .trait { grid-template-columns: 1fr; gap: 2px; }
+  }
+
+  /* ---- timeline ---- */
+
+  .timeline { display: flex; flex-direction: column; gap: 0; }
+
+  .phase {
+    display: grid;
+    grid-template-columns: 132px 1fr;
+    gap: 6px 24px;
+    padding-block: 18px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .phase:first-child { border-top: 1px solid var(--line); }
+
+  .phase-when {
+    font-family: var(--f-mono);
+    font-size: 0.813rem;
+    font-weight: 500;
+    color: var(--cold);
+    letter-spacing: 0.02em;
+    padding-top: 2px;
+  }
+
+  .phase-body { display: flex; flex-direction: column; gap: 7px; }
+  .phase-body p { font-size: 0.938rem; }
+
+  @media (max-width: 560px) {
+    .phase { grid-template-columns: 1fr; gap: 6px; }
+  }
+
+  /* ---- terms ---- */
+
+  .terms { display: flex; flex-direction: column; gap: 0; counter-reset: term; }
+
+  .term {
+    display: grid;
+    grid-template-columns: 30px 1fr;
+    gap: 4px 16px;
+    padding-block: 16px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .term:first-child { border-top: 1px solid var(--line); }
+
+  .term::before {
+    counter-increment: term;
+    content: counter(term);
+    font-family: var(--f-mono);
+    font-size: 0.813rem;
+    color: var(--ink-3);
+    padding-top: 3px;
+  }
+
+  .term-body { display: flex; flex-direction: column; gap: 6px; }
+  .term-body p { font-size: 0.938rem; }
+
+  /* ---- risks ---- */
+
+  .risks { display: flex; flex-direction: column; gap: 0; }
+
+  .risk {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 5px;
+    padding-block: 16px;
+    border-bottom: 1px solid var(--heat-line);
+  }
+
+  .risk:first-child { border-top: 1px solid var(--heat-line); }
+
+  .risk-title {
+    font-weight: 600;
+    font-size: 0.938rem;
+    color: var(--heat);
+  }
+
+  .risk p { font-size: 0.938rem; }
+
+  /* ---- unknowns ---- */
+
+  .unknowns { display: flex; flex-direction: column; gap: 14px; }
+
+  .unknown {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    font-size: 0.938rem;
+  }
+
+  .unknown::before {
+    content: "?";
+    font-family: var(--f-mono);
+    font-weight: 600;
+    color: var(--cold);
+    background: var(--cold-soft);
+    width: 22px;
+    height: 22px;
+    min-width: 22px;
+    border-radius: 3px;
+    display: grid;
+    place-items: center;
+    font-size: 0.75rem;
+    margin-top: 2px;
+  }
+
+  /* ---- close ---- */
+
+  .close {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .close h2 { border-top: none; padding-top: 0; }
+
+  /* ---- sources ---- */
+
+  .sources {
+    border-top: 1px solid var(--line);
+    padding-top: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .sources h3 {
+    font-family: var(--f-mono);
+    font-size: 0.688rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+    font-weight: 500;
+  }
+
+  .sources ul { gap: 6px; padding-left: 0; list-style: none; }
+  .sources li { font-size: 0.813rem; color: var(--ink-2); line-height: 1.5; }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; transition: none !important; }
+  }
+</style>
+
+<div class="page">
+
+  <header class="masthead">
+    <div class="eyebrow">Founding note &middot; Korat, Thailand</div>
+    <h1>First Scoop</h1>
+    <p class="deck">High-protein ice cream, made properly, sold out of a booth in the hottest months of the year.</p>
+    <div class="meta">
+      <div><span class="k">From</span><span class="v">Me</span></div>
+      <div><span class="k">To</span><span class="v">[your name]</span></div>
+      <div><span class="k">Date</span><span class="v">13 September 2026</span></div>
+      <div><span class="k">Status</span><span class="flag">Draft &mdash; nothing decided</span></div>
+    </div>
+  </header>
+
+  <section>
+    <h2>The short version</h2>
+    <p class="lede">I want to make high-protein ice cream from a cottage cheese base, with real ingredients and nothing artificial, and sell it scoop-by-scoop at events in Korat starting this coming hot season.</p>
+    <p>Not a shop. Not pints in a supermarket. A booth, a freezer, and a product good enough that people come back for a second one. Budget is <strong>฿100,000</strong> between us, and the whole point of the first season is to find out whether people eat this <em>regularly</em> or just once for the photo.</p>
+    <p>I want you in on it. Before you say anything, read the part near the bottom called <em>What could kill this</em> &mdash; I'd rather you say no for the right reasons than yes for the wrong ones.</p>
+  </section>
+
+  <section>
+    <h2>Why I think this is worth doing</h2>
+    <p>The honest case has three parts, and I want to be careful about which part is actually evidence and which part is just my hunch.</p>
+
+    <h3>1. The health-dessert wave is genuinely arriving in Thailand</h3>
+    <p>This isn't just vibes. Thai Glico brought its health-positioned SUNAO line here in 2022 &mdash; the first launch outside Japan. Benefitt is now selling high-protein UHT milk in Thai cartons. Globally, protein ice cream is growing at about <strong>6.3% a year</strong>, with Asia-Pacific the fastest-growing region of all.</p>
+    <p>But the Thai ice cream market as a whole is only forecast to grow <strong>2.95% a year</strong> to around <strong>$641M by 2033</strong>. So: the wave is real, it's just not a tidal wave. We'd be taking share inside a slow market, not surfing a boom.</p>
+
+    <h3>2. Thais will pay premium for a frozen dessert with a story</h3>
+    <p>I originally wanted to point at Parameter as proof that protein desserts are hot. I checked, and that's not what Parameter is. It's classic Italian gelato &mdash; Fior di Panna, Pistacchio di Bronte DOP, Uji Matcha &mdash; founded by an actor after five years studying in Italy, sold at Siam Paragon, served in a glass with a steel spoon you take home. Full fat. No protein angle anywhere.</p>
+    <p>So it proves something different, and honestly something more useful: <strong>people here will pay serious money for a frozen dessert that has craft and a story behind it.</strong> That's the lesson I want to steal. Not the protein number.</p>
+
+    <div class="note">
+      <span class="tag">The thing I keep reminding myself</span>
+      <p>Protein is the hook. It cannot be the product. The sentence has to be <em>"this is genuinely great ice cream that happens to have a lot of protein"</em> &mdash; never the other way around. Those two sentences build completely different companies, and only one of them survives the novelty wearing off.</p>
+    </div>
+
+    <h3>3. There's a real community to sell into</h3>
+    <p>Run clubs have exploded &mdash; Strava recorded a <strong>59% global rise</strong> in running clubs, and the Bangkok scene is explicitly social rather than competitive. One of the city's clubs has the motto <em>"we run a little and socialise a lot."</em> The ritual isn't the run. It's the café afterwards.</p>
+    <p>That post-run café stop is the exact moment our product belongs in. And that's your half of this, not mine.</p>
+  </section>
+
+  <section>
+    <h2>Who actually buys it</h2>
+    <p>Not "health-conscious consumers." One person:</p>
+
+    <div class="persona">
+      <div class="persona-head">
+        <div class="persona-name">Ploy, 26</div>
+        <div class="persona-sub">Creative job or freelance &middot; runs weekends &middot; eats dessert without apologising</div>
+      </div>
+      <div class="traits">
+        <div class="trait"><span class="k">Saturday</span><span>Runs with a club. Not for a personal best &mdash; for the people. Posts the Strava screenshot.</span></div>
+        <div class="trait"><span class="k">After</span><span>Café, always, in a group of three to five. One person picks the spot. This part is non-negotiable and photographed.</span></div>
+        <div class="trait"><span class="k">Spends</span><span>฿150&ndash;250 on a specialty drink or dessert without thinking. Matcha latte is her baseline.</span></div>
+        <div class="trait"><span class="k">Protein</span><span>Tracks it loosely. She's wellness-adjacent, not a bodybuilder &mdash; she couldn't tell you her daily target.</span></div>
+        <div class="trait"><span class="k">Refuses</span><span>To feel guilty about dessert. She is actively rejecting diet framing, not looking for it.</span></div>
+        <div class="trait"><span class="k">Finds things</span><span>Reels and TikTok saves. Low brand loyalty. High appetite for the next new thing.</span></div>
+      </div>
+    </div>
+
+    <div class="note">
+      <span class="tag">The reframe that matters</span>
+      <p>Ploy doesn't want nutrition. She wants <strong>permission</strong>. The protein is a permission slip, not a feature. Anyone can print "20g" on a tub &mdash; nobody else can own the feeling of eating dessert without the little voice. That's the brand, and it's more defensible than a number.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>What we're actually making</h2>
+    <p>Cottage cheese base, raw sugar, real vanilla, no artificial anything. Cottage cheese protein is casein-dominant, which is genuinely good protein, and it fits the clean-label story without needing a single ingredient anybody has to Google.</p>
+    <p>Two things I've already had to correct in my own plan:</p>
+    <ul>
+      <li><strong>Collagen is out as our protein source.</strong> It's missing tryptophan and low in BCAAs &mdash; an incomplete protein. Our audience is fitness-literate enough to know that, and "high protein (from collagen)" is the kind of claim someone screenshots and dunks on.</li>
+      <li><strong>Collagen also doesn't do what I thought for texture.</strong> Collagen peptides are processed specifically <em>so they dissolve without gelling</em>. Gelatin is the one that gels, and it's genuinely useful in low-fat, low-sugar frozen desserts. If we want body, that's the lever &mdash; or a plant gum.</li>
+    </ul>
+    <p>What carries the protein claim is <strong>still an open R&amp;D question</strong>. Cottage cheese alone gets us maybe 8&ndash;14g per serving with the cleanest story. Blending in whey isolate or milk protein concentrate pushes us past 15&ndash;20g but complicates "no artificial ingredients" and can bring chalkiness. We test all three between February and March and let the taste decide. I'm not picking before I've tasted anything.</p>
+
+    <div class="risk-box">
+      <span class="tag">The hard part, stated plainly</span>
+      <p>Protein makes ice cream icy, chalky and hard. The usual fix is fat and sugar &mdash; which is exactly what we're taking out. Cottage cheese ice cream is famous online for freezing into a brick. If we can't solve scoopability, we don't have a product, and no amount of branding rescues that. This is the single thing that has to work first.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>The money</h2>
+    <p>Here's the number that changed my mind about how we start. Cottage cheese is <em>expensive</em> in Thailand &mdash; Filata runs ฿185 for 200g, which is <strong>฿925 per kilo</strong>. It's an imported specialty item here, not a commodity.</p>
+    <p>So I priced the same scoop two ways. A scoop is about 110g, sold at ฿120, which I think is right for Korat.</p>
+
+    <div class="scroll">
+      <table>
+        <caption>Cost per scoop &middot; 110g at ฿120</caption>
+        <thead>
+          <tr>
+            <th>Ingredient</th>
+            <th class="num">Buy cheese</th>
+            <th class="num">Make our own</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Cottage cheese (50g)</td><td class="num">฿46</td><td class="num">฿13</td></tr>
+          <tr><td>Milk &amp; cream</td><td class="num">฿3</td><td class="num">฿3</td></tr>
+          <tr><td>Raw sugar, vanilla, stabiliser</td><td class="num">฿8</td><td class="num">฿8</td></tr>
+          <tr><td>Protein addition (TBD)</td><td class="num">฿5</td><td class="num">฿5</td></tr>
+          <tr><td>Cup &amp; spoon</td><td class="num">฿8</td><td class="num">฿8</td></tr>
+          <tr class="total"><td>Total cost</td><td class="num bad">฿70</td><td class="num good">฿37</td></tr>
+          <tr><td>Food cost %</td><td class="num bad">58%</td><td class="num good">31%</td></tr>
+          <tr><td>We keep</td><td class="num bad">฿50</td><td class="num good">฿83</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note">
+      <span class="tag">So we make our own cheese</span>
+      <p>Cottage cheese is milk, acid, heat and straining. About 5&ndash;6 litres of Thai milk gives a kilo of fresh curd at roughly <strong>฿250/kg instead of ฿925/kg</strong>. Beyond the cost, we get control over curd size and moisture &mdash; which is precisely what decides whether the ice cream is silky or gritty &mdash; supply that doesn't depend on an importer, and a much better story. "We make our own fresh cheese from Thai dairy" beats "we buy imported cottage cheese" in every single piece of content you will ever make.</p>
+    </div>
+
+    <h3>What ฿100,000 buys</h3>
+    <div class="scroll">
+      <table>
+        <caption>Startup budget &middot; both of us combined</caption>
+        <tbody>
+          <tr><td>Batch freezer (prosumer &mdash; not commercial)</td><td class="num">฿35,000</td></tr>
+          <tr><td>Chest freezer &amp; insulated transport</td><td class="num">฿16,000</td></tr>
+          <tr><td>R&amp;D ingredients, Feb&ndash;Mar</td><td class="num">฿10,000</td></tr>
+          <tr><td>Brand, cups, spoons, signage</td><td class="num">฿14,000</td></tr>
+          <tr><td>First three events &mdash; fees &amp; stock</td><td class="num">฿12,000</td></tr>
+          <tr><td>Registration &amp; licences</td><td class="num">฿6,000</td></tr>
+          <tr><td>Contingency</td><td class="num">฿7,000</td></tr>
+          <tr class="total"><td>Total</td><td class="num">฿100,000</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Two things to notice. A <strong>commercial</strong> batch freezer starts around ฿150,000, so we're starting on prosumer equipment and that caps our volume per event. And ฿7,000 of contingency on a first-time food operation is thin &mdash; one broken freezer and we're into our own pockets.</p>
+
+    <h3>What we have to sell</h3>
+    <p>At ฿83 a scoop kept, running four event days a month:</p>
+    <div class="scroll">
+      <table>
+        <caption>Break-even &middot; two honest versions</caption>
+        <thead>
+          <tr><th>Scenario</th><th class="num">Per month</th><th class="num">Scoops/mo</th><th class="num">Per event day</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Keeping the lights on<br><span style="color:var(--ink-3);font-size:0.875rem">booth, transport, equipment wear &mdash; no salaries</span></td>
+            <td class="num">฿13,500</td><td class="num">163</td><td class="num good">41</td>
+          </tr>
+          <tr>
+            <td>Actually paying ourselves<br><span style="color:var(--ink-3);font-size:0.875rem">฿25,000 each per month</span></td>
+            <td class="num">฿63,500</td><td class="num">765</td><td class="num bad">191</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>41 scoops a day is very achievable. 191 is a genuinely busy booth.</strong> I want to be straight with you about this: covering costs in the first two or three months is realistic. Both of us earning a living from it this year is not. If we call it "profitable" while neither of us takes a salary, we're just funding the business with our own unpaid labour and calling it a margin.</p>
+  </section>
+
+  <section>
+    <h2>The plan</h2>
+    <div class="timeline">
+      <div class="phase">
+        <div class="phase-when">Now &rarr; January</div>
+        <div class="phase-body">
+          <h3>Free runway. Don't waste it.</h3>
+          <p>Five months before I'm even back. Recipe trials at home, learning to make fresh cheese properly, and two phone calls: the provincial public health office about licensing, and market organisers about booth rates. Also &mdash; physically stand in the freezer aisles at Tops, Villa and Gourmet Market and count the protein SKUs. Our Instagram feeds are not market research, they're mirrors.</p>
+        </div>
+      </div>
+      <div class="phase">
+        <div class="phase-when">February</div>
+        <div class="phase-body">
+          <h3>On the ground</h3>
+          <p>Buy equipment, lock the formulation, register whatever needs registering, and you build the brand and the first content. Trial period between us starts here (see below).</p>
+        </div>
+      </div>
+      <div class="phase">
+        <div class="phase-when">March</div>
+        <div class="phase-body">
+          <h3>First events, quietly</h3>
+          <p>Two or three small events as hot season starts. Deliberately low-profile &mdash; mistakes should be cheap and unphotographed. Repeat-customer tracking runs from scoop number one, via LINE OA or a stamp card.</p>
+        </div>
+      </div>
+      <div class="phase">
+        <div class="phase-when">April &ndash; May</div>
+        <div class="phase-body">
+          <h3>Peak hot season. The real test.</h3>
+          <p>Eight to ten events. Best demand of the year and the worst conditions for keeping ice cream frozen, at the same time. This is the stretch that tells us what we have.</p>
+        </div>
+      </div>
+      <div class="phase">
+        <div class="phase-when">June</div>
+        <div class="phase-body">
+          <h3>Decision point</h3>
+          <p>Look at repeat rate, not revenue. <strong>Above 30% and we have a business.</strong> Below 10% and we have a viral moment, which is a different thing and needs a different plan. Bangkok only after Korat says yes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>What I want from you</h2>
+    <p>You're better than me at marketing, content and community, and those aren't side functions here &mdash; they <em>are</em> the go-to-market. Concretely: own the brand and every piece of content, build the relationships with the run clubs and gyms in Korat, and own the repeat-customer system, because that's the number the whole June decision hangs on. I take food, formulation, operations and money.</p>
+
+    <h3>How I think we should structure it</h3>
+    <p>Right now we've agreed to "do this together," which means we both have a different deal in our heads and neither of us knows it. I'd rather sort that out while this thing is worth nothing and nobody has any reason to be greedy.</p>
+
+    <div class="terms">
+      <div class="term"><div class="term-body">
+        <h3>Trial first, paperwork after</h3>
+        <p>Sixty to ninety days building the MVP together with no equity agreed. We'll learn more about working together in eight weeks of real R&amp;D than in any conversation. Plenty of friendships survive hanging out and don't survive a shared spreadsheet at 2am.</p>
+      </div></div>
+      <div class="term"><div class="term-body">
+        <h3>50/50, but with decision domains</h3>
+        <p>A clean 50/50 has no way out of a deadlock, and we <em>will</em> deadlock. Equal economics, but written-down domains: product, formulation, ops and money are my final call; brand, content and community are yours. Whoever owns the domain decides. No votes.</p>
+      </div></div>
+      <div class="term"><div class="term-body">
+        <h3>Vesting &mdash; three years, one-year cliff</h3>
+        <p>Not distrust. It's the thing that lets us be generous with equity safely. Without it, if either of us walks in month five they keep half the company forever and we can never bring anyone else in properly.</p>
+      </div></div>
+      <div class="term"><div class="term-body">
+        <h3>Cash in is a loan, not equity</h3>
+        <p>Whatever each of us puts into the ฿100,000 gets repaid first out of profit. Equity is for work. If we mix cash and labour we'll spend two years arguing about whose contribution was worth more.</p>
+      </div></div>
+      <div class="term"><div class="term-body">
+        <h3>Write the exit terms now</h3>
+        <p>Two ugly, informal pages: what happens if someone wants out, who can buy whom, roughly how we'd value it. Cheap to agree today, brutal to negotiate in year two.</p>
+      </div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>What could kill this</h2>
+    <p>This is the section I most want you to argue with.</p>
+    <div class="risks">
+      <div class="risk">
+        <div class="risk-title">It freezes like a brick</div>
+        <p>The core technical risk. We're removing the two ingredients &mdash; fat and sugar &mdash; that make ice cream scoopable, and adding the one that makes it icy. Everything else is irrelevant until this is solved.</p>
+      </div>
+      <div class="risk">
+        <div class="risk-title">Protein isn't the hook I think it is</div>
+        <p>My best piece of evidence turned out to be a premium gelato shop with no protein in it. If what Thai consumers actually want is craft and story, then our protein angle is a footnote and we're competing on quality against people with far better equipment.</p>
+      </div>
+      <div class="risk">
+        <div class="risk-title">Novelty, not habit</div>
+        <p>The big one. My whole thesis is that people eat this <em>regularly</em> &mdash; but I picked a customer who follows trends and makes content. She'll buy once, photograph it beautifully, tag us, and never return. That's not a failure of the product, it's how she consumes. Events sell novelty; habit lives in a freezer at home. A packed booth proves nothing about repeat. This is why repeat rate is the only number I care about in June.</p>
+      </div>
+      <div class="risk">
+        <div class="risk-title">Korat's ceiling</div>
+        <p>Korat is cheap, forgiving, and we could plausibly be the only high-protein dessert in the city. But the run-club and café scene here is a fraction of Bangkok's, and Ploy is honestly a Bangkok person. We may prove the product and still find the market is too small to grow into.</p>
+      </div>
+      <div class="risk">
+        <div class="risk-title">Retail is a second company, not a next step</div>
+        <p>At bought-cheese prices, a retail pint would need to sell around ฿600&ndash;900 to survive distributor margin, in a market where premium pints go for ฿200&ndash;400. Making our own cheese helps, but retail also needs a different formulation that survives weeks in a supermarket freezer, full อย. licensing and GMP. I'm not putting "then we scale to retail" in this plan as though it's a step. It isn't.</p>
+      </div>
+      <div class="risk">
+        <div class="risk-title">The heat is on both sides</div>
+        <p>Hot season is peak demand and worst-case cold chain simultaneously. Outdoor events at 35&deg;C+ with prosumer equipment and no proper cold truck is an operational problem we haven't solved yet.</p>
+      </div>
+      <div class="risk">
+        <div class="risk-title">The money is thin</div>
+        <p>฿100,000 with ฿7,000 of contingency, no commercial equipment, and no salaries. This is a validation budget, not a launch budget, and we should both say that out loud rather than pretend otherwise.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>What I still don't know</h2>
+    <div class="unknowns">
+      <div class="unknown">What carries the protein claim &mdash; cottage cheese alone, or blended with whey or milk protein concentrate. Decided by taste in the February&ndash;March window, not before.</div>
+      <div class="unknown">Booth and event fees in Korat. There's no reliable published pricing; we have to call organisers and ask for rate cards.</div>
+      <div class="unknown">Exactly where the legal line sits between serving fresh at an event and manufacturing for sale. Thai FDA rules require a licence, a registered entity and mandatory GMP for commercial food production &mdash; but the event-vendor path is lighter and I haven't confirmed the boundary. One call to the provincial health office, first week of February.</div>
+      <div class="unknown">Whether we pay ourselves, and from when. This changes what "profitable" means and we should agree on the definition before we start measuring it.</div>
+    </div>
+  </section>
+
+  <div class="close">
+    <h2>So &mdash; in or out?</h2>
+    <p>I think there's a real thing here, and I think the honest version of it is a small, scrappy, events-first business that either earns the right to grow by June or tells us clearly that it won't. I'd rather find that out with you than on my own.</p>
+    <p>Tell me what you think is wrong with this. Especially the parts I've been most confident about.</p>
+  </div>
+
+  <div class="sources">
+    <h3>Where the numbers came from</h3>
+    <ul>
+      <li>Parameter gelato profile and menu &mdash; Siam Paragon editorial feature</li>
+      <li>Thailand ice cream market size and growth rate &mdash; IMARC Group, Thailand Ice Cream Market Report</li>
+      <li>Global protein ice cream growth and APAC forecast &mdash; Polaris Market Research</li>
+      <li>Thai Glico SUNAO launch and Benefitt high-protein UHT milk &mdash; trade press</li>
+      <li>Cottage cheese retail pricing &mdash; Gourmet Market Thailand (Filata 200g), Tops</li>
+      <li>Run club growth figure &mdash; Strava 2024 Year in Sport, via Time Out Bangkok and Bangkok Post</li>
+      <li>Collagen amino acid profile and gelling behaviour &mdash; UL Prospector; Journal of Dairy Science review on protein supplements in ice cream</li>
+      <li>Thai food production licensing and GMP requirements &mdash; Thailand FDA, plus Artixio and Belaws summaries</li>
+    </ul>
+    <p style="font-size:0.813rem;color:var(--ink-3)">Ingredient costs, break-even and budget figures are my own estimates built on the sourced prices above. They're assumptions, not facts &mdash; argue with them.</p>
+  </div>
+
+</div>
