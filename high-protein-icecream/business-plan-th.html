@@ -1,0 +1,597 @@
+<title>สกู๊ปแรก</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500&family=IBM+Plex+Sans+Thai:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+
+<style>
+  :root {
+    --ground: #F2F5F7;
+    --surface: #FFFFFF;
+    --ink: #121820;
+    --ink-2: #4A5663;
+    --ink-3: #74818E;
+    --line: #D6DEE5;
+    --line-2: #C2CDD6;
+    --cold: #16559E;
+    --cold-soft: #E2EDF8;
+    --heat: #B8461B;
+    --heat-soft: #FBEADF;
+    --heat-line: #EBC3A9;
+
+    --f-latin: "Newsreader", Georgia, serif;
+    --f-thai: "IBM Plex Sans Thai", "Noto Sans Thai", ui-sans-serif, system-ui, sans-serif;
+    --f-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ground: #0E1318;
+      --surface: #161D25;
+      --ink: #E7EDF3;
+      --ink-2: #A3B1BE;
+      --ink-3: #7C8A97;
+      --line: #28323C;
+      --line-2: #36434F;
+      --cold: #7FB4EC;
+      --cold-soft: #152738;
+      --heat: #E9926A;
+      --heat-soft: #2E1C13;
+      --heat-line: #4A2E1F;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --ground: #0E1318;
+    --surface: #161D25;
+    --ink: #E7EDF3;
+    --ink-2: #A3B1BE;
+    --ink-3: #7C8A97;
+    --line: #28323C;
+    --line-2: #36434F;
+    --cold: #7FB4EC;
+    --cold-soft: #152738;
+    --heat: #E9926A;
+    --heat-soft: #2E1C13;
+    --heat-line: #4A2E1F;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background: var(--ground);
+    color: var(--ink);
+    font-family: var(--f-thai);
+    font-size: 15px;
+    line-height: 1.78;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    max-width: 900px;
+    margin: 0 auto;
+    padding-inline: 22px;
+    padding-block: 44px 64px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  /* masthead */
+
+  .masthead { display: flex; flex-direction: column; gap: 12px; }
+
+  .eyebrow {
+    font-family: var(--f-mono);
+    font-size: 0.688rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--cold);
+  }
+
+  h1 {
+    font-family: var(--f-latin);
+    font-size: clamp(2.1rem, 5.5vw, 2.9rem);
+    font-weight: 500;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    margin: 0;
+  }
+
+  .deck {
+    font-size: 1.0625rem;
+    color: var(--ink-2);
+    margin: 0;
+    max-width: 48ch;
+  }
+
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 26px;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    padding-block: 12px;
+    margin-top: 4px;
+  }
+
+  .meta div { display: flex; align-items: baseline; gap: 8px; }
+
+  .meta .k {
+    font-family: var(--f-mono);
+    font-size: 0.688rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+  }
+
+  .meta .v { font-size: 0.875rem; }
+
+  .flag {
+    font-family: var(--f-mono);
+    font-size: 0.688rem;
+    padding: 1px 7px;
+    border-radius: 3px;
+    background: var(--cold-soft);
+    color: var(--cold);
+  }
+
+  /* sections */
+
+  section { display: flex; flex-direction: column; gap: 12px; }
+
+  h2 {
+    font-family: var(--f-thai);
+    font-size: 1.125rem;
+    font-weight: 600;
+    line-height: 1.4;
+    margin: 0;
+    padding-top: 14px;
+    border-top: 2px solid var(--ink);
+    letter-spacing: -0.005em;
+  }
+
+  h3 {
+    font-size: 0.9375rem;
+    font-weight: 600;
+    margin: 0;
+    line-height: 1.5;
+  }
+
+  p { margin: 0; max-width: 62ch; }
+  ul { margin: 0; padding-left: 1.1rem; display: flex; flex-direction: column; gap: 6px; max-width: 62ch; }
+  li::marker { color: var(--ink-3); }
+
+  .lede {
+    font-size: 1.0625rem;
+    line-height: 1.75;
+    max-width: 58ch;
+  }
+
+  /* two-column */
+
+  .duo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: start;
+  }
+
+  @media (max-width: 680px) {
+    .duo { grid-template-columns: 1fr; gap: 26px; }
+  }
+
+  .col { display: flex; flex-direction: column; gap: 12px; }
+
+  /* callouts */
+
+  .note, .risk-box {
+    padding: 15px 17px;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  .note { background: var(--cold-soft); border-left: 3px solid var(--cold); }
+  .risk-box { background: var(--heat-soft); border-left: 3px solid var(--heat); }
+
+  .note .tag, .risk-box .tag {
+    font-family: var(--f-mono);
+    font-size: 0.625rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .note .tag { color: var(--cold); }
+  .risk-box .tag { color: var(--heat); }
+  .note p, .risk-box p { font-size: 0.9375rem; max-width: 58ch; }
+
+  /* tables */
+
+  .scroll { overflow-x: auto; max-width: 100%; }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9375rem;
+    min-width: 420px;
+  }
+
+  caption {
+    text-align: left;
+    font-family: var(--f-mono);
+    font-size: 0.625rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+    padding-bottom: 8px;
+  }
+
+  th, td {
+    text-align: left;
+    padding: 7px 12px 7px 0;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+  }
+
+  thead th {
+    font-family: var(--f-mono);
+    font-size: 0.6875rem;
+    font-weight: 500;
+    color: var(--ink-3);
+    border-bottom: 1px solid var(--line-2);
+  }
+
+  td.num, th.num {
+    font-family: var(--f-mono);
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+    padding-right: 0;
+    white-space: nowrap;
+  }
+
+  tr.total td {
+    border-bottom: none;
+    border-top: 2px solid var(--ink);
+    font-weight: 600;
+    padding-top: 9px;
+  }
+
+  td.good { color: var(--cold); font-weight: 600; }
+  td.bad { color: var(--heat); font-weight: 600; }
+
+  .sub { color: var(--ink-3); font-size: 0.8125rem; }
+
+  /* persona */
+
+  .persona {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .persona-name {
+    font-size: 1.0625rem;
+    font-weight: 600;
+    line-height: 1.3;
+  }
+
+  .persona ul { gap: 5px; font-size: 0.9375rem; }
+
+  /* timeline */
+
+  .timeline { display: flex; flex-direction: column; }
+
+  .phase {
+    display: grid;
+    grid-template-columns: 86px 1fr;
+    gap: 3px 14px;
+    padding-block: 11px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .phase:first-child { border-top: 1px solid var(--line); }
+
+  .phase-when {
+    font-family: var(--f-mono);
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--cold);
+    padding-top: 4px;
+  }
+
+  .phase p { font-size: 0.9375rem; line-height: 1.65; }
+
+  @media (max-width: 460px) {
+    .phase { grid-template-columns: 1fr; gap: 2px; }
+  }
+
+  /* terms */
+
+  .terms { display: flex; flex-direction: column; counter-reset: t; }
+
+  .term {
+    display: grid;
+    grid-template-columns: 22px 1fr;
+    gap: 14px;
+    padding-block: 11px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .term:first-child { border-top: 1px solid var(--line); }
+
+  .term::before {
+    counter-increment: t;
+    content: counter(t);
+    font-family: var(--f-mono);
+    font-size: 0.75rem;
+    color: var(--ink-3);
+    padding-top: 5px;
+  }
+
+  .term p { font-size: 0.9375rem; line-height: 1.65; }
+
+  /* risks */
+
+  .risks { display: flex; flex-direction: column; }
+
+  .risk {
+    padding-block: 11px;
+    border-bottom: 1px solid var(--heat-line);
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .risk:first-child { border-top: 1px solid var(--heat-line); }
+
+  .risk-title { font-weight: 600; font-size: 0.9375rem; color: var(--heat); }
+  .risk p { font-size: 0.9375rem; line-height: 1.65; }
+
+  /* close */
+
+  .close {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .close h2 { border-top: none; padding-top: 0; }
+
+  .foot {
+    border-top: 1px solid var(--line);
+    padding-top: 14px;
+    font-size: 0.75rem;
+    color: var(--ink-3);
+    line-height: 1.6;
+    max-width: 70ch;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; transition: none !important; }
+  }
+
+  @media print {
+    body { background: #fff; font-size: 10.5px; line-height: 1.6; }
+    .page { padding-block: 0; gap: 16px; max-width: none; }
+    h1 { font-size: 1.9rem; }
+    h2 { font-size: 0.95rem; padding-top: 8px; }
+    section { gap: 8px; break-inside: avoid; }
+    .note, .risk-box, .persona, .close { break-inside: avoid; }
+  }
+</style>
+
+<div class="page">
+
+  <header class="masthead">
+    <div class="eyebrow">บันทึกชวนหุ้นส่วน &middot; โคราช</div>
+    <h1>First Scoop</h1>
+    <p class="deck">ไอศกรีมโปรตีนสูงจากคอทเทจชีส ทำให้ดีจริง ขายเป็นสกู๊ปตามอีเวนต์ในหน้าร้อน</p>
+    <div class="meta">
+      <div><span class="k">จาก</span><span class="v">เรา</span></div>
+      <div><span class="k">ถึง</span><span class="v">[ชื่อเพื่อน]</span></div>
+      <div><span class="k">วันที่</span><span class="v">13 ก.ย. 2569</span></div>
+      <div><span class="k">สถานะ</span><span class="flag">ฉบับร่าง &mdash; ยังไม่ตัดสินใจอะไร</span></div>
+    </div>
+  </header>
+
+  <section>
+    <h2>สรุปสั้น ๆ</h2>
+    <p class="lede">อยากทำไอศกรีมโปรตีนสูงจากฐานคอทเทจชีส ใช้วัตถุดิบจริง ไม่ใส่อะไรสังเคราะห์ แล้วขายเป็นสกู๊ปตามอีเวนต์ในโคราช เริ่มหน้าร้อนปีหน้า</p>
+    <p>ไม่ใช่ร้าน ไม่ใช่ถ้วยวางขายในซูเปอร์ แค่บูธ ตู้แช่ และของที่อร่อยพอให้คนกลับมาซื้อซ้ำ งบ <strong>฿100,000</strong> สองคนรวมกัน เป้าหมายของฤดูกาลแรกคือพิสูจน์ว่าคน <strong>กินประจำ</strong> ไม่ใช่แค่ <strong>กินครั้งเดียวเพื่อถ่ายรูป</strong></p>
+    <p>อยากชวนคุณมาทำด้วยกัน แต่ก่อนจะตอบ อ่านหัวข้อ <em>อะไรทำให้เจ๊ง</em> ข้างล่างให้จบก่อน &mdash; อยากให้ปฏิเสธด้วยเหตุผลที่ถูก มากกว่าตอบตกลงด้วยเหตุผลที่ผิด</p>
+  </section>
+
+  <div class="duo">
+    <div class="col">
+      <section>
+        <h2>ลูกค้าคือใคร</h2>
+        <div class="persona">
+          <div class="persona-name">&ldquo;พลอย&rdquo; อายุ 26</div>
+          <ul>
+            <li>เสาร์&ndash;อาทิตย์วิ่งกับกลุ่ม ไม่ได้วิ่งเอาสถิติ วิ่งเอาเพื่อน</li>
+            <li>หลังวิ่งต้องเข้าคาเฟ่ทุกครั้ง ไปกัน 3&ndash;5 คน คนหนึ่งเลือกร้าน</li>
+            <li>จ่ายค่าเครื่องดื่ม/ของหวาน ฿150&ndash;250 โดยไม่คิดเยอะ</li>
+            <li>สนใจโปรตีนแบบหลวม ๆ ไม่ใช่สายเล่นกล้าม บอกเป้าต่อวันไม่ได้ด้วยซ้ำ</li>
+            <li>ไม่ยอมรู้สึกผิดกับการกินของหวาน</li>
+            <li>หาของกินจาก Reels/TikTok เปลี่ยนใจง่าย ตามเทรนด์</li>
+          </ul>
+        </div>
+        <div class="note">
+          <span class="tag">จุดที่สำคัญที่สุด</span>
+          <p>พลอยไม่ได้ต้องการ <strong>สารอาหาร</strong> เธอต้องการ <strong>ข้ออ้าง</strong> โปรตีนคือใบอนุญาตให้กินของหวานได้อย่างสบายใจ ไม่ใช่ตัวสินค้า ใครก็พิมพ์ &ldquo;20 กรัม&rdquo; ข้างถ้วยได้ แต่ไม่ใช่ทุกคนที่เป็นเจ้าของความรู้สึกนั้นได้</p>
+        </div>
+      </section>
+    </div>
+
+    <div class="col">
+      <section>
+        <h2>ทำอะไรขาย</h2>
+        <p>ฐานคอทเทจชีส น้ำตาลดิบ วานิลลาแท้ ไม่ใส่สารสังเคราะห์ โปรตีนในคอทเทจชีสเป็นเคซีนเป็นหลัก ซึ่งเป็นโปรตีนที่ดีจริง และเข้ากับเรื่องเล่าวัตถุดิบสะอาดโดยไม่ต้องมีส่วนผสมที่ใครต้องเปิดกูเกิลหา</p>
+        <h3>สองเรื่องที่แก้ไปแล้ว</h3>
+        <ul>
+          <li><strong>คอลลาเจนเป็นโปรตีนหลักไม่ได้</strong> ขาดทริปโตเฟน BCAA ต่ำ เป็นโปรตีนไม่สมบูรณ์ คนสายฟิตเนสรู้ทันและจะแคปไปล้อ</li>
+          <li><strong>คอลลาเจนก็ไม่ช่วยเนื้อสัมผัสอย่างที่คิด</strong> คอลลาเจนเปปไทด์ถูกทำมาให้ละลายโดยไม่เซ็ตตัว ตัวที่เซ็ตคือเจลาติน</li>
+        </ul>
+        <p><strong>โปรตีนจะมาจากอะไรยังเป็นคำถาม R&amp;D</strong> คอทเทจชีสล้วนได้ราว 8&ndash;14 ก./ที่ เรื่องเล่าสะอาดที่สุด ถ้าผสมเวย์หรือ MPC จะดันไป 15&ndash;20 ก.+ แต่ขัดกับ &ldquo;ไม่ใส่อะไรสังเคราะห์&rdquo; และอาจฝืดคอ ทดสอบทั้งสามแบบช่วง ก.พ.&ndash;มี.ค. แล้วให้รสชาติตัดสิน ไม่เลือกก่อนได้ชิม</p>
+        <div class="risk-box">
+          <span class="tag">ส่วนที่ยากที่สุด</span>
+          <p>โปรตีนทำให้ไอศกรีมเป็นเกล็ด สาก และแข็ง ตัวที่แก้ได้คือไขมันกับน้ำตาล ซึ่งเป็นสิ่งที่เรากำลังเอาออกพอดี ถ้าตักไม่ขึ้น = ไม่มีสินค้า แบรนด์ดีแค่ไหนก็ช่วยไม่ได้</p>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <section>
+    <h2>เรื่องเงิน</h2>
+    <p>คอทเทจชีสในไทยแพง เพราะเป็นของนำเข้าเฉพาะทาง ไม่ใช่ของโภคภัณฑ์ &mdash; Filata 200 ก. ราคา ฿185 เท่ากับ <strong>฿925 ต่อกิโล</strong> เลยลองคิดต้นทุนสกู๊ปเดียวกันสองแบบ สกู๊ปละ 110 ก. ขาย ฿120 ซึ่งน่าจะเป็นราคาที่เหมาะกับโคราช</p>
+
+    <div class="duo">
+      <div class="col">
+        <div class="scroll">
+          <table>
+            <caption>ต้นทุนต่อสกู๊ป &middot; 110 ก. ขาย ฿120</caption>
+            <thead>
+              <tr><th>วัตถุดิบ</th><th class="num">ซื้อชีส</th><th class="num">ทำชีสเอง</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>คอทเทจชีส (50 ก.)</td><td class="num">฿46</td><td class="num">฿13</td></tr>
+              <tr><td>นม + ครีม</td><td class="num">฿3</td><td class="num">฿3</td></tr>
+              <tr><td>น้ำตาลดิบ วานิลลา สารให้เนื้อ</td><td class="num">฿8</td><td class="num">฿8</td></tr>
+              <tr><td>โปรตีนที่เติม (ยังไม่สรุป)</td><td class="num">฿5</td><td class="num">฿5</td></tr>
+              <tr><td>ถ้วย + ช้อน</td><td class="num">฿8</td><td class="num">฿8</td></tr>
+              <tr class="total"><td>รวมต้นทุน</td><td class="num bad">฿70</td><td class="num good">฿37</td></tr>
+              <tr><td>สัดส่วนต้นทุนวัตถุดิบ</td><td class="num bad">58%</td><td class="num good">31%</td></tr>
+              <tr><td>เหลือเข้ากระเป๋า</td><td class="num bad">฿50</td><td class="num good">฿83</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="col">
+        <div class="note">
+          <span class="tag">เพราะงั้นเราต้องทำชีสเอง</span>
+          <p>คอทเทจชีสคือนม กรด ความร้อน แล้วกรอง นมไทย 5&ndash;6 ลิตรได้ชีสสด 1 กิโล ตกราว <strong>฿250/กก. แทนที่จะเป็น ฿925/กก.</strong></p>
+          <p>นอกจากถูกกว่า เรายังคุมขนาดเม็ดเคิร์ดและความชื้นเองได้ ซึ่งเป็นตัวตัดสินว่าไอศกรีมจะเนียนหรือสาก ไม่ต้องพึ่งผู้นำเข้า และได้เรื่องเล่าที่ดีกว่ามาก &mdash; &ldquo;เราทำชีสสดเองจากนมไทย&rdquo; ชนะ &ldquo;เราซื้อคอทเทจชีสนำเข้า&rdquo; ในทุกคอนเทนต์ที่คุณจะทำ</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll">
+      <table>
+        <caption>จุดคุ้มทุน &middot; เดือนละ 4 วันอีเวนต์ เก็บได้ ฿83 ต่อสกู๊ป</caption>
+        <thead>
+          <tr><th>กรณี</th><th class="num">ต่อเดือน</th><th class="num">สกู๊ป/เดือน</th><th class="num">ต่อวันอีเวนต์</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>แค่ให้อยู่รอด<br><span class="sub">ค่าบูธ ค่าขนส่ง ค่าเสื่อม &mdash; ไม่มีเงินเดือน</span></td>
+            <td class="num">฿13,500</td><td class="num">163</td><td class="num good">41</td>
+          </tr>
+          <tr>
+            <td>จ่ายเงินเดือนตัวเองจริง ๆ<br><span class="sub">คนละ ฿25,000 ต่อเดือน</span></td>
+            <td class="num">฿63,500</td><td class="num">765</td><td class="num bad">191</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p><strong>41 สกู๊ปต่อวันทำได้สบาย 191 คือบูธที่ขายดีจริง ๆ</strong> พูดตรง ๆ คือคุ้มทุนใน 2&ndash;3 เดือนแรกเป็นไปได้ แต่สองคนมีเงินเดือนกินจากธุรกิจนี้ในปีแรก &mdash; ยาก และถ้าเราเรียกมันว่า &ldquo;กำไร&rdquo; ทั้งที่ไม่มีใครรับเงินเดือน เท่ากับเอาแรงตัวเองไปอุดแล้วเรียกว่ากำไร</p>
+  </section>
+
+  <div class="duo">
+    <div class="col">
+      <section>
+        <h2>แผน</h2>
+        <div class="timeline">
+          <div class="phase">
+            <div class="phase-when">ตอนนี้&ndash;ม.ค.</div>
+            <div><p>ลองสูตรที่บ้าน หัดทำชีสให้เป็น โทรถามสาธารณสุขจังหวัดเรื่องใบอนุญาต โทรถามค่าบูธ และไปยืนนับสินค้าโปรตีนในตู้แช่ Tops/Villa ด้วยตาตัวเอง &mdash; ฟีด IG ของเราไม่ใช่การวิจัยตลาด มันคือกระจก</p></div>
+          </div>
+          <div class="phase">
+            <div class="phase-when">ก.พ.</div>
+            <div><p>ซื้อเครื่อง ล็อกสูตร จดทะเบียน คุณเริ่มทำแบรนด์และคอนเทนต์ชุดแรก ช่วงทดลองทำงานด้วยกันเริ่มตรงนี้</p></div>
+          </div>
+          <div class="phase">
+            <div class="phase-when">มี.ค.</div>
+            <div><p>อีเวนต์แรก 2&ndash;3 งาน เงียบ ๆ ตั้งใจให้พลาดแบบไม่มีใครถ่ายคลิป เก็บข้อมูลลูกค้าซ้ำตั้งแต่สกู๊ปแรกผ่าน LINE OA หรือบัตรสะสมแต้ม</p></div>
+          </div>
+          <div class="phase">
+            <div class="phase-when">เม.ย.&ndash;พ.ค.</div>
+            <div><p>หน้าร้อนเต็มที่ 8&ndash;10 งาน ดีมานด์ดีที่สุดของปีและระบบความเย็นโหดที่สุดของปี พร้อมกัน</p></div>
+          </div>
+          <div class="phase">
+            <div class="phase-when">มิ.ย.</div>
+            <div><p>จุดตัดสินใจ ดู <strong>อัตราซื้อซ้ำ</strong> ไม่ใช่ยอดขาย เกิน 30% = มีธุรกิจจริง ต่ำกว่า 10% = เป็นแค่กระแส ซึ่งเป็นคนละเรื่องและต้องคิดใหม่ กรุงเทพค่อยว่ากันหลังโคราชตอบว่าใช่</p></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="col">
+      <section>
+        <h2>อยากได้อะไรจากคุณ</h2>
+        <p>คุณเก่งกว่าเราเรื่องการตลาด คอนเทนต์ และคอมมูนิตี้ ซึ่งในธุรกิจนี้มันไม่ใช่งานเสริม มันคือช่องทางขายทั้งหมด <strong>คุณ:</strong> แบรนด์ คอนเทนต์ทั้งหมด ความสัมพันธ์กับกลุ่มวิ่งและยิมในโคราช และระบบลูกค้าซ้ำ เพราะเป็นตัวเลขที่การตัดสินใจเดือน มิ.ย. แขวนอยู่ทั้งหมด <strong>เรา:</strong> อาหาร สูตร ปฏิบัติการ และเงิน</p>
+        <h3>ข้อเสนอเรื่องหุ้น</h3>
+        <p class="sub" style="max-width:58ch">ตอนนี้เราแค่ตกลงว่า &ldquo;ทำด้วยกัน&rdquo; ซึ่งแปลว่าต่างคนต่างมีดีลคนละแบบอยู่ในหัว และไม่มีใครรู้ตัว อยากเคลียร์ตอนที่มันยังไม่มีมูลค่าและยังไม่มีใครมีเหตุผลต้องงก</p>
+        <div class="terms">
+          <div class="term"><div><p><strong>ทดลองก่อน เซ็นทีหลัง</strong> ทำ MVP ด้วยกัน 60&ndash;90 วันโดยยังไม่ตกลงหุ้น เราจะรู้จักวิธีทำงานของกันและกันจาก 8 สัปดาห์จริงมากกว่าคุยกันกี่รอบก็ตาม</p></div></div>
+          <div class="term"><div><p><strong>50/50 แต่แบ่งอำนาจตัดสินใจให้ชัด</strong> 50/50 เฉย ๆ ไม่มีทางออกเวลาเห็นไม่ตรงกัน และเราจะเห็นไม่ตรงกันแน่ ๆ สินค้า สูตร ปฏิบัติการ เงิน = เราตัดสิน แบรนด์ คอนเทนต์ คอมมูนิตี้ = คุณตัดสิน ใครดูแลเรื่องไหนคนนั้นชี้ขาด ไม่ต้องโหวต</p></div></div>
+          <div class="term"><div><p><strong>Vesting 3 ปี cliff 1 ปี</strong> ไม่ใช่ไม่ไว้ใจกัน แต่เป็นสิ่งที่ทำให้เราแบ่งหุ้นให้กันเยอะ ๆ ได้อย่างปลอดภัย ถ้าไม่มี แล้วใครคนหนึ่งถอนตัวเดือนที่ห้า อีกคนเสียไปครึ่งบริษัทตลอดไป</p></div></div>
+          <div class="term"><div><p><strong>เงินที่ลงคือเงินกู้ ไม่ใช่หุ้น</strong> ใครลงเท่าไหร่ใน ฿100,000 ได้คืนก่อนจากกำไร หุ้นมีไว้แลกแรงงาน ถ้าเอาเงินกับแรงมาปนกันจะเถียงกันสองปีว่าใครทุ่มมากกว่า</p></div></div>
+          <div class="term"><div><p><strong>เขียนเงื่อนไขตอนเลิกไว้เลย</strong> สองหน้าแบบบ้าน ๆ ก็พอ ถ้าใครอยากออกจะทำยังไง ใครซื้อใครได้ ตีมูลค่ากันประมาณไหน ตกลงตอนนี้ถูกมาก ไปเถียงกันปีที่สองแพงมาก</p></div></div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <section>
+    <h2>อะไรทำให้เจ๊ง</h2>
+    <p>หัวข้อนี้คือหัวข้อที่อยากให้คุณเถียงมากที่สุด</p>
+    <div class="risks">
+      <div class="risk">
+        <div class="risk-title">ตักไม่ขึ้น แข็งเป็นก้อน</div>
+        <p>ความเสี่ยงทางเทคนิคหลัก เรากำลังเอาไขมันกับน้ำตาลซึ่งเป็นตัวที่ทำให้ตักขึ้นออก แล้วใส่ตัวที่ทำให้เป็นเกล็ดเข้าไป ทุกอย่างที่เหลือไม่มีความหมายจนกว่าเรื่องนี้จะแก้ได้</p>
+      </div>
+      <div class="risk">
+        <div class="risk-title">โปรตีนอาจไม่ใช่จุดขายอย่างที่คิด</div>
+        <p>หลักฐานที่ดีที่สุดที่เรามีคือ Parameter แต่พอไปเช็กจริง ๆ มันคือเจลาโตอิตาเลียนไขมันเต็ม ไม่มีโปรตีนสักนิด สิ่งที่มันพิสูจน์คือคนไทยยอมจ่ายแพงให้ <strong>งานฝีมือกับเรื่องเล่า</strong> ไม่ใช่โปรตีน ถ้าเป็นแบบนั้น เราต้องแข่งเรื่องคุณภาพกับคนที่มีเครื่องมือดีกว่าเราเยอะ</p>
+      </div>
+      <div class="risk">
+        <div class="risk-title">กระแส ไม่ใช่นิสัย</div>
+        <p>ข้อใหญ่ที่สุด สมมติฐานของเราคือคน <em>กินประจำ</em> แต่ลูกค้าที่เราเลือกคือสายตามเทรนด์ที่ซื้อครั้งเดียว ถ่ายรูปสวย แท็กเรา แล้วไม่กลับมา นั่นไม่ใช่สินค้าไม่ดี แต่เป็นวิธีบริโภคของเขา อีเวนต์ขายความแปลกใหม่ ตู้เย็นที่บ้านขายความเคยชิน บูธที่คนแน่นไม่ได้พิสูจน์อะไรเรื่องการซื้อซ้ำเลย</p>
+      </div>
+      <div class="risk">
+        <div class="risk-title">เพดานของโคราช</div>
+        <p>โคราชถูก ให้อภัยความผิดพลาด และเรามีโอกาสเป็นเจ้าเดียวในเมือง แต่ซีนกลุ่มวิ่งกับคาเฟ่เล็กกว่ากรุงเทพมาก และพลอยจริง ๆ แล้วเป็นคนกรุงเทพ เราอาจพิสูจน์สินค้าได้แต่ตลาดเล็กเกินจะโตต่อ</p>
+      </div>
+      <div class="risk">
+        <div class="risk-title">ค้าปลีกคือธุรกิจที่สอง ไม่ใช่ขั้นต่อไป</div>
+        <p>ถ้าซื้อชีสมาทำ ถ้วยขายปลีกต้องตั้งราว ฿600&ndash;900 ถึงจะรอดส่วนแบ่งผู้จัดจำหน่าย ในตลาดที่ถ้วยพรีเมียมขายกัน ฿200&ndash;400 ทำชีสเองช่วยได้ แต่ค้าปลีกยังต้องใช้สูตรคนละแบบที่อยู่ในตู้แช่ซูเปอร์ได้เป็นสัปดาห์ บวก อย. และ GMP เต็มรูปแบบ จะไม่เขียนว่า &ldquo;แล้วค่อยขยายไปค้าปลีก&rdquo; เหมือนมันเป็นขั้นตอนถัดไป เพราะมันไม่ใช่</p>
+      </div>
+      <div class="risk">
+        <div class="risk-title">งบบาง และความร้อนอยู่ทั้งสองฝั่ง</div>
+        <p>฿100,000 สำรองแค่ ฿7,000 ไม่มีเครื่องระดับอุตสาหกรรม ไม่มีเงินเดือน นี่คืองบพิสูจน์ไอเดีย ไม่ใช่งบเปิดธุรกิจ &mdash; และเราควรพูดออกมาตรง ๆ แทนที่จะแกล้งไม่รู้ ยิ่งกว่านั้น หน้าร้อนคือดีมานด์สูงสุดและระบบความเย็นแย่สุดพร้อมกัน อีเวนต์กลางแจ้ง 35&deg;C+ ด้วยเครื่องระดับบ้าน ๆ ยังเป็นปัญหาที่เรายังไม่ได้แก้</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="close">
+    <h2>เอาไหม</h2>
+    <p>คิดว่ามีของจริงอยู่ในนี้ และเวอร์ชันที่ซื่อสัตย์ที่สุดของมันคือธุรกิจเล็ก ๆ ที่เริ่มจากอีเวนต์ ซึ่งจะพิสูจน์ตัวเองให้ได้สิทธิ์โตภายในเดือนมิถุนายน หรือบอกเราชัด ๆ ว่ามันไปไม่ได้ อยากรู้คำตอบนั้นพร้อมกับคุณมากกว่ารู้คนเดียว</p>
+    <p><strong>บอกมาว่าตรงไหนผิด โดยเฉพาะส่วนที่เรามั่นใจที่สุด</strong></p>
+  </div>
+
+  <div class="foot">
+    ตัวเลขตลาดและราคาอ้างอิงจาก: รายงานตลาดไอศกรีมไทย (IMARC), ตลาดไอศกรีมโปรตีนโลก (Polaris Market Research), ราคาคอทเทจชีส Gourmet Market Thailand และ Tops, ข้อมูล Parameter จาก Siam Paragon, สถิติกลุ่มวิ่งจาก Strava 2024 ผ่าน Time Out Bangkok และ Bangkok Post, ข้อมูลคอลลาเจนจาก UL Prospector และ Journal of Dairy Science, ข้อกำหนดใบอนุญาตผลิตอาหารจาก อย. &mdash; ส่วนต้นทุน จุดคุ้มทุน และงบประมาณเป็นการประมาณการของเราเองบนราคาข้างต้น เป็นสมมติฐาน ไม่ใช่ข้อเท็จจริง เถียงได้เต็มที่
+  </div>
+
+</div>
