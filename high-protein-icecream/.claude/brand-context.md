@@ -25,18 +25,64 @@ oversight.
   total startup budget — assume near-zero paid spend unless stated
   otherwise.
 
-## Positioning
+## WHY — the founding belief (confirmed by the founder, do not paraphrase away)
 
-**The reframe**: the customer doesn't want nutrition, she wants permission.
-Protein is the permission slip to eat dessert without guilt — it is not the
-product. Never lead with the protein gram count; lead with how good it is
-as ice cream, then reveal the protein.
+**The founder's own sentence, the origin of the whole brand:**
+> *"หึ้ย วันนี้อยากกินไอติมหวะ — เออ มีแบบที่รักสุขภาพมากกว่า งั้นกินอันนี้แล้วกัน"*
+> ("Ugh, I want ice cream today — oh, there's a healthier version, I'll have
+> that one.")
 
-**Working line**: *"Every sweet treat should be fully enjoyable."*
+The order matters: **the craving comes first, the product second.** The word
+"instead" (แทน) never appears. Most healthy-dessert brands sell *"craving
+something sweet? have this INSTEAD"* — the product as compromise. This brand
+sells *"want ice cream? here's ice cream, just made better"* — the product
+answers the craving rather than redirecting it.
 
-**What we are not**: a diet product, a supplement, a gym-bro brand, or
-positioned against "regular" ice cream as if regular ice cream is the
-enemy. The competitor is guilt, not other desserts.
+**The belief, stated:**
+> ของอร่อยไม่ต้องมีข้อแก้ตัว — Good things don't need an excuse.
+> It's ice cream. It has sugar. It is not a supplement, not a protein meal,
+> not something that's "good for you" eaten daily. But it's ice cream made
+> better — and wanting it today is not something to feel guilty about.
+
+**The enemy**: guilt after eating something delicious. Not competitors, not
+sugar, not other desserts.
+
+**Why this is differentiated**: most brands remove guilt by *claiming the
+product is pure* ("guilt-free!", "eat the whole pint!") — that's
+**conditional permission**, still playing by the guilt economy's rules, just
+found a loophole. This brand gives **unconditional permission**: you don't
+need to feel guilty because eating a treat was never wrong — and we won't
+lie to you to get you there.
+
+**The community already believes this.** The target run-club crowd does not
+exercise primarily for body shape — they run because it's fun and eat
+because it's fun; neither is the price of the other. They have already left
+the "earn your treat" economy. The brand's job is to say what they already
+believe more clearly than they say it themselves — not to create a new belief.
+
+### Banned language — never use, in any channel, ever
+
+"วิ่งเสร็จแล้วกินได้" · "earn your treat" · "กินได้ไม่ต้องรู้สึกผิด" ·
+"ไม่อ้วน" · "กินได้ไม่จำกัด" · "guilt-free"
+
+All of these drag the customer back into the punishment/reward economy they
+have already left. Nearly every protein brand talks this way — that's the gap.
+
+### Sugar position (confirmed)
+
+Labelling the sugar amount is fine — no hiding, answer honestly if asked.
+But sugar is **not a promotional angle**. Never market "low sugar." The
+line is: *don't conceal, but don't make it the sell.*
+
+**Accepted cost of this position**: the category's strongest marketing
+levers are off the table. Competitors willing to overclaim will grow faster
+early. This was accepted deliberately — do not quietly reintroduce those
+claims to chase short-term sales.
+
+**Why honesty is strategy, not just ethics**: overclaiming wins the first
+purchase, honesty wins the second — and the whole business is bet on the
+second (see Key Metric below). In a market as small as Korat, where the same
+30–50 people see everything, a caught lie is permanent.
 
 ## The customer — "Ploy," 26
 
@@ -52,6 +98,23 @@ enemy. The competitor is guilt, not other desserts.
   bet is that people eat this *regularly* — Ploy alone may only prove
   people eat it *once*. Every marketing skill below should ask "does this
   build a first-time sale or a second one?" and weight the second higher.
+
+**Early adopters (confirmed)**: people the founders already know personally
+in the Korat running/fitness scene. Fast and easy to reach — but they will
+say "อร่อยดีนะ" and never come back, which is worse than honest criticism.
+Always mix strangers into early events, and trust **behaviour** (unprompted
+repeat purchase) over **words**.
+
+**Real unfair advantage (revised — the founder's first answer was weaker)**:
+not "food and ops knowledge" (that's buyable — hire a chef — and it walks
+out with the person). The real ones are: (1) genuinely being *inside* the
+Korat run-club community rather than observing it, which a well-funded
+Bangkok brand cannot buy; (2) the two-person skill split (product/ops +
+brand/community); (3) accumulated fresh-cheese know-how from R&D. Be honest
+in any document: right now this is a **head start, not a moat** — it only
+becomes a moat once the community actually exists. Competitors can copy a
+recipe; they cannot copy relationships. That makes community-building a
+moat-building activity, not a marketing activity.
 
 ## Brand voice — TBD, flag when guessing
 

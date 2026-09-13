@@ -1,0 +1,573 @@
+<title>เราเชื่ออะไร</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;1,6..72,400&family=IBM+Plex+Sans+Thai:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+
+<style>
+  :root {
+    --ground: #F2F5F7;
+    --surface: #FFFFFF;
+    --ink: #121820;
+    --ink-2: #4A5663;
+    --ink-3: #74818E;
+    --line: #D6DEE5;
+    --line-2: #C2CDD6;
+    --cold: #16559E;
+    --cold-soft: #E2EDF8;
+    --heat: #B8461B;
+    --heat-soft: #FBEADF;
+    --heat-line: #EBC3A9;
+
+    --f-latin: "Newsreader", Georgia, serif;
+    --f-thai: "IBM Plex Sans Thai", "Noto Sans Thai", ui-sans-serif, system-ui, sans-serif;
+    --f-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ground: #0E1318;
+      --surface: #161D25;
+      --ink: #E7EDF3;
+      --ink-2: #A3B1BE;
+      --ink-3: #7C8A97;
+      --line: #28323C;
+      --line-2: #36434F;
+      --cold: #7FB4EC;
+      --cold-soft: #152738;
+      --heat: #E9926A;
+      --heat-soft: #2E1C13;
+      --heat-line: #4A2E1F;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --ground: #0E1318;
+    --surface: #161D25;
+    --ink: #E7EDF3;
+    --ink-2: #A3B1BE;
+    --ink-3: #7C8A97;
+    --line: #28323C;
+    --line-2: #36434F;
+    --cold: #7FB4EC;
+    --cold-soft: #152738;
+    --heat: #E9926A;
+    --heat-soft: #2E1C13;
+    --heat-line: #4A2E1F;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background: var(--ground);
+    color: var(--ink);
+    font-family: var(--f-thai);
+    font-size: 16px;
+    line-height: 1.85;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    max-width: 780px;
+    margin: 0 auto;
+    padding-inline: 22px;
+    padding-block: 52px 76px;
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+  }
+
+  /* masthead */
+
+  .masthead { display: flex; flex-direction: column; gap: 14px; }
+
+  .eyebrow {
+    font-family: var(--f-mono);
+    font-size: 0.688rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--cold);
+  }
+
+  h1 {
+    font-family: var(--f-thai);
+    font-size: clamp(2rem, 5.5vw, 2.7rem);
+    font-weight: 600;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+    margin: 0;
+  }
+
+  .deck {
+    font-size: 1.0625rem;
+    color: var(--ink-2);
+    margin: 0;
+    max-width: 46ch;
+  }
+
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    padding-block: 12px;
+    margin-top: 4px;
+  }
+
+  .meta div { display: flex; align-items: baseline; gap: 8px; }
+
+  .meta .k {
+    font-family: var(--f-mono);
+    font-size: 0.688rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+  }
+
+  .meta .v { font-size: 0.875rem; }
+
+  .flag {
+    font-family: var(--f-mono);
+    font-size: 0.688rem;
+    padding: 1px 7px;
+    border-radius: 3px;
+    background: var(--cold-soft);
+    color: var(--cold);
+  }
+
+  /* sections */
+
+  section { display: flex; flex-direction: column; gap: 16px; }
+
+  h2 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 1.45;
+    margin: 0;
+    padding-top: 18px;
+    border-top: 2px solid var(--ink);
+    letter-spacing: -0.01em;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 0;
+    line-height: 1.6;
+  }
+
+  p { margin: 0; max-width: 60ch; }
+  ul { margin: 0; padding-left: 1.15rem; display: flex; flex-direction: column; gap: 9px; max-width: 60ch; }
+  li::marker { color: var(--ink-3); }
+
+  strong { font-weight: 600; }
+
+  /* the big belief quote */
+
+  .belief {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--cold);
+    border-radius: 4px;
+    padding: 26px 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .belief p {
+    font-size: 1.1875rem;
+    line-height: 1.7;
+    font-weight: 500;
+    max-width: 46ch;
+  }
+
+  .belief .small {
+    font-size: 0.9375rem;
+    font-weight: 400;
+    color: var(--ink-2);
+  }
+
+  /* quote from the founder */
+
+  .said {
+    font-family: var(--f-thai);
+    font-size: 1.375rem;
+    line-height: 1.6;
+    font-weight: 500;
+    color: var(--cold);
+    padding-left: 20px;
+    border-left: 3px solid var(--cold);
+    max-width: 40ch;
+  }
+
+  /* callouts */
+
+  .note, .risk-box {
+    padding: 18px 20px;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .note { background: var(--cold-soft); border-left: 3px solid var(--cold); }
+  .risk-box { background: var(--heat-soft); border-left: 3px solid var(--heat); }
+
+  .note .tag, .risk-box .tag {
+    font-family: var(--f-mono);
+    font-size: 0.625rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .note .tag { color: var(--cold); }
+  .risk-box .tag { color: var(--heat); }
+  .note p, .risk-box p { font-size: 0.9375rem; max-width: 58ch; }
+
+  /* compare: them vs us */
+
+  .compare {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+
+  @media (max-width: 620px) { .compare { grid-template-columns: 1fr; } }
+
+  .compare > div {
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background: var(--surface);
+  }
+
+  .compare .who {
+    font-family: var(--f-mono);
+    font-size: 0.6875rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+  }
+
+  .compare .line { font-size: 1rem; font-weight: 500; line-height: 1.6; }
+  .compare .verdict { font-size: 0.875rem; color: var(--ink-2); }
+
+  .compare .us { border-color: var(--cold); }
+  .compare .us .who { color: var(--cold); }
+
+  /* banned words */
+
+  .banned { display: flex; flex-wrap: wrap; gap: 8px; }
+
+  .banned span {
+    font-size: 0.875rem;
+    padding: 4px 11px;
+    border-radius: 3px;
+    background: var(--heat-soft);
+    color: var(--heat);
+    border: 1px solid var(--heat-line);
+    text-decoration: line-through;
+    text-decoration-thickness: 1px;
+  }
+
+  /* how list */
+
+  .how { display: flex; flex-direction: column; counter-reset: h; }
+
+  .how-item {
+    display: grid;
+    grid-template-columns: 26px 1fr;
+    gap: 4px 16px;
+    padding-block: 16px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .how-item:first-child { border-top: 1px solid var(--line); }
+
+  .how-item::before {
+    counter-increment: h;
+    content: counter(h);
+    font-family: var(--f-mono);
+    font-size: 0.8125rem;
+    color: var(--cold);
+    padding-top: 5px;
+  }
+
+  .how-body { display: flex; flex-direction: column; gap: 6px; }
+  .how-body p { font-size: 0.9375rem; line-height: 1.75; }
+
+  /* lean canvas */
+
+  .canvas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(232px, 1fr));
+    gap: 14px;
+  }
+
+  .cell {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 17px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  .cell .en {
+    font-family: var(--f-mono);
+    font-size: 0.625rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+  }
+
+  .cell .th { font-size: 0.9375rem; font-weight: 600; line-height: 1.5; }
+  .cell p { font-size: 0.9375rem; line-height: 1.7; max-width: none; }
+
+  .cell.flagged { border-color: var(--heat-line); }
+  .cell.flagged .en { color: var(--heat); }
+
+  /* open questions */
+
+  .opens { display: flex; flex-direction: column; }
+
+  .open {
+    padding-block: 15px;
+    border-bottom: 1px solid var(--heat-line);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .open:first-child { border-top: 1px solid var(--heat-line); }
+  .open-title { font-weight: 600; font-size: 0.9375rem; color: var(--heat); }
+  .open p { font-size: 0.9375rem; line-height: 1.75; }
+
+  .foot {
+    border-top: 1px solid var(--line);
+    padding-top: 16px;
+    font-size: 0.8125rem;
+    color: var(--ink-3);
+    line-height: 1.7;
+    max-width: 64ch;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; transition: none !important; }
+  }
+</style>
+
+<div class="page">
+
+  <header class="masthead">
+    <div class="eyebrow">เอกสารที่ 1 จาก 3 &middot; Idea Generation</div>
+    <h1>เราเชื่ออะไร</h1>
+    <p class="deck">ก่อนจะคุยเรื่องสูตร เรื่องเงิน เรื่องขายที่ไหน — ขอเคลียร์ก่อนว่าเราทำเรื่องนี้ไปทำไม</p>
+    <div class="meta">
+      <div><span class="k">โปรเจกต์</span><span class="v">ไอติมโปรตีนสูง โคราช</span></div>
+      <div><span class="k">อัปเดต</span><span class="v">13 ก.ย. 2569</span></div>
+      <div><span class="k">สถานะ</span><span class="flag">ร่าง &mdash; แก้ได้ตลอด</span></div>
+    </div>
+  </header>
+
+  <section>
+    <h2>เรื่องนี้มันเริ่มจากอะไร</h2>
+    <p>ตอนที่ถามว่าทำไมถึงอยากทำเรื่องนี้ คำตอบที่ออกมาคือประโยคนี้ และเราจะเก็บมันไว้ทั้งประโยคเลย เพราะทั้งแบรนด์อยู่ในนี้หมดแล้ว:</p>
+
+    <div class="said">&ldquo;หึ้ย วันนี้อยากกินไอติมหวะ<br>&mdash; เออ มีแบบที่รักสุขภาพมากกว่า งั้นกินอันนี้แล้วกัน&rdquo;</div>
+
+    <p>ลองอ่านช้า ๆ อีกรอบแล้วดูลำดับในประโยค <strong>ความอยากมาก่อน สินค้ามาทีหลัง</strong></p>
+    <p>ไม่มีคำว่า &ldquo;แทน&rdquo; อยู่ในประโยคนี้เลยสักคำ ไม่ใช่ &ldquo;อยากกินของหวาน แต่ต้องดูแลสุขภาพ เลยกินอันนี้แทน&rdquo; แต่เป็น &ldquo;อยากกินไอติม &mdash; อ้าว มีแบบที่ดีกว่า งั้นเอาอันนี้&rdquo;</p>
+    <p>ฟังดูเหมือนเรื่องเล็ก แต่มันคือความต่างทั้งหมดระหว่างเรากับแบรนด์อื่นในหมวดนี้</p>
+
+    <div class="compare">
+      <div>
+        <div class="who">แบรนด์ของหวานสุขภาพส่วนใหญ่</div>
+        <div class="line">&ldquo;อยากกินของหวานเหรอ? กินอันนี้<u>แทน</u>สิ&rdquo;</div>
+        <div class="verdict">สินค้าคือการประนีประนอม เป็นตัวเลือกรอง เป็นของปลอบใจตอนที่คุณอดของจริง</div>
+      </div>
+      <div class="us">
+        <div class="who">ของเรา</div>
+        <div class="line">&ldquo;อยากกินไอติมเหรอ? นี่ไง ไอติม แค่มันทำมาดีกว่า&rdquo;</div>
+        <div class="verdict">ไม่ได้ไปลดความอยาก แต่ไปตอบความอยากตรง ๆ ด้วยของที่ดีกว่า</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>เราเชื่ออะไร</h2>
+
+    <div class="belief">
+      <p>ของอร่อยไม่ต้องมีข้อแก้ตัว</p>
+      <p class="small">มันคือไอติม มันมีน้ำตาล มันไม่ใช่อาหารเสริม ไม่ใช่มื้อโปรตีน กินทุกวันก็ไม่ได้แปลว่าดี<br>
+      แต่มันคือไอติมที่ทำมาดีกว่า &mdash; และการที่วันนี้เราอยากกินมัน ไม่ใช่เรื่องที่ต้องรู้สึกผิด</p>
+    </div>
+
+    <h3>ศัตรูของเราคืออะไร</h3>
+    <p>ไม่ใช่คู่แข่ง ไม่ใช่น้ำตาล ไม่ใช่ไอติมเจ้าอื่น</p>
+    <p><strong>ศัตรูคือความรู้สึกผิดหลังกินของอร่อย</strong></p>
+    <p>และนี่คือจุดที่เราต่างจากคนอื่นจริง ๆ &mdash; แบรนด์ส่วนใหญ่ลบความรู้สึกผิดด้วยการ<em>อ้างว่าสินค้ามันบริสุทธิ์</em> &ldquo;ไม่อ้วน!&rdquo; &ldquo;กินทั้งถ้วยได้เลย!&rdquo; นั่นคือการอนุญาตแบบ<strong>มีเงื่อนไข</strong> คือคุณมีสิทธิ์กินเพราะมันถูกทำให้สะอาดแล้ว ซึ่งแปลว่าเขายังเล่นตามกติกาเดิมอยู่ แค่หาช่องโหว่เจอ</p>
+    <p>ของเราคือการอนุญาตแบบ<strong>ไม่มีเงื่อนไข</strong> ไม่ต้องรู้สึกผิด เพราะการกินของอร่อยมันไม่ใช่เรื่องผิดตั้งแต่แรก และเราจะไม่โกหกเพื่อให้คุณรู้สึกดีขึ้นด้วย</p>
+
+    <h3>คำที่เราจะไม่ใช้ ตลอดไป</h3>
+    <div class="banned">
+      <span>วิ่งเสร็จแล้วกินได้</span>
+      <span>earn your treat</span>
+      <span>กินได้ไม่ต้องรู้สึกผิด</span>
+      <span>ไม่อ้วน</span>
+      <span>กินได้ไม่จำกัด</span>
+      <span>guilt-free</span>
+    </div>
+    <p>เหตุผล: กลุ่มที่เราจะขายให้ &mdash; คนที่มาวิ่งกันเสาร์อาทิตย์ &mdash; เขา<strong>ออกจากระบบนั้นไปแล้ว</strong> เขาไม่ได้วิ่งเพื่อเผาผลาญให้มีสิทธิ์กิน เขาวิ่งเพราะมันสนุก แล้วก็กินเพราะมันสนุก ทั้งสองอย่างคือความสุข ไม่ใช่อันนึงเป็นค่าผ่านทางของอีกอัน</p>
+    <p>ถ้าเราไปพูดว่า &ldquo;วิ่งเสร็จแล้วกินได้เลย ไม่ต้องรู้สึกผิด&rdquo; เท่ากับเรากำลังลากเขากลับเข้าไปในระบบที่เขาเดินออกมาแล้ว &mdash; ซึ่งแบรนด์โปรตีนเกือบทุกเจ้าพูดแบบนี้กันหมด นั่นคือช่องว่างของเรา</p>
+  </section>
+
+  <section>
+    <h2>ทำไมความซื่อสัตย์ถึงเป็นกลยุทธ์ ไม่ใช่แค่เรื่องความดี</h2>
+    <p>ตรงนี้สำคัญ เพราะมันไม่ใช่แค่ &ldquo;เราเป็นคนดีเลยไม่โกหก&rdquo; แต่มันคือสิ่งที่ตรงกับตัวเลขที่ธุรกิจเราต้องการที่สุดพอดี</p>
+    <p><strong>การโม้เกินจริงได้ยอดขายครั้งแรก ความซื่อสัตย์ได้ยอดขายครั้งที่สอง</strong></p>
+    <p>เวลาแบรนด์บอกว่า &ldquo;กินเท่าไหร่ก็ได้ ไม่อ้วน&rdquo; ลึก ๆ แล้วคนไม่ได้เชื่อหรอก แล้วความรู้สึกผิดมันกลับมาทีหลังหนักกว่าเดิม &mdash; พร้อมกับความรู้สึกว่าโดนหลอก แต่พอมีคนบอกตรง ๆ ว่า &ldquo;นี่คือของกินเล่นนะ มีน้ำตาล แค่ทำมาดีกว่าและโปรตีนเยอะกว่าชาวบ้าน&rdquo; คนถึงจะวางใจแล้วกินได้จริง ๆ แล้วก็กลับมาอีก</p>
+    <p>ทั้งธุรกิจนี้เดิมพันอยู่กับ<strong>ครั้งที่สอง</strong> ไม่ใช่ครั้งแรก (ดูช่อง &ldquo;ตัวเลขที่ดูจริง ๆ&rdquo; ข้างล่าง) ยิ่งในโคราชที่คนกลุ่มเดิม 30&ndash;50 คนเห็นทุกอย่างที่เราโพสต์ การโกหกถูกจับได้เร็วมากและราคาแพงมาก</p>
+
+    <div class="risk-box">
+      <span class="tag">ราคาที่ต้องจ่าย &mdash; ต้องยอมรับตั้งแต่วันนี้</span>
+      <p>จุดยืนนี้แปลว่าเราใช้เครื่องมือการตลาดที่แรงที่สุดในหมวดนี้ไม่ได้เลย คำว่า &ldquo;ไม่อ้วน&rdquo; &ldquo;กินได้ไม่จำกัด&rdquo; &ldquo;สุขภาพดี&rdquo; ตัดทิ้งหมด <strong>คู่แข่งที่ยอมโม้จะโตเร็วกว่าเราในช่วงแรกแน่นอน</strong> ต้องโอเคกับเรื่องนี้ตั้งแต่ตอนนี้ ไม่ใช่มาเสียใจตอนเห็นเจ้าอื่นขายดีกว่าในเดือนที่สาม</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>เราทำมันต่างยังไง</h2>
+    <div class="how">
+      <div class="how-item"><div class="how-body">
+        <h3>ทำชีสเองจากนมไทย</h3>
+        <p>คอทเทจชีสนำเข้าในไทยแพงมาก (~฿925/กก.) แต่ชีสสดมันคือนม กรด ความร้อน แล้วกรอง นมไทย 5&ndash;6 ลิตรได้ชีส 1 กิโล ตกราว ฿250/กก. &mdash; <strong>ถูกกว่า 3&ndash;4 เท่า</strong> และที่สำคัญกว่าเงิน คือเราคุมขนาดเม็ดเคิร์ดกับความชื้นเองได้ ซึ่งเป็นตัวตัดสินว่าไอติมจะเนียนหรือสาก</p>
+      </div></div>
+      <div class="how-item"><div class="how-body">
+        <h3>ไม่ใส่สารสังเคราะห์ ใช้ของจริง</h3>
+        <p>วานิลลาแท้ น้ำตาลดิบ ไม่มีส่วนผสมที่ต้องเปิดกูเกิลหาว่าคืออะไร ต้นทุนสูงกว่าและอายุสั้นกว่า แต่มันคือสิ่งเดียวที่ทำให้จุดยืนเรื่อง &ldquo;ไม่โกหก&rdquo; มีน้ำหนักจริง</p>
+      </div></div>
+      <div class="how-item"><div class="how-body">
+        <h3>เริ่มจากอีเวนต์ ขายแบบเจอหน้า</h3>
+        <p>ออกบูธตามงาน ตลาด กลุ่มวิ่ง ได้เห็นหน้าคนกิน ได้ยินปฏิกิริยาตอนคำแรกจริง ๆ ไม่ต้องรอรีวิว &mdash; และ<strong>ระยะยาวมองการเข้า retail store ไว้เป็นทางโต</strong> ถ้าทำได้ แต่ยังไม่ใช่ตอนนี้</p>
+      </div></div>
+      <div class="how-item"><div class="how-body">
+        <h3>ไม่เอาน้ำตาลมาเป็นจุดขาย</h3>
+        <p>ติดฉลากบอกปริมาณได้ ไม่ปิดบัง ใครถามตอบตรง &mdash; แต่จะไม่โปรโมทว่า &ldquo;น้ำตาลน้อย&rdquo; เพราะนั่นไม่ใช่เรื่องที่เราขาย เราขายไอติมที่อร่อย ที่มีโปรตีนเยอะกว่าปกติ จบ</p>
+      </div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>แล้วมันคืออะไรกันแน่</h2>
+    <p>ไอติมโปรตีนสูงฐานคอทเทจชีส สกู๊ปละประมาณ 110 กรัม ขายราว ฿120 ตามอีเวนต์ในโคราชก่อน โปรตีนมาจากอะไร &mdash; คอทเทจชีสล้วน หรือผสมอย่างอื่น &mdash; ยังเป็นคำถามที่ต้องไปทดสอบเอาช่วง ก.พ.&ndash;มี.ค. แล้วให้รสชาติตัดสิน</p>
+
+    <div class="note">
+      <span class="tag">ข้อสังเกตที่อาจยังไม่ทันคิด</span>
+      <p>พอเราไม่ได้จะทำ &ldquo;อาหารสุขภาพ&rdquo; แต่จะทำ &ldquo;ไอติมที่ทำมาดีกว่า&rdquo; &mdash; <strong>โจทย์ R&amp;D มันง่ายลงทันที</strong></p>
+      <p>เราไม่ต้องไล่ให้ได้โปรตีน 20 กรัมและน้ำตาล 0 ซึ่งเป็นสาเหตุที่ทำให้ไอติมโปรตีนทั่วไปแข็งเป็นหินและเป็นเกล็ด (เพราะน้ำตาลกับไขมันคือตัวที่ทำให้ตักขึ้น) เราแค่ต้องทำให้มัน<strong>อร่อยจริง</strong>และมีโปรตีนมากกว่าไอติมทั่วไปอย่างมีนัยสำคัญ น้ำตาลที่เหลืออยู่ในสูตรกลายเป็นสิ่งที่เรา<em>ตั้งใจเก็บไว้</em>เพื่อเนื้อสัมผัส ไม่ใช่สิ่งที่ต้องแอบขอโทษ</p>
+      <p>พูดอีกแบบ: ความเชื่อของเราเพิ่งช่วยแก้ปัญหาทางเทคนิคที่ใหญ่ที่สุดของสินค้าไปโดยไม่ได้ตั้งใจ</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Lean Canvas &mdash; ทั้งหมดในหน้าเดียว</h2>
+    <p>เขียนเป็นภาษาคน ช่องไหนที่กรอบสีส้มคือช่องที่ยังไม่แน่น ต้องกลับมาแก้</p>
+
+    <div class="canvas">
+      <div class="cell">
+        <div class="en">Problem</div>
+        <div class="th">ปัญหาที่เราแก้</div>
+        <p>อยากกินของหวานแล้วรู้สึกผิด / ของหวานโปรตีนที่มีอยู่รสชาติไม่ได้เรื่องหรือโม้เกินจริง / โคราชแทบไม่มีตัวเลือกเลย</p>
+      </div>
+      <div class="cell">
+        <div class="en">Customer Segments</div>
+        <div class="th">ลูกค้าคือใคร</div>
+        <p>คนอายุ 25&ndash;35 ที่วิ่ง/ออกกำลังกายเป็นกิจกรรมสังคม ไม่ได้ทำเพื่อรูปร่างเป็นหลัก ยังกินของหวาน เข้าคาเฟ่ ถ่ายรูปลง IG</p>
+      </div>
+      <div class="cell">
+        <div class="en">Early Adopters</div>
+        <div class="th">10 คนแรกสุด</div>
+        <p>คนในกลุ่มวิ่ง/ออกกำลังกายที่เรารู้จักอยู่แล้ว &mdash; ง่ายที่สุด เร็วที่สุด แต่ต้องระวังเรื่อง feedback (ดูข้างล่าง)</p>
+      </div>
+      <div class="cell">
+        <div class="en">Unique Value Proposition</div>
+        <div class="th">เราให้อะไรที่คนอื่นไม่ให้</div>
+        <p>ไอติมที่อร่อยจริงและโปรตีนสูง โดยไม่ต้องโกหกว่ามันเป็นอาหารสุขภาพ &mdash; ของอร่อยที่ไม่ต้องมีข้อแก้ตัว</p>
+      </div>
+      <div class="cell">
+        <div class="en">Solution</div>
+        <div class="th">ทางแก้</div>
+        <p>ไอติมฐานคอทเทจชีสที่ทำชีสเอง ไม่ใส่สารสังเคราะห์ ขายสดเป็นสกู๊ปตามอีเวนต์</p>
+      </div>
+      <div class="cell">
+        <div class="en">Channels</div>
+        <div class="th">ขายที่ไหน / คนรู้จักเราจากไหน</div>
+        <p>บูธตามอีเวนต์+ตลาด / กลุ่มวิ่ง / LINE สำหรับลูกค้าประจำ / IG กับ TikTok &mdash; ระยะยาวมอง retail store</p>
+      </div>
+      <div class="cell">
+        <div class="en">Revenue Streams</div>
+        <div class="th">เงินเข้าจากไหน</div>
+        <p>ขายสกู๊ปหน้าบูธ ~฿120 ต่อ 110 กรัม เงินสดทันที ไม่มีเครดิต ไม่มีคนกลาง</p>
+      </div>
+      <div class="cell">
+        <div class="en">Cost Structure</div>
+        <div class="th">เงินออกไปไหน</div>
+        <p>ต้นทุนของ ~฿37/สกู๊ป ถ้าทำชีสเอง (ถ้าซื้อชีสคือ ฿70 ซึ่งไปไม่รอด) + ค่าบูธ + ค่าขนส่ง + เครื่องมือ ~฿100,000 ตอนเริ่ม</p>
+      </div>
+      <div class="cell">
+        <div class="en">Key Metrics</div>
+        <div class="th">ตัวเลขที่ดูจริง ๆ</div>
+        <p><strong>อัตราการกลับมาซื้อซ้ำ</strong> ไม่ใช่ยอดขายวันนั้น &mdash; เกิน 30% = มีธุรกิจจริง ต่ำกว่า 10% = เป็นแค่กระแส</p>
+      </div>
+      <div class="cell flagged">
+        <div class="en">Unfair Advantage</div>
+        <div class="th">อะไรที่คนอื่นลอกยาก</div>
+        <p>เราอยู่ในคอมมูนิตี้กลุ่มวิ่งจริง ไม่ได้มองจากข้างนอก &mdash; แบรนด์ทุนหนาจากกรุงเทพซื้อเรื่องนี้ไม่ได้ + การแบ่งงานสองคนที่ลงตัว (คนนึงคุมของ คนนึงคุมแบรนด์) + ความรู้ทำชีสที่จะสะสมจาก R&amp;D</p>
+      </div>
+    </div>
+
+    <div class="risk-box">
+      <span class="tag">ต้องพูดตรง ๆ เรื่อง Unfair Advantage</span>
+      <p>ตอนนี้เรามี &ldquo;<strong>การออกตัวก่อน</strong>&rdquo; ยังไม่ใช่ &ldquo;<strong>กำแพง</strong>&rdquo; ความรู้เรื่องอาหารกับการบริหารเป็นของดี แต่มันซื้อได้ (จ้างเชฟ จ้างที่ปรึกษา) และมันเดินออกจากบริษัทไปพร้อมกับตัวคน</p>
+      <p>สิ่งเหล่านี้จะกลายเป็นกำแพงจริงก็ต่อเมื่อ<strong>คอมมูนิตี้ถูกสร้างขึ้นมาแล้ว</strong> เพราะคู่แข่งลอกสูตรได้ แต่ลอกความสัมพันธ์ไม่ได้ &mdash; แปลว่างานสร้างคอมมูนิตี้ไม่ใช่งานการตลาด มันคืองานสร้างกำแพง</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>อะไรที่ยังไม่รู้ / ยังตอบไม่ได้</h2>
+    <p>เขียนไว้ตรงนี้เพื่อไม่ให้หลอกตัวเอง</p>
+    <div class="opens">
+      <div class="open">
+        <div class="open-title">โปรตีนจะมาจากอะไร</div>
+        <p>คอทเทจชีสล้วนได้ราว 8&ndash;14 กรัมต่อที่ เรื่องเล่าสะอาดที่สุด ถ้าผสมเวย์หรือ milk protein จะดันไป 15&ndash;20 กรัม+ แต่ขัดกับ &ldquo;ไม่ใส่สารสังเคราะห์&rdquo; และอาจฝืดคอ &mdash; ทดสอบ ก.พ.&ndash;มี.ค. ให้รสชาติตัดสิน ไม่เลือกก่อนได้ชิม</p>
+      </div>
+      <div class="open">
+        <div class="open-title">ตักขึ้นไหม</div>
+        <p>ความเสี่ยงทางเทคนิคที่ใหญ่ที่สุดและยังไม่ได้พิสูจน์เลยสักครั้ง โปรตีนทำให้ไอติมแข็งและเป็นเกล็ด ถ้าแก้ไม่ได้ ทุกอย่างในเอกสารนี้ไม่มีความหมาย</p>
+      </div>
+      <div class="open">
+        <div class="open-title">เข้า retail store ได้จริงไหม และเมื่อไหร่</div>
+        <p>เป็นความตั้งใจระยะยาว ไม่ใช่แผนปีนี้ โจทย์ที่ต้องแก้ก่อน: ที่ต้นทุนตอนนี้ ถ้วยขายปลีกต้องตั้ง ฿600&ndash;900 ถึงจะรอดส่วนแบ่งคนกลาง ในตลาดที่ถ้วยพรีเมียมขาย ฿200&ndash;400 บวกกับต้องมี อย./GMP และสูตรต้องอยู่ในตู้แช่ซูเปอร์ได้เป็นสัปดาห์ &mdash; ยกไปคิดจริงจังตอนทำ Feasibility</p>
+      </div>
+      <div class="open">
+        <div class="open-title">เพื่อนจะไม่บอกเราว่ามันไม่อร่อย</div>
+        <p>ลูกค้า 10 คนแรกเป็นคนรู้จัก ซึ่งดีเพราะเร็วและช่วยบอกต่อ แต่อันตรายเพราะเขาจะบอกว่า &ldquo;ดีนะ&rdquo; แล้วไม่กลับมาอีก ซึ่งแย่กว่าโดนด่าตรง ๆ &mdash; อีเวนต์แรก ๆ ต้องมีคนแปลกหน้าปนอยู่เสมอ และให้เชื่อ<strong>พฤติกรรม</strong> (ซื้อซ้ำเองโดยไม่มีใครชวน) ไม่ใช่<strong>คำพูด</strong></p>
+      </div>
+      <div class="open">
+        <div class="open-title">ต้องรู้ตัวเลขน้ำตาลของตัวเอง</div>
+        <p>เราไม่ปิดบัง แต่ถ้าลูกค้าถามแล้วตอบไม่ได้ จุดยืน &ldquo;ไม่โกหก&rdquo; จะดูกลวงทันที เตรียมตัวเลขไว้ให้พร้อมตั้งแต่วันแรกที่เปิดบูธ</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="foot">
+    เอกสารนี้คือส่วนที่ 1 จาก 3 &mdash; ต่อไปคือ <strong>Market Research</strong> (ตลาดจริงเป็นยังไง ใครอยู่ตรงไหนบ้าง) และ <strong>Feasibility Study</strong> (ทำได้จริงไหม ด้วยเงินเท่านี้ เวลาเท่านี้) &mdash; ตัวเลขต้นทุนและราคาที่อ้างถึงมาจากแผนธุรกิจฉบับก่อนหน้า เป็นการประมาณการ ไม่ใช่ข้อเท็จจริง เถียงได้ทุกตัว
+  </div>
+
+</div>
