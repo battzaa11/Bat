@@ -6,6 +6,26 @@ time. Update it as decisions actually get made — this is a living file, not
 a one-time brief. Anything marked TBD is a real open question, not an
 oversight.
 
+## ดูข้อมูลลึกได้ที่ไหน
+
+- `knowledge-base/competitors.md` — ฐานข้อมูลคู่แข่งรายเจ้า ราคา จุดยืน
+  **อ่านก่อนตัดสินใจเรื่องราคาหรือการวางตำแหน่งเสมอ**
+- `knowledge-base/personas.md` — กลุ่มเป้าหมาย 3 กลุ่ม + เพอร์โซนา กทม./โคราช
+- `knowledge-base/accounts-to-watch.md` — บัญชีสาธารณะจริง (ต้นแบบ + คนที่จะติดต่อ)
+- `market-research-th.html` — บทวิเคราะห์ตลาดเชิงเล่าเรื่อง (เอกสารที่ 2)
+- `concept-th.html` — WHY / คอนเซปต์ / Lean Canvas (เอกสารที่ 1)
+
+## ⚠️ ข้อเท็จจริงที่เคยเข้าใจผิด — ห้ามพูดซ้ำ
+
+**"ไทยยังไม่มีไอติมโปรตีน" เป็นข้อมูลผิด** มีอยู่แล้วอย่างน้อย 4 เจ้า และ
+Molly Ally มีหน้าร้านใน EmQuartier/The Circle ขาย **฿89/ถ้วย** ซึ่ง**ถูกกว่า
+ราคาที่เราวางไว้ (฿120) อยู่ 35%**
+
+ช่องว่างที่พูดได้จริงมีสามข้อ และทั้งสามข้อ**ลอกได้ภายใน 1 ฤดูกาล**:
+1. ยังไม่มีใครวางตัวเป็น*ของอร่อย*แทน*ของสุขภาพ*
+2. ยังไม่มีใครอยู่โคราช
+3. ยังไม่มีใครตักขายสดตามอีเวนต์
+
 ## The business
 
 - **What**: High-protein ice cream, cottage-cheese base, no artificial
