@@ -1,0 +1,430 @@
+<title>สรุปโปรเจกต์ไอติมโปรตีน</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;700&display=swap">
+
+<style>
+  :root {
+    --paper: #FFFFFF;
+    --ink: #1A1A1A;
+    --ink-2: #555555;
+    --ink-3: #888888;
+    --line: #DDDDDD;
+    --line-2: #BBBBBB;
+    --alert: #B02A16;
+    --wash: #F5F5F5;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background: #EDEDED;
+    color: var(--ink);
+    font-family: Arial, "Noto Sans Thai", Helvetica, sans-serif;
+    font-size: 15px;
+    line-height: 1.72;
+    -webkit-font-smoothing: antialiased;
+    padding-block: 28px;
+    padding-inline: 16px;
+  }
+
+  .sheet {
+    background: var(--paper);
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 44px 48px 40px;
+    border: 1px solid var(--line);
+  }
+
+  @media (max-width: 620px) {
+    body { padding-block: 0; padding-inline: 0; }
+    .sheet { padding: 26px 18px 30px; border: none; }
+  }
+
+  header { border-bottom: 2px solid var(--ink); padding-bottom: 14px; margin-bottom: 24px; }
+
+  h1 { font-size: 21px; font-weight: 700; margin: 0 0 5px; line-height: 1.35; letter-spacing: -0.01em; }
+  .sub { font-size: 13px; color: var(--ink-2); margin: 0; }
+
+  section { margin-bottom: 26px; }
+
+  h2 {
+    font-size: 14px;
+    font-weight: 700;
+    margin: 0 0 11px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid var(--line);
+    line-height: 1.5;
+  }
+
+  h3 { font-size: 13.5px; font-weight: 700; margin: 16px 0 7px; line-height: 1.5; }
+
+  p { margin: 0 0 9px; }
+  p:last-child { margin-bottom: 0; }
+
+  ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 9px; }
+  li { padding-left: 15px; position: relative; }
+  li::before {
+    content: ""; position: absolute; left: 0; top: 10px;
+    width: 5px; height: 5px; background: var(--ink); border-radius: 50%;
+  }
+
+  b { font-weight: 700; }
+  .why { color: var(--ink-2); }
+  .why::before { content: "— "; }
+  .no { color: var(--alert); font-weight: 700; }
+  .no-dot::before { background: var(--alert); }
+
+  /* the one-line belief */
+  .belief {
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.55;
+    padding: 16px 20px;
+    border-left: 4px solid var(--ink);
+    background: var(--wash);
+  }
+  .belief-note { font-size: 13.5px; color: var(--ink-2); margin-top: 10px; }
+
+  /* tables */
+  .scroll { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 13.5px; min-width: 440px; }
+  th {
+    text-align: left; font-weight: 700; padding: 7px 10px 7px 0;
+    border-bottom: 1.5px solid var(--ink); font-size: 12.5px; vertical-align: bottom;
+  }
+  td { padding: 7px 10px 7px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+  td:last-child, th:last-child { padding-right: 0; }
+  .num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .tot td { font-weight: 700; border-bottom: none; border-top: 1.5px solid var(--ink); }
+  caption {
+    text-align: left; font-size: 12px; color: var(--ink-3);
+    padding-bottom: 7px; font-weight: 400;
+  }
+
+  /* market landscape entries */
+  .brand { padding: 13px 0; border-bottom: 1px solid var(--line); }
+  .brand:first-of-type { border-top: 1px solid var(--line); }
+  .brand-name { font-weight: 700; font-size: 14px; }
+  .brand-concept { color: var(--ink-2); font-size: 13.5px; margin: 3px 0 7px; }
+  .pm { display: flex; flex-direction: column; gap: 3px; font-size: 13.5px; }
+  .pm div { padding-left: 18px; position: relative; }
+  .pm .p::before { content: "+"; position: absolute; left: 0; font-weight: 700; }
+  .pm .m::before { content: "−"; position: absolute; left: 0; font-weight: 700; color: var(--alert); }
+
+  /* persona cards */
+  .who { padding: 13px 0; border-bottom: 1px solid var(--line); }
+  .who:first-of-type { border-top: 1px solid var(--line); }
+  .who-handle { font-weight: 700; font-size: 14px; }
+  .who-meta { font-size: 12.5px; color: var(--ink-3); margin: 2px 0 6px; }
+
+  .takeaway {
+    margin-top: 11px; padding: 11px 14px; background: var(--wash);
+    font-size: 13.5px; line-height: 1.65;
+  }
+
+  .flag {
+    display: inline-block; font-size: 11.5px; padding: 1px 6px;
+    border: 1px solid var(--line-2); color: var(--ink-2); margin-left: 5px;
+    vertical-align: middle; white-space: nowrap;
+  }
+
+  footer {
+    margin-top: 28px; padding-top: 12px; border-top: 1px solid var(--line);
+    font-size: 11.5px; color: var(--ink-3); line-height: 1.6;
+  }
+
+  @media print {
+    @page { size: A4; margin: 14mm; }
+    body { background: #fff; padding: 0; font-size: 10pt; line-height: 1.55; }
+    .sheet { border: none; padding: 0; max-width: none; }
+    section { margin-bottom: 15px; break-inside: avoid; }
+    ul { gap: 5px; }
+    h1 { font-size: 15pt; }
+    h2 { font-size: 10.5pt; margin-bottom: 8px; }
+    .belief { font-size: 13pt; background: none; }
+    .takeaway { background: none; border-left: 3px solid var(--line-2); }
+    table { min-width: 0; }
+  }
+</style>
+
+<div class="sheet">
+
+  <header>
+    <h1>ไอติมโปรตีนสูง — สรุปโปรเจกต์</h1>
+    <p class="sub">ย่อจากเอกสาร &ldquo;เราเชื่ออะไร&rdquo; + &ldquo;ตลาดจริงเป็นยังไง&rdquo; &middot; แก้ครั้งที่ 2 &middot; 13 ก.ย. 2569</p>
+  </header>
+
+  <section>
+    <h2>1. เราจะทำอะไร</h2>
+    <ul>
+      <li><b>ไอติมโปรตีนสูง ที่ใช้คอทเทจชีสเป็นฐาน</b>
+        <span class="why">คอทเทจชีสคือชีสสดชนิดหนึ่ง โปรตีนสูงตามธรรมชาติ รสไม่จัด ทำให้เอามาทำไอติมได้โดยไม่ต้องพึ่งผงโปรตีน ซึ่งเป็นตัวที่ทำให้ไอติมโปรตีนทั่วไปมีรสแปลกและเนื้อสาก</span></li>
+      <li><b>ทำชีสเองจากนมไทย ไม่ซื้อคอทเทจชีสนำเข้า</b>
+        <span class="why">ถูกกว่า 3&ndash;4 เท่า และคุมความเนียนของเนื้อไอติมเองได้ ซึ่งเป็นจุดที่เราตั้งใจจะชนะ</span></li>
+      <li><b>ไม่ใส่สารสังเคราะห์ ใช้ของจริง</b>
+        <span class="why">วานิลลาแท้ น้ำตาลดิบ ไม่มีส่วนผสมที่ต้องเปิดกูเกิลหาว่าคืออะไร</span></li>
+      <li><b>ขายตักสดต่อหน้าในงานอีเวนต์</b> ยังไม่เปิดร้าน ยังไม่วางขายในห้าง
+        <span class="why">อีเวนต์คือวิธีทดสอบที่ถูกที่สุด และเป็นทางเดียวที่ได้เห็นหน้าคนซื้อกับได้ยินปฏิกิริยาตอนคำแรกจริง ๆ</span></li>
+    </ul>
+    <div class="takeaway">
+      <b>ราคาและขนาดสกู๊ปยังไม่กำหนด</b> จะตัดสินหลังได้สูตรจริงแล้ว &mdash; ตัวเลขในหัวข้อ 6 ใช้ราคาสมมติเพื่อคำนวณเท่านั้น
+    </div>
+  </section>
+
+  <section>
+    <h2>2. เราเชื่ออะไร</h2>
+    <div class="belief">ออกกำลังกายสนุก ของกินก็ต้องอร่อย</div>
+    <p class="belief-note">ทั้งสองอย่างคือความสุข ไม่ใช่อันหนึ่งเป็นค่าผ่านทางของอีกอัน &mdash; เพราะงั้นเราจะ<span class="no">ไม่พูดว่า &ldquo;วิ่งเสร็จแล้วกินได้&rdquo;</span> หรือ &ldquo;กินได้ไม่ต้องรู้สึกผิด&rdquo; เด็ดขาด</p>
+  </section>
+
+  <section>
+    <h2>3. ตัวอย่างกลุ่มลูกค้า</h2>
+    <p style="color:var(--ink-2);font-size:13.5px">คนแบบไหนที่น่าจะซื้อของเรา &mdash; ดูจากคนจริงที่มีตัวตนอยู่แล้ว ไม่ใช่เดาเอง</p>
+
+    <div class="who">
+      <div class="who-handle">@kiekiekieee <span class="flag">ต้นแบบไลฟ์สไตล์</span></div>
+      <div class="who-meta">Kie Chanakarn &middot; IG 151K &middot; TikTok 370K &middot; เทรนเนอร์มีใบรับรอง ACE</div>
+      <p>เธอเรียกตัวเองว่า <b>&ldquo;เทรนเนอร์นักกิน&rdquo;</b> และเขียนในโปรไฟล์ว่า <b>&ldquo;Foodie who lifts &amp; run and move for fun&rdquo;</b> &mdash; วิ่งเช้าวันอาทิตย์ 13 โล ซ้อม Hyrox รีวิวชุดวิ่ง และแนะนำนมโปรตีน</p>
+      <p class="why">สามคำในประโยคนั้นคือทั้งหมดของกลุ่มเป้าหมายเรา: กินคือตัวตน ออกกำลังกายคือตัวตน และทำเพราะสนุก ไม่ใช่เพื่อหุ่น</p>
+      <div class="takeaway"><b>แต่เธอไม่ใช่ลูกค้า เธอคือต้นแบบ</b> &mdash; คนมีผู้ติดตาม 370K ไม่ใช่ลูกค้าทั่วไป ลูกค้าจริงของเราคือ<b>คนที่ดูเธอแล้วอยากใช้ชีวิตแบบนั้น</b> ส่วนตัวเธอเองเก็บไว้เป็นคนที่จะทักตอนแจกชิม</div>
+    </div>
+
+    <div class="who">
+      <div class="who-handle">Brew Run Club <span class="flag">คอมมูนิตี้ตัวอย่าง</span></div>
+      <div class="who-meta">@brewrunclub_ &middot; IG ~19K &middot; จัดโดยสตูดิโอโยคะ @brewyoga_thailand</div>
+      <p>คติคือ <b>&ldquo;Sip, Stride and Socialize&rdquo;</b> &mdash; วิ่งชิล 5 กม. ในเมือง <b>แวะดื่มทุกจุด</b> จบแล้วไปต่อกาแฟหรือสมูทตี้ที่ร้านพาร์ทเนอร์ มีอีเวนต์ธีมแปลก ๆ ด้วย เช่น วิ่งขึ้นตึก</p>
+      <p class="why">ไม่ใช่คลับวิ่งจริงจัง แต่เป็นคลับที่เอาการออกกำลังกาย ของกิน และการเจอเพื่อน มัดรวมกันเป็นเรื่องเดียว ซึ่งคือภาพที่ลูกค้าเราใช้ชีวิตอยู่</p>
+      <div class="takeaway"><b>ข้อที่สำคัญที่สุด: เขาทำ brand collaboration อยู่แล้ว</b> แปลว่ามีประตูให้แบรนด์เดินเข้าไปร่วมได้เลย ไม่ต้องบุกเบิกเอง</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>4. ภูมิทัศน์ตลาด — ใครทำอะไรอยู่บ้าง</h2>
+
+    <div class="takeaway" style="margin-bottom:14px;margin-top:0">
+      <b>เรื่องที่ต้องเข้าใจก่อน: เราขี่คลื่นโปรตีน ไม่ใช่คลื่นไอติม</b><br>
+      ตลาดไอศกรีมไทยมีมูลค่าราว 14,300 ล้านบาท แต่<b>โตแค่ปีละ 1&ndash;3%</b> ซึ่งแทบเท่าเงินเฟ้อ ขณะที่ฝั่งอาหารสุขภาพและโปรตีนโตแรงกว่ามาก &mdash; แปลว่าโอกาสของเราไม่ได้มาจากการที่คนกินไอติมมากขึ้น แต่มาจากการที่คนสนใจโปรตีนมากขึ้น อย่าสับสนสองอันนี้
+    </div>
+
+    <p style="color:var(--ink-2);font-size:13.5px">สามเจ้าที่ทำไอติมโปรตีนในไทยตอนนี้ ยังไม่นับเป็นคู่แข่งตรงเพราะอยู่คนละสถานการณ์กับเรา แต่ต้องรู้ว่าเขาทำอะไร</p>
+
+    <div class="brand">
+      <div class="brand-name">Molly Ally</div>
+      <div class="brand-concept">โปรตีนจากพืชล้วน แลคโตสฟรี โปรตีนสูงสุด 32 ก. น้ำตาลต่ำสุด 3 ก. &middot; ~฿89/ถ้วย</div>
+      <div class="pm">
+        <div class="p">มีหน้าร้านในห้างจริง (EmQuartier, The Circle, Park Silom) ชนะการประกวดธุรกิจ มีข่าวทั้งไทยและต่างประเทศ = แบรนด์ที่มีทุนและมีคนรู้จัก</div>
+        <div class="m">ขายตัวเองเป็นของสุขภาพเต็มตัว และ plant-based แปลว่ายอมแลกความมันของนมไปแล้ว ซึ่งเป็นจุดที่เราจะไม่แลก</div>
+      </div>
+    </div>
+
+    <div class="brand">
+      <div class="brand-name">Fit Whey Protein Ice Cream</div>
+      <div class="brand-concept">โปรตีน 21 ก./ถ้วย ไม่เติมน้ำตาล <b>ไม่ใส่ครีม</b> &middot; ส่งเดลิเวอรี่เฉพาะ กทม. ผ่าน LINE</div>
+      <div class="pm">
+        <div class="p">ตัวเลขโปรตีนชัด สั่งถึงบ้านได้ ตรงกลุ่มคนคุมอาหารที่รู้ว่าตัวเองต้องการอะไร</div>
+        <div class="m">คำว่า &ldquo;ไม่ใส่ครีม&rdquo; คือการประกาศตรง ๆ ว่ายอมแลกรสชาติเพื่อตัวเลข &mdash; และไม่มีหน้าร้าน คนไม่ได้ชิมก่อนซื้อ</div>
+      </div>
+    </div>
+
+    <div class="brand">
+      <div class="brand-name">MILKKIN High Protein Gelato</div>
+      <div class="brand-concept">เคลมว่าเป็นเจลาโต้โปรตีนสูงเจ้าแรกของไทย &middot; ราคายังหาไม่เจอ</div>
+      <div class="pm">
+        <div class="p">เลือกเป็น &ldquo;เจลาโต้&rdquo; ไม่ใช่ &ldquo;ไอติมโปรตีน&rdquo; ซึ่งเป็นการวางตัวที่ใกล้เคียงกับที่เราคิดที่สุดในสามเจ้า</div>
+        <div class="m">ข้อมูลบางมาก หาราคาไม่ได้ ไม่รู้ว่ายังขายอยู่จริงไหม &mdash; ต้องไปตามดูเอง</div>
+      </div>
+    </div>
+
+    <div class="takeaway">
+      <b>จุดร่วมของทั้งสามเจ้า:</b> ทุกเจ้าขายตัวเองเป็น<b>ของสุขภาพ</b> (&ldquo;ไม่เติมน้ำตาล&rdquo; &ldquo;ไม่ใส่ครีม&rdquo; &ldquo;plant-based&rdquo;) ยังไม่มีใครขายตัวเองเป็น<b>ของอร่อยที่บังเอิญมีโปรตีน</b> &mdash; นั่นคือที่ว่างที่เหลืออยู่
+    </div>
+
+    <h3>สามกับดักที่ต้องเลี่ยงให้ได้</h3>
+    <ul>
+      <li class="no-dot"><span class="no">ห้ามขาย &ldquo;โปรตีน&rdquo;</span> ให้ขาย &ldquo;ไอติมที่อร่อย&rdquo;
+        <span class="why">ถ้าคิดเป็นราคาต่อโปรตีน 1 กรัม เราแพงกว่าเวย์ผงราวสิบเท่า ลงไปแข่งที่ตัวเลขโปรตีนเมื่อไหร่ เราจะโดนลากไปเทียบกับเวย์กับนมกล่อง แล้วแพ้ทุกครั้ง โปรตีนมีไว้ให้คนรู้สึกว่าเลือกอันนี้ก็ได้ ไม่ได้มีไว้ขาย</span></li>
+      <li><b>คู่แข่งตัวจริงคือของกินหลังออกกำลังกาย ไม่ใช่ไอติมโปรตีนสามเจ้าข้างบน</b>
+        <span class="why">ในวินาทีที่ลูกค้าเพิ่งวิ่งเสร็จแล้วยืนอยู่หน้าบูธ เงินก้อนนั้นกำลังเลือกระหว่างเรากับกาแฟหรือของหวานในคาเฟ่ราว ฿60&ndash;150 นั่นคือคนที่เราต้องชนะจริง ๆ</span></li>
+      <li class="no-dot"><span class="no">ห้ามลดราคาในช่วงแรก</span> ถ้าอยากทดสอบราคา ให้ทดสอบด้วย<b>ขนาด</b> เช่นทำถ้วยเล็กราคาถูกลง
+        <span class="why">ลดราคาครั้งเดียวคือการบอกตลาดว่าราคาจริงคือราคาที่ลดแล้ว แล้วขึ้นกลับแทบไม่ได้อีกเลย &mdash; ข้อนี้ใช้ได้ไม่ว่าสุดท้ายเราจะตั้งราคาเท่าไหร่</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>5. เริ่มที่ไหนดี — โคราช หรือ กรุงเทพ</h2>
+    <p style="color:var(--ink-2);font-size:13.5px">ยังไม่ตัดสิน เอาข้อมูลมากางเทียบก่อน แล้วค่อยเลือกตอนใกล้เปิดจริง</p>
+    <div class="scroll">
+      <table>
+        <thead>
+          <tr><th>เรื่อง</th><th>โคราช</th><th>กรุงเทพ</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>คนในเมือง</td><td>~821,000</td><td>~11 ล้าน</td></tr>
+          <tr><td>กำลังซื้อ</td><td>ต่ำกว่า ราคาสูงจะเจอแรงต้านมากกว่า</td><td>สูงกว่า คนชินกับของแพง</td></tr>
+          <tr><td>คู่แข่งไอติมโปรตีน</td><td><b>ยังไม่มีเลย</b></td><td>มี 3 เจ้า + Molly Ally มีหน้าร้านในห้าง</td></tr>
+          <tr><td>คอมมูนิตี้ให้เกาะ</td><td>มีแต่งานวิ่งเป็นครั้ง ๆ ไม่มีคลับรายสัปดาห์</td><td><b>มีเยอะ</b> เช่น Brew Run Club, Sabai Run Club เจอกันทุกอาทิตย์</td></tr>
+          <tr><td>วัดคนซื้อซ้ำ</td><td>ยากกว่า เพราะไม่ค่อยเจอคนหน้าเดิม</td><td>ง่ายกว่า เพราะคลับเจอกันประจำ</td></tr>
+          <tr><td>ค่าที่ / ค่าบูธ</td><td>ถูกกว่ามาก</td><td>แพง แย่งที่กันดุ</td></tr>
+          <tr><td>แย่งความสนใจ</td><td>น้อย เป็นของใหม่ในเมือง</td><td>ดุมาก มีของใหม่ให้ลองทุกสัปดาห์</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="takeaway">
+      <b>สรุปแบบสั้นที่สุด:</b> โคราช = ถูก ไม่มีคู่แข่ง แต่หาลูกค้ายากและวัดผลยาก &middot; กรุงเทพ = แพง คู่แข่งเยอะ แต่มีคอมมูนิตี้พร้อมให้เกาะและวัดคนซื้อซ้ำได้จริง<br>
+      <b>คำถามที่ต้องตอบก่อนเลือก:</b> เราต้องการ &ldquo;ที่ที่ขายง่าย&rdquo; หรือ &ldquo;ที่ที่เรียนรู้เร็ว&rdquo; ในปีแรก
+    </div>
+  </section>
+
+  <section>
+    <h2>6. ออกงานที่ไหน และแต่ละที่สอนอะไรเรา</h2>
+    <p style="color:var(--ink-2);font-size:13.5px"><b>อย่าเลือกงานตามว่าที่ไหนคนเยอะ ให้เลือกตามว่าที่ไหนตอบคำถามที่เรายังไม่รู้</b> &mdash; ปีแรกออกงานได้แค่ราว 10 ครั้ง เสียไปครั้งหนึ่งคือเสียข้อมูล 10% ของทั้งปี</p>
+
+    <div class="brand">
+      <div class="brand-name">งานวิ่ง / จับมือกับคลับหรือยิม <span class="flag">สำคัญที่สุด</span></div>
+      <div class="brand-concept">ตอบคำถาม: <b>&ldquo;คนกลับมาซื้อซ้ำไหม&rdquo;</b></div>
+      <div class="pm">
+        <div class="p">เจอคนกลุ่มเดิม แปลว่าวัดการซื้อซ้ำได้จริงโดยไม่ต้องมีระบบอะไรซับซ้อน &mdash; และตรงกับข้อได้เปรียบที่เรามีอยู่แล้วคือรู้จักคนในวงการนี้</div>
+        <div class="m">คนน้อยกว่าที่อื่น ยอดขายต่อครั้งจะไม่หวือหวา</div>
+      </div>
+      <p class="why" style="font-size:13.5px;margin-top:7px">ควรเป็นที่แรกที่ไป และเป็นที่ที่ไปบ่อยที่สุด</p>
+    </div>
+
+    <div class="brand">
+      <div class="brand-name">ป๊อปอัพในห้าง</div>
+      <div class="brand-concept">ตอบคำถาม: <b>&ldquo;ราคานี้ผ่านไหมกับคนที่ไม่รู้จักเรา&rdquo;</b></div>
+      <div class="pm">
+        <div class="p">คนเดินเยอะและ<b>ไม่มีใครรู้จักเรา ซึ่งคือข้อดี</b> &mdash; คนที่จ่ายคือคนที่ตัดสินจากของจริง ไม่ใช่จากความเกรงใจเพื่อน และบรรยากาศห้างช่วยรองรับราคาสูงได้ดีกว่าบูธกลางแดด</div>
+        <div class="m">ค่าที่แพงกว่าที่อื่นมาก</div>
+      </div>
+      <p class="why" style="font-size:13.5px;margin-top:7px">แพงกว่า แต่ซื้อข้อมูลที่เพื่อนให้เราไม่ได้</p>
+    </div>
+
+    <div class="brand">
+      <div class="brand-name">ตลาดนัด / ตลาดกลางคืน</div>
+      <div class="brand-concept">ตอบคำถาม: <b>&ldquo;ตอนคนเยอะ ๆ เราทำไหวไหม&rdquo;</b></div>
+      <div class="pm">
+        <div class="p">ค่าล็อกถูกที่สุด คนเยอะที่สุด ทดสอบระบบตักกับการจัดคิวได้ดี</div>
+        <div class="m">คนที่นี่อ่อนไหวเรื่องราคาที่สุด ราคาสูงจะเจอแรงต้านหนักสุด</div>
+      </div>
+      <div class="takeaway" style="margin-top:9px">
+        <b class="no">อย่าใช้ที่นี่เปิดตัว</b> &mdash; ถ้าคนรู้จักเราครั้งแรกที่ตลาดนัด เราจะถูกจำว่าเป็นของกินตลาดนัดไปตลอด แล้วขึ้นราคาทีหลังไม่ได้ ใช้ที่นี่ทดสอบ<b>ระบบ</b> อย่าใช้ทดสอบ<b>ราคา</b>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>7. ตัวเลข — ถ้าเริ่มจริงจะเป็นยังไง</h2>
+    <p style="color:var(--ink-2);font-size:13.5px">ทุกตัวเลขข้างล่างเป็น<b>การประมาณการ</b> ยังไม่เคยทดสอบจริงสักครั้ง &mdash; ใช้ราคาสมมติ <b>฿120/สกู๊ป</b> เพื่อคำนวณเท่านั้น ไม่ใช่ราคาขายจริงที่ตัดสินแล้ว</p>
+
+    <h3>เดือนละไม่เกิน 4 อีเวนต์</h3>
+    <p style="font-size:13.5px">2 ครั้งจับมือกับคลับ/ยิม + 2 ครั้งออกบูธป๊อปอัพ + ขายออนไลน์เสริม &mdash; มากกว่านี้สองคนทำไม่ไหว</p>
+
+    <div class="scroll">
+      <table>
+        <caption>4 เดือนแรกหลังเปิด (มี.ค.&ndash;มิ.ย. 2570) — ค่อย ๆ ไต่ ไม่เปิดเต็มสูบทันที</caption>
+        <thead>
+          <tr><th>เดือน</th><th>อีเวนต์</th><th class="num">สกู๊ป</th><th class="num">รายได้</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1 &middot; มี.ค.</td><td>2 งาน (คลับ 1 + ป๊อปอัพ 1)</td><td class="num">~140</td><td class="num">~฿16,800</td></tr>
+          <tr><td>2 &middot; เม.ย.</td><td>3 งาน + เริ่มขายออนไลน์</td><td class="num">~280</td><td class="num">~฿33,600</td></tr>
+          <tr><td>3 &middot; พ.ค.</td><td>4 งาน เต็มรูปแบบ</td><td class="num">~440</td><td class="num">~฿52,800</td></tr>
+          <tr><td>4 &middot; มิ.ย.</td><td>4 งาน คนเริ่มรู้จัก</td><td class="num">~500</td><td class="num">~฿60,000</td></tr>
+          <tr class="tot"><td colspan="2">รวม 4 เดือนแรก</td><td class="num">~1,360</td><td class="num">~฿163,000</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="scroll" style="margin-top:16px">
+      <table>
+        <caption>ครึ่งปีหลัง 2570 และปีถัดไป</caption>
+        <tbody>
+          <tr><td>ครึ่งหลัง 2570 (ก.ค.&ndash;ธ.ค.) &mdash; เดือนละ ~520 สกู๊ป + งานใหญ่ปลายปี</td><td class="num">~3,400 สกู๊ป</td><td class="num">~฿408,000</td></tr>
+          <tr class="tot"><td>รวมทั้งปี 2570</td><td class="num">~4,760 สกู๊ป</td><td class="num">~฿570,000</td></tr>
+          <tr><td>พยากรณ์ 2571 (โตราว 50%)</td><td class="num">~7,100 สกู๊ป</td><td class="num">~฿860,000</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="takeaway">
+      <b class="no">ข้อควรระวังของตัวเลขปี 2571:</b> ฿860,000 <b>ทะลุเพดานของโมเดลอีเวนต์ไปแล้ว</b> การจัดอีเวนต์ถี่ขึ้นอย่างเดียวไปไม่ถึง ต้องเพิ่มช่องทางใหม่ (หน้าร้าน / ถ้วยขายปลีก / เปิดอีกเมือง) ซึ่งเป็นคนละเรื่องและใช้เงินคนละก้อน &mdash; แปลว่าคำถาม &ldquo;จะโตต่อยังไง&rdquo; มีเดดไลน์อยู่ที่กลางปี 2570
+    </div>
+
+    <h3>เงินทุนตั้งต้น — เอาให้ต่ำที่สุดเท่าที่จะทำได้</h3>
+    <div class="scroll">
+      <table>
+        <caption>เวอร์ชันประหยัดสุด เน้นของมือสอง</caption>
+        <tbody>
+          <tr><td>เครื่องทำไอติม (มือสอง)</td><td class="num">฿20,000</td></tr>
+          <tr><td>ตู้แช่ (มือสอง)</td><td class="num">฿8,000</td></tr>
+          <tr><td>กระติก กล่องเก็บความเย็น ขนส่ง</td><td class="num">฿5,000</td></tr>
+          <tr><td>วัตถุดิบลองสูตร + ล็อตแรก</td><td class="num">฿8,000</td></tr>
+          <tr><td>ถ้วย ช้อน ป้าย</td><td class="num">฿6,000</td></tr>
+          <tr><td>ค่าบูธ 2 งานแรก</td><td class="num">฿4,000</td></tr>
+          <tr><td>เงินสำรอง</td><td class="num">฿4,000</td></tr>
+          <tr class="tot"><td>รวม</td><td class="num">~฿55,000</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:13.5px;margin-top:10px"><b>แนะนำให้เริ่มที่ ~฿50,000&ndash;60,000</b> ซึ่งเป็นครึ่งเดียวของแผนเดิมที่ตั้งไว้ ฿100,000 โดย: ซื้อเครื่องมือสอง เริ่มแค่ 2 อีเวนต์แรก และ<b>ยังไม่จดบริษัท</b>จนกว่าจะพิสูจน์ได้ว่าขายได้จริง</p>
+    <p style="font-size:13.5px" class="why">เหตุผล: ถ้าเดือนที่ 4 พบว่าคนไม่ซื้อซ้ำ เสียเงิน ฿55,000 เจ็บน้อยกว่าเสีย ฿100,000 มาก และเงินที่เหลือเอาไว้ลองรอบสองได้</p>
+    <div class="takeaway">
+      <b class="no">แต่ต้องรู้ความเสี่ยง:</b> งบเท่านี้แทบไม่มีเงินสำรอง ถ้าเครื่องพังกลางฤดูกาลคือจบทันที &mdash; ต้องเผื่อใจว่าอาจต้องควักเพิ่มระหว่างทาง
+    </div>
+
+    <h3>เทียบกับเจ้าที่ทำสำเร็จแล้ว</h3>
+    <div class="scroll">
+      <table>
+        <tbody>
+          <tr><td>ร้าน Guss Damn Good 1 สาขา (ไอติมคราฟต์ ฿85&ndash;95/สกู๊ป)</td><td class="num">~฿4,000,000/ปี</td></tr>
+          <tr><td>ของเราปี 2570 คิดเป็น</td><td class="num">~14% ของ 1 สาขา</td></tr>
+          <tr><td>ของเราปี 2571 คิดเป็น</td><td class="num">~21% ของ 1 สาขา</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="takeaway">
+      <b>แปลว่า:</b> ปีแรกยังไม่ใช่ธุรกิจที่เลี้ยงคนสองคนได้ มันคือ<b>การทดลองที่มีรายได้</b> ซึ่งไม่ผิดเลย แต่ต้องเรียกให้ถูกชื่อตั้งแต่วันนี้ จะได้ไม่ผิดหวังตอนเดือนที่หก
+    </div>
+  </section>
+
+  <section>
+    <h2>8. สิ่งที่วัดจริง ๆ คือคนกลับมาซื้อซ้ำ</h2>
+    <ul>
+      <li><b>เป้าคือ 30% ของคนที่ซื้อ ต้องกลับมาซื้ออีก</b>
+        <span class="why">ถ้าปีแรกได้คนที่ซื้อซ้ำและจำเราได้สัก 600&ndash;700 คน นั่นคือทรัพย์สินชิ้นเดียวที่คู่แข่งลอกไม่ได้ &mdash; สูตรไอติมลอกได้ในเดือนเดียว แต่ความสัมพันธ์ลอกไม่ได้</span></li>
+      <li><b>ต้องมีระบบนับตั้งแต่สกู๊ปแรก</b> เช่น LINE หรือบัตรสะสมแต้ม
+        <span class="why">ไม่ใช่ค่อยมาทำตอนอีเวนต์ที่สาม เพราะข้อมูลที่หายไปเอากลับมาไม่ได้</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>9. ความเสี่ยงที่ข้อมูลชี้ให้เห็น</h2>
+    <p style="color:var(--ink-2);font-size:13.5px">ไม่ใช่เรื่องที่เราเดา แต่เป็นเรื่องที่ตัวเลขในตลาดบอกมาตรง ๆ</p>
+    <ul>
+      <li><b>คนไทยกินไอติมน้อยกว่าค่าเฉลี่ยโลก และคนกินหลักคือเด็ก</b>
+        <span class="why">นิสัยแบบ &ldquo;ผู้ใหญ่ซื้อไอติมพรีเมียมกินซ้ำ ๆ ทุกสัปดาห์&rdquo; ที่เราเดิมพันอยู่ ยังไม่ใช่พฤติกรรมที่พิสูจน์แล้วในตลาดนี้</span></li>
+      <li><b>ค่าครองชีพกดดันจริง</b> มีผลสำรวจว่าคนไทยราว 28% มองว่าการกินเพื่อสุขภาพแพงเกินไป
+        <span class="why">เราอยู่ฝั่งที่แพงกว่า ของหมวดที่แพงกว่าอยู่แล้ว</span></li>
+      <li><b>ถ้าเราพิสูจน์ว่าตลาดนี้มีจริง เท่ากับเราทำวิจัยให้เจ้าใหญ่ฟรี ๆ</b>
+        <span class="why">Guss Damn Good มี 16 สาขาและทำป๊อปอัพอยู่แล้ว ลงต่างจังหวัดได้ไม่ยากเลย สิ่งเดียวที่กันเขาได้ไม่ใช่สูตรหรือราคา แต่คือ<b>ความสัมพันธ์กับลูกค้า</b> ซึ่งย้อนกลับไปข้อ 8</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>10. สามเรื่องที่ยังตอบไม่ได้จากโต๊ะทำงาน</h2>
+    <ul>
+      <li><b>คนยอมจ่ายเท่าไหร่ และต่างกันแค่ไหนระหว่างสองเมือง</b>
+        <span class="why">คนกรุงเทพกับคนโคราชน่าจะยอมจ่ายไม่เท่ากัน แต่ไม่มีข้อมูลไหนบอกได้ นอกจากยื่นของให้แล้วบอกราคา &mdash; และต้องเป็นคนแปลกหน้า ไม่ใช่เพื่อน เพราะเพื่อนจะไม่บอกความจริง</span></li>
+      <li><b>สุดท้ายจะเริ่มที่เมืองไหน</b>
+        <span class="why">ตารางในหัวข้อ 5 บอกข้อดีข้อเสียได้ แต่ตัดสินแทนไม่ได้ ต้องลองออกงานเล็ก ๆ ทั้งสองที่ก่อนถ้าทำได้ แล้วค่อยทุ่มไปทางที่ตอบรับดีกว่า</span></li>
+      <li><b>ที่ว่างในตลาด ว่างเพราะไม่มีใครทำ หรือเพราะไม่มีคนอยากกิน</b>
+        <span class="why">แยกสองอย่างนี้ออกจากกันได้ทางเดียวคือดูตัวเลขคนซื้อซ้ำจากงานจริง ไม่ใช่ดูยอดขายวันเปิดตัว</span></li>
+    </ul>
+  </section>
+
+  <footer>
+    ตัวเลขตลาดและราคาคู่แข่งค้นเมื่อ 13 ก.ย. 2569 &mdash; เปลี่ยนเร็ว ควรเช็คใหม่ก่อนใช้ตัดสินใจจริง &middot; ตัวเลขรายได้และเงินทุนเป็นการประมาณการของเราเอง ไม่ใช่ข้อเท็จจริง &middot; รายละเอียดเต็มอยู่ในเอกสาร &ldquo;เราเชื่ออะไร&rdquo; และ &ldquo;ตลาดจริงเป็นยังไง&rdquo;
+  </footer>
+
+</div>

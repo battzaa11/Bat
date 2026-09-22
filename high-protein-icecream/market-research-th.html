@@ -1,0 +1,788 @@
+<title>ตลาดจริงเป็นยังไง</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;1,6..72,400&family=IBM+Plex+Sans+Thai:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+
+<style>
+  :root {
+    --ground: #F2F5F7;
+    --surface: #FFFFFF;
+    --ink: #121820;
+    --ink-2: #4A5663;
+    --ink-3: #74818E;
+    --line: #D6DEE5;
+    --line-2: #C2CDD6;
+    --cold: #16559E;
+    --cold-soft: #E2EDF8;
+    --heat: #B8461B;
+    --heat-soft: #FBEADF;
+    --heat-line: #EBC3A9;
+    --bar: #B3C4D2;
+
+    --f-latin: "Newsreader", Georgia, serif;
+    --f-thai: "IBM Plex Sans Thai", "Noto Sans Thai", ui-sans-serif, system-ui, sans-serif;
+    --f-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ground: #0E1318;
+      --surface: #161D25;
+      --ink: #E7EDF3;
+      --ink-2: #A3B1BE;
+      --ink-3: #7C8A97;
+      --line: #28323C;
+      --line-2: #36434F;
+      --cold: #7FB4EC;
+      --cold-soft: #152738;
+      --heat: #E9926A;
+      --heat-soft: #2E1C13;
+      --heat-line: #4A2E1F;
+      --bar: #3C4A58;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --ground: #0E1318;
+    --surface: #161D25;
+    --ink: #E7EDF3;
+    --ink-2: #A3B1BE;
+    --ink-3: #7C8A97;
+    --line: #28323C;
+    --line-2: #36434F;
+    --cold: #7FB4EC;
+    --cold-soft: #152738;
+    --heat: #E9926A;
+    --heat-soft: #2E1C13;
+    --heat-line: #4A2E1F;
+    --bar: #3C4A58;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background: var(--ground);
+    color: var(--ink);
+    font-family: var(--f-thai);
+    font-size: 16px;
+    line-height: 1.85;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    max-width: 780px;
+    margin: 0 auto;
+    padding-inline: 22px;
+    padding-block: 52px 76px;
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+  }
+
+  /* masthead */
+
+  .masthead { display: flex; flex-direction: column; gap: 14px; }
+
+  .eyebrow {
+    font-family: var(--f-mono);
+    font-size: 0.688rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--cold);
+  }
+
+  h1 {
+    font-family: var(--f-thai);
+    font-size: clamp(2rem, 5.5vw, 2.7rem);
+    font-weight: 600;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+    margin: 0;
+    text-wrap: balance;
+  }
+
+  .deck {
+    font-size: 1.0625rem;
+    color: var(--ink-2);
+    margin: 0;
+    max-width: 46ch;
+  }
+
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    padding-block: 12px;
+    margin-top: 4px;
+  }
+
+  .meta div { display: flex; align-items: baseline; gap: 8px; }
+
+  .meta .k {
+    font-family: var(--f-mono);
+    font-size: 0.688rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+  }
+
+  .meta .v { font-size: 0.875rem; }
+
+  .flag {
+    font-family: var(--f-mono);
+    font-size: 0.688rem;
+    padding: 1px 7px;
+    border-radius: 3px;
+    background: var(--cold-soft);
+    color: var(--cold);
+  }
+
+  /* sections */
+
+  section { display: flex; flex-direction: column; gap: 16px; }
+
+  h2 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 1.45;
+    margin: 0;
+    padding-top: 18px;
+    border-top: 2px solid var(--ink);
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 0;
+    line-height: 1.6;
+  }
+
+  p { margin: 0; max-width: 60ch; }
+  ul { margin: 0; padding-left: 1.15rem; display: flex; flex-direction: column; gap: 9px; max-width: 60ch; }
+  li::marker { color: var(--ink-3); }
+
+  strong { font-weight: 600; }
+  em { font-style: normal; color: var(--ink-2); }
+
+  /* headline finding, same weight as the belief block in doc 1 */
+
+  .headline {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--cold);
+    border-radius: 4px;
+    padding: 26px 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .headline p {
+    font-size: 1.1875rem;
+    line-height: 1.7;
+    font-weight: 500;
+    max-width: 46ch;
+  }
+
+  .headline .small {
+    font-size: 0.9375rem;
+    font-weight: 400;
+    color: var(--ink-2);
+    max-width: 56ch;
+  }
+
+  /* callouts */
+
+  .note, .risk-box {
+    padding: 18px 20px;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .note { background: var(--cold-soft); border-left: 3px solid var(--cold); }
+  .risk-box { background: var(--heat-soft); border-left: 3px solid var(--heat); }
+
+  .note .tag, .risk-box .tag {
+    font-family: var(--f-mono);
+    font-size: 0.625rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .note .tag { color: var(--cold); }
+  .risk-box .tag { color: var(--heat); }
+  .note p, .risk-box p { font-size: 0.9375rem; max-width: 58ch; }
+
+  /* ranked findings — order carries meaning: most decision-changing first */
+
+  .how { display: flex; flex-direction: column; }
+
+  .how-item {
+    display: grid;
+    grid-template-columns: 26px 1fr;
+    gap: 4px 16px;
+    padding-block: 16px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .how-item:first-child { border-top: 1px solid var(--line); }
+
+  .how-item::before {
+    counter-increment: h;
+    content: counter(h);
+    font-family: var(--f-mono);
+    font-size: 0.8125rem;
+    color: var(--cold);
+    padding-top: 5px;
+  }
+
+  .how { counter-reset: h; }
+  .how-body { display: flex; flex-direction: column; gap: 6px; }
+  .how-body p { font-size: 0.9375rem; line-height: 1.75; }
+
+  /* price ladder */
+
+  .ladder { display: flex; flex-direction: column; gap: 2px; }
+
+  .rung {
+    display: grid;
+    grid-template-columns: minmax(122px, 1.1fr) minmax(90px, 2.4fr) 62px;
+    align-items: center;
+    gap: 12px;
+    padding-block: 7px;
+  }
+
+  .rung .who { font-size: 0.875rem; line-height: 1.5; }
+  .rung .track { height: 100%; display: flex; align-items: center; }
+
+  .rung .fill {
+    height: 15px;
+    background: var(--bar);
+    border-radius: 2px;
+  }
+
+  .rung .amt {
+    font-family: var(--f-mono);
+    font-size: 0.8125rem;
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+    color: var(--ink-2);
+  }
+
+  .rung.ours .fill { background: var(--heat); }
+  .rung.ours .who { font-weight: 600; }
+  .rung.ours .amt { color: var(--heat); font-weight: 500; }
+  .rung.peak .fill { background: var(--cold); }
+
+  .ladder-note {
+    font-size: 0.8125rem;
+    color: var(--ink-3);
+    line-height: 1.7;
+    max-width: 60ch;
+    padding-top: 4px;
+  }
+
+  @media (max-width: 520px) {
+    .rung { grid-template-columns: 1fr 58px; }
+    .rung .track { grid-column: 1 / -1; order: 3; }
+  }
+
+  /* competitor table */
+
+  .tbl-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    background: var(--surface);
+  }
+
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    min-width: 640px;
+    font-size: 0.875rem;
+  }
+
+  th, td {
+    text-align: left;
+    padding: 11px 14px;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+    line-height: 1.6;
+  }
+
+  th {
+    font-family: var(--f-mono);
+    font-size: 0.625rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+    font-weight: 500;
+    white-space: nowrap;
+  }
+
+  tbody tr:last-child td { border-bottom: none; }
+  td.num { font-family: var(--f-mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  tr.mark td { background: var(--cold-soft); }
+  tr.mark td:first-child { font-weight: 600; }
+  .unsure { color: var(--heat); font-family: var(--f-mono); font-size: 0.75rem; }
+
+  /* arithmetic block */
+
+  .math {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 18px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .math .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+    padding-block: 8px;
+    border-bottom: 1px dotted var(--line-2);
+    font-size: 0.9375rem;
+  }
+
+  .math .row:last-child { border-bottom: none; }
+  .math .row .lbl { color: var(--ink-2); }
+  .math .row .val {
+    font-family: var(--f-mono);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+
+  .math .row.total { border-top: 2px solid var(--ink); border-bottom: none; margin-top: 6px; padding-top: 12px; }
+  .math .row.total .lbl { color: var(--ink); font-weight: 600; }
+  .math .row.total .val { font-weight: 500; color: var(--heat); }
+
+  /* two-column compare, inherited from doc 1 */
+
+  .compare { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 620px) { .compare { grid-template-columns: 1fr; } }
+
+  .compare > div {
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background: var(--surface);
+  }
+
+  .compare .who {
+    font-family: var(--f-mono);
+    font-size: 0.6875rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+  }
+
+  .compare .line { font-size: 1rem; font-weight: 500; line-height: 1.6; }
+  .compare .verdict { font-size: 0.875rem; color: var(--ink-2); }
+  .compare .us { border-color: var(--cold); }
+  .compare .us .who { color: var(--cold); }
+
+  /* open questions */
+
+  .opens { display: flex; flex-direction: column; }
+
+  .open {
+    padding-block: 15px;
+    border-bottom: 1px solid var(--heat-line);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .open:first-child { border-top: 1px solid var(--heat-line); }
+  .open-title { font-weight: 600; font-size: 0.9375rem; color: var(--heat); }
+  .open p { font-size: 0.9375rem; line-height: 1.75; }
+
+  /* sources */
+
+  .src { display: flex; flex-direction: column; gap: 7px; }
+
+  .src a, .src .item {
+    font-size: 0.8125rem;
+    color: var(--ink-2);
+    line-height: 1.65;
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+  }
+
+  .src a:hover { color: var(--cold); border-bottom-color: var(--cold); }
+  .src a:focus-visible { outline: 2px solid var(--cold); outline-offset: 3px; border-radius: 2px; }
+  .src .lbl { font-family: var(--f-mono); font-size: 0.6875rem; color: var(--ink-3); }
+
+  .foot {
+    border-top: 1px solid var(--line);
+    padding-top: 16px;
+    font-size: 0.8125rem;
+    color: var(--ink-3);
+    line-height: 1.7;
+    max-width: 64ch;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; transition: none !important; }
+  }
+</style>
+
+<div class="page">
+
+  <header class="masthead">
+    <div class="eyebrow">เอกสารที่ 2 จาก 3 &middot; Market Research</div>
+    <h1>ตลาดจริงเป็นยังไง</h1>
+    <p class="deck">ใครอยู่ตรงไหน ราคาเท่าไหร่ ตลาดโคราชใหญ่แค่ไหนจริง ๆ &mdash; และตัวเลขไหนที่ขัดกับสิ่งที่เราคิดไว้</p>
+    <div class="meta">
+      <div><span class="k">โปรเจกต์</span><span class="v">ไอติมโปรตีนสูง โคราช</span></div>
+      <div><span class="k">ค้นข้อมูล</span><span class="v">13 ก.ย. 2569</span></div>
+      <div><span class="k">สถานะ</span><span class="flag">ร่าง &mdash; แก้ได้ตลอด</span></div>
+    </div>
+  </header>
+
+  <section>
+    <h2>อ่านแค่ย่อหน้านี้ก็ได้ ถ้ามีเวลาแค่นาทีเดียว</h2>
+
+    <div class="headline">
+      <p>ช่องว่างในตลาดมีจริง แต่มันไม่ได้อยู่ที่ตัวสินค้า &mdash; มันอยู่ที่ &ldquo;ขายยังไง&rdquo; กับ &ldquo;พูดยังไง&rdquo;</p>
+      <p class="small">ไอติมโปรตีนในไทยตอนนี้มีอยู่ไม่กี่เจ้า อยู่กรุงเทพหมด ขายออนไลน์เป็นถ้วย/กระปุก และพูดเหมือนกันหมดว่า &ldquo;โปรตีน 21 กรัม ไม่มีน้ำตาล&rdquo; ยังไม่มีใครตักขายต่อหน้า ไม่มีใครอยู่ต่างจังหวัด และไม่มีใครพูดภาษาแบบที่เอกสารที่ 1 วางไว้ &mdash; แต่ทั้งสามอย่างนี้ลอกกันได้ภายในหนึ่งฤดูกาล ถ้าเราพิสูจน์ว่ามันเวิร์ก</p>
+    </div>
+
+    <div class="risk-box">
+      <div class="tag">ตัวเลขที่ขัดกับที่เราคิดไว้</div>
+      <p><strong>ราคา ฿120 ต่อสกู๊ป จะแพงที่สุดในสนาม</strong> &mdash; Guss Damn Good ซึ่งเป็นไอติมคราฟต์พรีเมียมที่แพงที่สุดเจ้าหนึ่งของไทย ขายอยู่ที่ ฿85&ndash;95 ต่อสกู๊ป ในห้างกรุงเทพ ส่วนเจลาโต้ทั่วไปอยู่ที่ ฿39&ndash;60 เราไม่ได้ตั้งราคาพรีเมียม เรากำลังตั้งราคา <em>เหนือ</em> พรีเมียม ในเมืองที่รายได้ต่อหัวต่ำกว่ากรุงเทพ &mdash; ทำได้ แต่ต้องรู้ตัวว่ากำลังทำอะไรอยู่</p>
+    </div>
+
+    <div class="risk-box">
+      <div class="tag">เลขที่สองที่ต้องยอมรับ</div>
+      <p><strong>โมเดลอีเวนต์ในโคราชอย่างเดียว มีเพดานราว ฿250,000&ndash;750,000 ต่อปี</strong> ที่ระดับ 10&ndash;20 อีเวนต์ ขาย 200&ndash;300 สกู๊ปต่อครั้ง เทียบกับ Guss Damn Good ที่ทำได้ราว ฿4 ล้านต่อสาขาต่อปี แปลว่าปีแรกนี้ไม่ใช่ธุรกิจที่เลี้ยงคนสองคนได้ &mdash; มันคือ<strong>การทดลองที่มีรายได้</strong> ซึ่งไม่ผิด แต่ต้องเรียกให้ถูกชื่อ</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>5 เรื่องที่ข้อมูลบอก เรียงตามความสำคัญ</h2>
+    <p>เรียงจากเรื่องที่<em>เปลี่ยนการตัดสินใจ</em>มากที่สุดลงไปหาน้อยที่สุด ไม่ได้เรียงตามลำดับเวลาหรือความน่าสนใจ</p>
+
+    <div class="how">
+      <div class="how-item">
+        <div class="how-body">
+          <h3>เราไม่ได้ขี่คลื่นไอติม เราขี่คลื่นโปรตีน &mdash; อย่าสับสนสองอันนี้</h3>
+          <p>ตลาดไอศกรีมไทยมีมูลค่าราว 14,300 ล้านบาท (ปี 2566) โตปีละราว 1&ndash;3.4% เท่านั้น ซึ่งแทบจะเท่าเงินเฟ้อ ขณะที่ฝั่งสุขภาพ&mdash;โปรตีนโตแรงกว่ามาก (ตลาดโปรตีนจากพืชในไทยโตราว 19% ต่อปี เวย์ราว 7%) และ PwC สำรวจปี 2569 พบว่า <strong>คนไทย 80% ซื้ออาหาร/เครื่องดื่มเพื่อสุขภาพในรอบ 12 เดือน เทียบกับค่าเฉลี่ยโลก 35%</strong></p>
+          <p>แปลว่าอะไร: แรงส่งของเราไม่ได้มาจากหมวดไอติม มันมาจากพฤติกรรมสุขภาพ ดังนั้นอย่าไปวัดตัวเองกับร้านไอติม ให้วัดกับ &ldquo;ของกินหลังออกกำลังกาย&rdquo; ทั้งหมด</p>
+        </div>
+      </div>
+
+      <div class="how-item">
+        <div class="how-body">
+          <h3>ถ้าขายด้วย &ldquo;โปรตีนคุ้มราคา&rdquo; เราแพ้ขาดลอย &mdash; อย่าเข้าสนามนั้นเลย</h3>
+          <p>สกู๊ป ฿120 ที่มีโปรตีนราว 10&ndash;14 กรัม คิดเป็นราว <strong>฿9&ndash;12 ต่อโปรตีน 1 กรัม</strong> ขณะที่เวย์ผงอยู่ราว ฿1 ต่อกรัม และนมโปรตีนสูงในร้านสะดวกซื้ออยู่ราว ฿2 ต่อกรัม (สองตัวหลังเป็นการประมาณ ยังไม่ได้เดินไปเช็คหน้าร้าน) เราแพง<em>กว่าสิบเท่า</em>ต่อกรัมโปรตีน</p>
+          <p>ซึ่งโชคดีที่มันตรงกับจุดยืนในเอกสารที่ 1 พอดี: <strong>โปรตีนคือใบอนุญาต ไม่ใช่จุดขาย</strong> คนซื้อเพราะอยากกินไอติม แล้วโปรตีนทำให้รู้สึกว่าเลือกอันนี้ก็ได้ ถ้าเราไปแข่งที่ตัวเลขโปรตีนเมื่อไหร่ เราจะโดนลากไปเทียบกับเวย์และนมกล่องทันที และแพ้ทุกครั้ง</p>
+        </div>
+      </div>
+
+      <div class="how-item">
+        <div class="how-body">
+          <h3>คู่แข่งจริงไม่ใช่ไอติมโปรตีน แต่คือแก้วกาแฟหลังวิ่ง</h3>
+          <p>ไอติมโปรตีนไทยทุกเจ้าที่หาเจอ อยู่กรุงเทพ ขายออนไลน์ ส่งเดลิเวอรี เป็นถ้วย/กระปุกเอากลับบ้าน &mdash; ไม่มีเจ้าไหนอยู่ในสถานการณ์เดียวกับเรา คือคนเพิ่งวิ่งเสร็จ ยืนอยู่ตรงหน้าบูธ</p>
+          <p>ในวินาทีนั้นเงิน ฿120 ของลูกค้ากำลังเลือกระหว่างเรากับ<strong>เครื่องดื่มสเปเชียลตี้หรือขนมในคาเฟ่ ราคา ฿60&ndash;150</strong> นั่นคือคู่แข่งตัวจริง ไม่ใช่ MILKKIN ไม่ใช่ Halo Top</p>
+        </div>
+      </div>
+
+      <div class="how-item">
+        <div class="how-body">
+          <h3>สนามอีเวนต์ในโคราชมีจริง และใหญ่กว่าที่คิด</h3>
+          <p>Korat Marathon 2026 จัด 8 พ.ย. 2569 ตั้งเป้านักวิ่งกว่า 10,000 คน ที่อนุสาวรีย์ท้าวสุรนารี&ndash;บุ่งตาหลั่ว ฝั่งตลาด ตลาดเซฟวันมีพื้นที่ 88 ไร่ 8 โซน เปิดทุกวัน 15.00&ndash;24.00 น. ค่าล็อกราว ฿2,000/สัปดาห์ และ Central โคราชมีคนเดินราว 20,000 คน/วัน</p>
+          <p>แต่<strong>ตัวเลข 10,000 คนนั้นมาหลังเดือนมิถุนายน</strong> ซึ่งเป็นจุดตัดสินใจของเรา &mdash; มันคือของขวัญของฤดูกาลที่สอง ไม่ใช่ทางลัดของปีนี้ ปีนี้ต้องพิสูจน์ด้วยงานเล็กก่อน</p>
+        </div>
+      </div>
+
+      <div class="how-item">
+        <div class="how-body">
+          <h3>กำลังซื้อโคราชไม่ใช่ปัญหา แต่ &ldquo;ค่าเฉลี่ยเมือง&rdquo; ไม่ใช่ลูกค้าเรา</h3>
+          <p>โคราชเขตเมืองมีประชากรราว 821,000 คน ทั้งจังหวัดราว 2.6 ล้าน รายได้ต่อหัวราว ฿134,000/ปี (ราว ฿11,200/เดือน) ซึ่งถ้าเอาเลขนี้มาคิด ฿120 ต่อสกู๊ปดูแพงมาก</p>
+          <p>แต่เราไม่ได้ขายให้ค่าเฉลี่ย เราขายให้คนกลุ่มที่จ่ายค่ากาแฟสเปเชียลตี้ ฿150 อยู่แล้วทุกสุดสัปดาห์ ปัญหาจึงไม่ใช่ &ldquo;โคราชจ่ายไหวไหม&rdquo; แต่คือ <strong>&ldquo;คนกลุ่มนั้นในโคราชมีกี่คน และเราหาเจอไหม&rdquo;</strong> ซึ่งเป็นคำถามที่ตอบได้ด้วยการออกงาน ไม่ใช่ด้วยการนั่งหาข้อมูล</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>เรื่องราคา ต้องคุยกันตรง ๆ</h2>
+    <p>นี่คือราคาต่อสกู๊ปที่มีอยู่จริงในตลาดไทยตอนนี้ เทียบกับที่เราตั้งใจจะตั้ง:</p>
+
+    <div class="ladder">
+      <div class="rung">
+        <div class="who">เจลาโต้ทั่วไป</div>
+        <div class="track"><div class="fill" style="width:32.5%"></div></div>
+        <div class="amt">฿39</div>
+      </div>
+      <div class="rung">
+        <div class="who">เจลาโต้ร้านคาเฟ่</div>
+        <div class="track"><div class="fill" style="width:50%"></div></div>
+        <div class="amt">฿60</div>
+      </div>
+      <div class="rung peak">
+        <div class="who">Guss Damn Good</div>
+        <div class="track"><div class="fill" style="width:71%"></div></div>
+        <div class="amt">฿85</div>
+      </div>
+      <div class="rung peak">
+        <div class="who">Guss (รสพิเศษ)</div>
+        <div class="track"><div class="fill" style="width:79%"></div></div>
+        <div class="amt">฿95</div>
+      </div>
+      <div class="rung ours">
+        <div class="who">ของเรา (ตั้งใจไว้)</div>
+        <div class="track"><div class="fill" style="width:100%"></div></div>
+        <div class="amt">฿120</div>
+      </div>
+    </div>
+    <p class="ladder-note">ราคาจากการค้นข้อมูล 13 ก.ย. 2569 &mdash; ราคาไอติมขยับบ่อย ควรเดินไปเช็คหน้าร้านจริงก่อนล็อกราคา</p>
+
+    <p>สองข้อสังเกตที่สำคัญกว่าตัวเลข:</p>
+    <ul>
+      <li><strong>Guss ขาย ฿85&ndash;95 ในห้างกรุงเทพ ที่มีแอร์ มีแบรนด์ 16 สาขา และมีป้ายร้านจริง</strong> เรากำลังจะขาย ฿120 จากบูธ กลางแดด ในโคราช โดยที่ยังไม่มีใครรู้จักชื่อเรา ส่วนต่าง ฿25&ndash;35 นั้นต้องมีอะไรมาจ่ายคืน</li>
+      <li><strong>แต่ราคาถูกไม่ใช่ทางออก</strong> ถ้าลงไปที่ ฿80 เราจะไปยืนข้าง Guss โดยไม่มีแบรนด์เท่า และถ้าลงไป ฿60 เราจะกลายเป็นเจลาโต้ธรรมดาที่มีโปรตีน ซึ่งขายเรื่องไม่ได้เลย</li>
+    </ul>
+
+    <div class="note">
+      <div class="tag">ข้อเสนอ</div>
+      <p><strong>เก็บ ฿120 ไว้ แต่ต้องทำให้ของในมือ &ldquo;ดูเหมือน ฿120&rdquo; ตั้งแต่วินาทีแรกที่เห็น</strong> &mdash; ไม่ใช่ด้วยการเพิ่มปริมาณ (ต้นทุนวิ่งตาม) แต่ด้วยหน้าตาของที่เสิร์ฟ ภาชนะ ท็อปปิ้งที่เห็นชัด และการตักต่อหน้า ซึ่งคือข้อได้เปรียบที่แบรนด์ในตู้แช่ไม่มี</p>
+      <p>และห้ามลดราคาในช่วงแรกเด็ดขาด &mdash; ลดครั้งเดียวคือการบอกตลาดว่าราคาจริงคือราคาที่ลดแล้ว ถ้าอยากทดสอบราคา ให้ทดสอบด้วยขนาด (สกู๊ปเล็ก ฿89) ไม่ใช่ด้วยส่วนลด</p>
+    </div>
+
+    <div class="risk-box">
+      <div class="tag">สิ่งที่ต้องวัดในอีเวนต์แรก</div>
+      <p>อย่าวัดแค่ &ldquo;ขายได้กี่สกู๊ป&rdquo; ให้มีคนหนึ่งคนคอยนับ <strong>จำนวนคนที่เดินมาถึงบูธ ถามราคา แล้วเดินออก</strong> ตัวเลขนั้นคือคำตอบเรื่องราคาที่แท้จริง ยอดขายอย่างเดียวบอกไม่ได้ เพราะคนที่ซื้อคือคนที่ราคาผ่านอยู่แล้ว</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>ใครอยู่ในสนามบ้าง</h2>
+    <p>แบ่งเป็นสามวง: ไอติมโปรตีนโดยตรง / ไอติมพรีเมียมที่แย่งเงินก้อนเดียวกัน / ของกินหลังวิ่งที่แย่งจังหวะเดียวกัน</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>แบรนด์</th>
+            <th>ราคา</th>
+            <th>โปรตีน</th>
+            <th>ช่องทาง</th>
+            <th>จุดยืนที่เขาพูด</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>MILKKIN High&nbsp;Protein Gelato</td>
+            <td class="num"><span class="unsure">ยังไม่ยืนยัน</span></td>
+            <td class="num">~12.5 ก. <span class="unsure">?</span></td>
+            <td>กรุงเทพ / ออนไลน์</td>
+            <td>&ldquo;เจลาโต้โปรตีนสูงเจ้าแรก&rdquo; &mdash; เล่นที่การเป็นเจ้าแรก</td>
+          </tr>
+          <tr>
+            <td>Molly Ally</td>
+            <td class="num"><span class="unsure">ยังไม่ยืนยัน</span></td>
+            <td class="num">สูงสุด 32 ก./320 ก.</td>
+            <td>LINE Shopping</td>
+            <td>โปรตีนพืช ไม่เติมน้ำตาล น้ำตาล 3 ก. ไม่ฝืดคอ</td>
+          </tr>
+          <tr>
+            <td>Fit Whey Ice&nbsp;Cream</td>
+            <td class="num"><span class="unsure">ยังไม่ยืนยัน</span></td>
+            <td class="num">21 ก./ถ้วย</td>
+            <td>ส่งในกรุงเทพ ผ่าน LINE</td>
+            <td>โปรตีน 21 กรัม ไม่เติมน้ำตาล ไม่ใส่ครีม</td>
+          </tr>
+          <tr>
+            <td>Halo Top (นำเข้า)</td>
+            <td class="num">แพง ไม่แน่นอน</td>
+            <td class="num">~20 ก./ถ้วย</td>
+            <td>สั่งนำเข้า หาไม่ค่อยได้</td>
+            <td>แคลต่ำ กินได้ทั้งถ้วย</td>
+          </tr>
+          <tr class="mark">
+            <td>Guss Damn Good</td>
+            <td class="num">฿85&ndash;95/สกู๊ป</td>
+            <td class="num">&mdash;</td>
+            <td>16 สาขา + ป๊อปอัพ</td>
+            <td>คราฟต์ เล่าเรื่องด้วยอารมณ์ ไม่ใช่รสชาติ</td>
+          </tr>
+          <tr>
+            <td>Molto</td>
+            <td class="num"><span class="unsure">ยังไม่ยืนยัน</span></td>
+            <td class="num">&mdash;</td>
+            <td>หน้าร้าน กรุงเทพ</td>
+            <td>โฮมมี รสชาตินำราคา</td>
+          </tr>
+          <tr>
+            <td>เจลาโต้ทั่วไป</td>
+            <td class="num">฿39&ndash;60/สกู๊ป</td>
+            <td class="num">&mdash;</td>
+            <td>คาเฟ่ ทั่วประเทศ</td>
+            <td>อร่อย เข้าถึงง่าย ราคาไม่แพง</td>
+          </tr>
+          <tr>
+            <td>Swensen&rsquo;s</td>
+            <td class="num">แมส</td>
+            <td class="num">&mdash;</td>
+            <td>ทุกห้าง รวม Central โคราช</td>
+            <td>ของหวานครอบครัว โปรโมชันนำ</td>
+          </tr>
+          <tr class="mark">
+            <td>คาเฟ่หลังวิ่ง</td>
+            <td class="num">฿60&ndash;150</td>
+            <td class="num">&mdash;</td>
+            <td>ทั่วโคราช</td>
+            <td>ไม่ได้พูดถึงสุขภาพเลย แต่ได้เงินก้อนนั้นไปทุกอาทิตย์</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="ladder-note">แถบสีคือสองเจ้าที่แย่งเงินกับเราจริงในวินาทีที่ลูกค้าตัดสินใจ &mdash; ไม่ใช่แบรนด์โปรตีนด้านบน &middot; ช่อง &ldquo;ยังไม่ยืนยัน&rdquo; คือของที่เว็บไซต์ต้นทางเข้าไม่ได้จากเครื่องที่ค้น ต้องไปซื้อมาจดเอง</p>
+
+    <div class="compare">
+      <div>
+        <div class="who">ทุกเจ้าในหมวดโปรตีน</div>
+        <div class="line">&ldquo;โปรตีน 21 กรัม ไม่มีน้ำตาล แคลต่ำ&rdquo;</div>
+        <div class="verdict">ขายด้วยตัวเลขบนฉลาก แข่งกันที่ว่าใครตัวเลขสวยกว่า &mdash; สนามที่ใครมีเงินทำ R&amp;D มากกว่าก็ชนะ</div>
+      </div>
+      <div class="us">
+        <div class="who">ที่ยังว่างอยู่</div>
+        <div class="line">&ldquo;อยากกินไอติมเหรอ? นี่ไง ไอติม&rdquo;</div>
+        <div class="verdict">ขายด้วยความรู้สึกและความสัมพันธ์ ตักให้ต่อหน้า จำชื่อลูกค้าได้ &mdash; สนามที่แบรนด์ในตู้แช่เข้ามาไม่ได้</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>ตลาดโคราชใหญ่แค่ไหน คิดจากล่างขึ้นบน</h2>
+    <p>ตัวเลขตลาดระดับประเทศ (14,300 ล้านบาท) ไม่มีประโยชน์กับเราเลย เพราะเราเข้าถึงมันไม่ได้แม้แต่เศษเสี้ยว สิ่งที่มีประโยชน์คือคิดจากจำนวนสกู๊ปที่มือเราตักไหว</p>
+
+    <div class="math">
+      <div class="row"><span class="lbl">อีเวนต์ในฤดูกาลแรก (มี.ค.&ndash;มิ.ย.)</span><span class="val">10 ครั้ง</span></div>
+      <div class="row"><span class="lbl">ขายได้ต่อครั้ง <em>(สมมติ ยังไม่เคยทดสอบ)</em></span><span class="val">200 สกู๊ป</span></div>
+      <div class="row"><span class="lbl">ราคาต่อสกู๊ป</span><span class="val">฿120</span></div>
+      <div class="row total"><span class="lbl">รายได้ฤดูกาลแรก</span><span class="val">฿240,000</span></div>
+    </div>
+
+    <p>แล้วถ้าไปได้ดีมากล่ะ? สมมติปีถัดไปขึ้นเป็น 20 อีเวนต์ ขายได้ 300 สกู๊ปต่อครั้ง &mdash; ซึ่งถือว่าสำเร็จเกินคาด &mdash; ก็ได้ ฿720,000 ต่อปี</p>
+
+    <div class="risk-box">
+      <div class="tag">เลขที่ต้องมองตรง ๆ</div>
+      <p>Guss Damn Good มี 16 สาขา รายได้รวมราว ฿66 ล้าน = ราว <strong>฿4 ล้านต่อสาขาต่อปี</strong> แปลว่าโมเดลอีเวนต์ของเราตอนที่ไปได้ดีมาก ยังเท่ากับราว <strong>18% ของร้าน Guss หนึ่งสาขา</strong></p>
+      <p>นี่ไม่ได้แปลว่าแผนผิด &mdash; อีเวนต์คือวิธีทดสอบที่ถูกที่สุดและเรียนรู้เร็วที่สุด และมันคือทางเดียวที่ได้เห็นหน้าคนซื้อซ้ำจริง ๆ แต่มันแปลว่า <strong>คำถามเรื่อง &ldquo;แล้วจะโตยังไงต่อ&rdquo; มีเดดไลน์ทางคณิตศาสตร์อยู่</strong> ถ้าเดือนมิถุนายนได้ผลดี คำถามถัดไปไม่ใช่ &ldquo;จัดอีเวนต์เพิ่มไหม&rdquo; แต่คือ &ldquo;หน้าร้าน ถ้วยขายปลีก หรือกรุงเทพ&rdquo; ซึ่งเอกสารที่ 1 พักไว้ &mdash; พักได้ แต่พักได้ถึงแค่มิถุนายน</p>
+    </div>
+
+    <p>อีกมุมหนึ่งที่ช่วยให้เห็นภาพ: ถ้าฤดูกาลแรกขาย 2,000 สกู๊ป โดยเฉลี่ยคนละ 1.5 สกู๊ปต่อครั้ง และมีคนซื้อซ้ำตามเป้า 30% &mdash; เท่ากับเราได้รู้จักคนจริง ๆ ราว <strong>600&ndash;700 คน</strong> ตลอดทั้งฤดูกาล</p>
+    <p>600 คนในเมืองที่มีคน 821,000 คน ฟังดูน้อยมาก แต่ 600 คนที่<em>ซื้อซ้ำและจำชื่อเราได้</em> คือทรัพย์สินชิ้นเดียวที่คู่แข่งลอกไม่ได้ &mdash; ในขณะที่สูตรลอกได้ภายในเดือนเดียว นี่คือเหตุผลว่าทำไมตัวเลขซื้อซ้ำถึงสำคัญกว่ายอดขาย และทำไมการทำชุมชนถึงเป็นการสร้างกำแพง ไม่ใช่การตลาด</p>
+  </section>
+
+  <section>
+    <h2>ช่องทางไหนควรลอง และแต่ละที่ตอบคำถามอะไร</h2>
+    <p>อย่าเลือกอีเวนต์ตามว่าที่ไหนคนเยอะ ให้เลือกตามว่าที่ไหน<em>ตอบคำถามที่เรายังไม่รู้</em> &mdash; ปีแรกมีแค่ 8&ndash;10 ครั้ง เสียไปครั้งหนึ่งคือเสีย 10% ของข้อมูลทั้งปี</p>
+
+    <div class="how">
+      <div class="how-item">
+        <div class="how-body">
+          <h3>งานวิ่ง / กลุ่มวิ่งในโคราช &mdash; ตอบคำถาม &ldquo;คนซื้อซ้ำไหม&rdquo;</h3>
+          <p>คนกลุ่มเดิมกลับมาทุกสัปดาห์ ซึ่งแปลว่าเราวัดการซื้อซ้ำได้จริงโดยไม่ต้องมีระบบอะไรซับซ้อน นี่คือช่องทางที่<strong>สำคัญที่สุด</strong>และตรงกับข้อได้เปรียบที่เรามีอยู่แล้ว &mdash; ควรเป็นที่แรกและที่ที่ไปบ่อยที่สุด</p>
+        </div>
+      </div>
+      <div class="how-item">
+        <div class="how-body">
+          <h3>ป๊อปอัพในห้าง (Central / Terminal 21) &mdash; ตอบคำถาม &ldquo;฿120 ผ่านไหมกับคนแปลกหน้า&rdquo;</h3>
+          <p>คนเดินราว 20,000 คน/วันที่ Central และไม่มีใครรู้จักเรา ซึ่งคือข้อดี &mdash; บริบทห้างช่วยรองรับราคา ฿120 ได้ดีกว่าบูธกลางแดด และคนที่จ่ายคือคนที่ตัดสินจากของจริง ไม่ใช่จากความเกรงใจเพื่อน ค่าที่แพงกว่า แต่ซื้อข้อมูลที่เพื่อนให้ไม่ได้</p>
+        </div>
+      </div>
+      <div class="how-item">
+        <div class="how-body">
+          <h3>ตลาดนัดกลางคืน (เซฟวัน) &mdash; ตอบคำถาม &ldquo;ทำไหวไหมตอนคนเยอะ&rdquo;</h3>
+          <p>ค่าล็อกถูก (ราว ฿2,000/สัปดาห์) คนเยอะมาก แต่<strong>เป็นคนที่อ่อนไหวกับราคาที่สุด</strong> ที่นี่ ฿120 จะเจอแรงต้านหนักที่สุด &mdash; ใช้เพื่อทดสอบว่าระบบตักและคิวไหวไหม อย่าใช้เพื่อทดสอบราคา และอย่าใช้เป็นอีเวนต์เปิดตัว เพราะถ้าเปิดตัวที่นี่ เราจะถูกจำว่าเป็นของกินตลาดนัดไปตลอด</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="note">
+      <div class="tag">จังหวะที่ควรรู้</div>
+      <p>Korat Marathon 2026 วันที่ 8 พ.ย. 2569 ตั้งเป้า 10,000 คน &mdash; ถ้าเดือนมิถุนายนผลออกมาว่าไปต่อ งานนี้คือเป้าหมายใหญ่ของครึ่งปีหลัง ควรเริ่มคุยเรื่องพื้นที่ตั้งแต่ราวเดือนกรกฎาคม ไม่ใช่เดือนตุลาคม</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>ความเสี่ยงที่ข้อมูลชี้ให้เห็น</h2>
+    <ul>
+      <li><strong>หมวดไอติมในไทยโตช้าและคนกินหลักคือเด็ก</strong> &mdash; ข้อมูลระบุว่าการบริโภคไอศกรีมต่อหัวของไทยต่ำกว่าค่าเฉลี่ยโลก และกลุ่มเด็กมีสัดส่วนการบริโภคสูงสุด นิสัย &ldquo;ผู้ใหญ่ซื้อไอติมพรีเมียมกินซ้ำ ๆ&rdquo; ที่เราเดิมพันอยู่ ยังไม่ใช่พฤติกรรมที่พิสูจน์แล้วในตลาดนี้</li>
+      <li><strong>ค่าครองชีพกดดันจริง</strong> &mdash; มีผลสำรวจที่ระบุว่าคนไทยราว 28% มองว่าการกินเพื่อสุขภาพแพงเกินไป และกว่า 60% บอกว่าของแพงทำให้เลือกกินของดีได้ยากขึ้น เราอยู่ฝั่งที่แพงกว่าของหมวดที่แพงกว่าอยู่แล้ว</li>
+      <li><strong>ตลาดที่ยังว่าง อาจว่างเพราะไม่มีดีมานด์ ไม่ใช่เพราะไม่มีใครคิดถึง</strong> &mdash; นี่เป็นความเสี่ยงที่ตอบจากโต๊ะไม่ได้ วิธีเดียวที่แยกสองอย่างนี้ออกจากกันคือดูตัวเลขซื้อซ้ำจากอีเวนต์จริง ไม่ใช่ยอดขายวันเปิดตัว</li>
+      <li><strong>แบรนด์กรุงเทพลงต่างจังหวัดได้ไม่ยาก</strong> &mdash; Guss มี 16 สาขาและทำป๊อปอัพอยู่แล้ว ถ้าเราพิสูจน์ว่าโคราชมีตลาดนี้ เราก็เพิ่งทำวิจัยตลาดให้เขาฟรี ๆ สิ่งเดียวที่กันได้คือความสัมพันธ์กับลูกค้า ไม่ใช่สูตรหรือราคา</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>อะไรที่เอกสารนี้ตอบไม่ได้ และต้องไปหาเอง</h2>
+    <p>เขียนไว้ให้ชัดว่าอันไหนคือข้อมูลจริง อันไหนคือช่องว่าง &mdash; ทั้งสี่ข้อนี้ใช้เวลารวมกันไม่ถึงหนึ่งสุดสัปดาห์</p>
+
+    <div class="opens">
+      <div class="open">
+        <div class="open-title">ราคาจริงของไอติมโปรตีนไทยทั้งสามเจ้า</div>
+        <p>เว็บต้นทาง (Facebook, LINE Shopping, Lemon8) เปิดจากเครื่องที่ใช้ค้นไม่ได้ ทำให้ได้แต่ตัวเลขโปรตีน ไม่ได้ราคา &mdash; สั่งมาอย่างละกระปุก จดราคา น้ำหนัก โปรตีน น้ำตาล และที่สำคัญที่สุดคือ<strong>ชิมแล้วจดว่าเนื้อสัมผัสเป็นยังไง</strong> เพราะนั่นคือจุดที่เราตั้งใจจะชนะ</p>
+      </div>
+      <div class="open">
+        <div class="open-title">ราคาของหวานในโคราชจริง ๆ</div>
+        <p>ข้อมูลราคาที่หาได้เกือบทั้งหมดเป็นของกรุงเทพ &mdash; เดินคาเฟ่ในโคราชสัก 10 ร้าน จดราคาเครื่องดื่มสเปเชียลตี้ ราคาของหวาน และดูว่ามีร้านไหนพูดเรื่องโปรตีน/สุขภาพอยู่แล้วบ้าง ใช้เวลาบ่ายเดียว และได้ตัวเลขที่แม่นกว่าทุกอย่างในเอกสารนี้</p>
+      </div>
+      <div class="open">
+        <div class="open-title">เบนช์มาร์กอัตราซื้อซ้ำของอาหารในอีเวนต์</div>
+        <p>ไม่มีข้อมูลสาธารณะเรื่องนี้ในไทยเลย ตัวเลข 30% ที่เราตั้งไว้เป็นเป้าที่<em>เราตั้งเอง</em> ไม่ใช่ค่ามาตรฐานอุตสาหกรรม &mdash; ต้องยอมรับว่าเรากำลังสร้างเบนช์มาร์กของตัวเอง ดังนั้นระบบนับ (LINE OA หรือบัตรสะสม) ต้องพร้อมตั้งแต่สกู๊ปแรก ไม่ใช่ค่อยมาทำตอนอีเวนต์ที่สาม</p>
+      </div>
+      <div class="open">
+        <div class="open-title">คนโคราชยอมจ่าย ฿120 ไหม</div>
+        <p>ไม่มีข้อมูลไหนตอบได้ นอกจากยื่นไอติมให้แล้วบอกราคา &mdash; และนี่คือเหตุผลว่าทำไมอีเวนต์แรกต้องมีคนแปลกหน้าอยู่ด้วย ไม่ใช่แค่เพื่อนในกลุ่มวิ่ง</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>ที่มาของข้อมูล</h2>
+    <p class="ladder-note">ค้นเมื่อ 13 ก.ย. 2569 &mdash; ราคาและตัวเลขตลาดเปลี่ยนเร็ว ถ้าอ่านเอกสารนี้หลังต้นปี 2570 ให้ถือว่าตัวเลขทั้งหมดต้องเช็คใหม่</p>
+    <div class="src">
+      <a href="https://www.imarcgroup.com/thailand-ice-cream-market" target="_blank" rel="noopener"><span class="lbl">ขนาดตลาดไอศกรีมไทย</span> IMARC Group &mdash; Thailand Ice Cream Market</a>
+      <a href="https://www.statista.com/statistics/1483036/thailand-value-of-ice-cream-market/" target="_blank" rel="noopener"><span class="lbl">มูลค่าตลาด 14,300 ล้านบาท</span> Statista &mdash; Value of ice cream market Thailand</a>
+      <a href="https://www.globaldata.com/store/report/country-profile-ice-cream-in-thailand/" target="_blank" rel="noopener"><span class="lbl">การบริโภคต่อหัว / สัดส่วนเด็ก</span> GlobalData &mdash; Country Profile: Ice cream in Thailand</a>
+      <a href="https://www.infoquest.co.th/2026/646446" target="_blank" rel="noopener"><span class="lbl">คนไทย 80% ซื้ออาหารสุขภาพ</span> InfoQuest &mdash; ผลสำรวจ PwC 2569</a>
+      <a href="https://marketeeronline.co/archives/355581" target="_blank" rel="noopener"><span class="lbl">28% มองว่าแพงเกินไป</span> Marketeer Online</a>
+      <a href="https://www.researchandmarkets.com/reports/6067459/thailand-plant-protein-market-growth-trends" target="_blank" rel="noopener"><span class="lbl">ตลาดโปรตีนพืชโต 18.9%</span> Research and Markets &mdash; Thailand Plant Protein Market</a>
+      <a href="https://www.longtungirl.com/10114" target="_blank" rel="noopener"><span class="lbl">Guss Damn Good / Molto</span> ลงทุนเกิร์ล &mdash; 2 แบรนด์ไอศกรีมสไตล์โฮมมี</a>
+      <a href="https://www.wongnai.com/chains/guss-damn-good" target="_blank" rel="noopener"><span class="lbl">ราคาและสาขา Guss</span> Wongnai &mdash; รวมสาขา Guss Damn Good</a>
+      <a href="https://www.thairath.co.th/lifestyle/food/2947995" target="_blank" rel="noopener"><span class="lbl">ราคาเจลาโต้ ฿39&ndash;60</span> ไทยรัฐ &mdash; ร้านเจลาโต้งบไม่เกิน 100 บาท</a>
+      <a href="https://www.instagram.com/milkkin.thailand/" target="_blank" rel="noopener"><span class="lbl">MILKKIN High Protein Gelato</span> Instagram &mdash; milkkin.thailand</a>
+      <a href="https://www.instagram.com/fiticecream/" target="_blank" rel="noopener"><span class="lbl">Fit Whey Ice Cream</span> Instagram &mdash; fiticecream</a>
+      <a href="https://shop.line.me/@mollyally/product/1000963498" target="_blank" rel="noopener"><span class="lbl">Molly Ally Plant Protein</span> LINE Shopping</a>
+      <a href="https://koratmarathon.com/en/" target="_blank" rel="noopener"><span class="lbl">Korat Marathon 2026</span> เว็บไซต์ทางการ &mdash; 8 พ.ย. 2569</a>
+      <a href="https://www.runlah.com/th/calendar/location/nakhon-ratchasima" target="_blank" rel="noopener"><span class="lbl">ปฏิทินงานวิ่งโคราช</span> RUNLAH</a>
+      <a href="https://www.macrotrends.net/cities/22621/nakhon-ratchasima/population" target="_blank" rel="noopener"><span class="lbl">ประชากรเขตเมือง 821,000</span> Macrotrends</a>
+      <a href="https://isaninsight.kku.ac.th/archives/7871" target="_blank" rel="noopener"><span class="lbl">GPP และรายได้ต่อหัวโคราช</span> อีสานอินไซต์ &mdash; มหาวิทยาลัยขอนแก่น</a>
+      <a href="https://www.kaidee.com/product-110244885" target="_blank" rel="noopener"><span class="lbl">ค่าล็อกตลาดเซฟวัน</span> Kaidee &mdash; ประกาศให้เช่าล็อก</a>
+      <a href="https://www.centralpattana.co.th/en/our-business/shopping-center/370/central-korat" target="_blank" rel="noopener"><span class="lbl">Central โคราช</span> Central Pattana</a>
+    </div>
+  </section>
+
+  <p class="foot">เอกสารนี้คือส่วนที่ 2 จาก 3 &mdash; ต่อไปคือ Feasibility Study (ทำได้จริงไหม ด้วยเงินเท่านี้ เวลาเท่านี้ คนสองคน) &middot; ตัวเลขที่ไม่มีลิงก์กำกับคือการประมาณการจากสมมติฐานที่เขียนไว้ในบรรทัดนั้น ๆ ไม่ใช่ข้อเท็จจริง &mdash; เถียงได้ทุกตัว และควรเถียง</p>
+
+</div>
