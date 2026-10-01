@@ -55,3 +55,12 @@ Last updated: October 2026.
 2. What exactly does Founder B's family business do? Do they have a licensed kitchen, cold delivery, or a food licence we could use?
 3. What is the ownership split?
 4. Does either founder need income from the business in 2027?
+
+## Product decisions
+
+| Decision | Choice |
+|---|---|
+| Format | Flat bar, not a stick |
+| Size | 50 g |
+| Sugar | Balanced, set per flavor. Savory 2 to 3 g, sweet up to 6 g |
+| Brand name | Recommended: JING (จริง, "real"). Waiting for both founders to agree. Trademark check still needed |

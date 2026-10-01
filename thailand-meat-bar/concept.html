@@ -99,13 +99,13 @@ ul.clean{margin:0;padding-left:1.1em;display:grid;gap:6px}
 
 <header class="hero">
   <div class="hero-text">
-    <div class="eyebrow">Product concept · draft 1 · Bangkok</div>
+    <div class="eyebrow">JING จริง · product concept · draft 2 · Bangkok</div>
     <h1>A soft chicken bar that tastes like Thailand.</h1>
     <p class="lead">Real chicken breast, Thai flavors and pieces of dried fruit. Chewy and juicy, not dry like jerky. Made for people who run, train for Hyrox and snack clean.</p>
     <div class="chips">
-      <span class="chip">50 g bar</span>
+      <span class="chip">50 g flat bar</span>
       <span class="chip">12–15 g protein</span>
-      <span class="chip">≤ 6 g sugar</span>
+      <span class="chip">2–6 g sugar, by flavor</span>
       <span class="chip hot">Thai sweet-spicy</span>
       <span class="chip">No fridge (final version)</span>
     </div>
@@ -135,7 +135,7 @@ ul.clean{margin:0;padding-left:1.1em;display:grid;gap:6px}
       <tr><th>Format</th><td>Flat bar</td><td>Flat bar with fruit pieces</td><td>Stick in a casing</td><td class="ours">Flat bar with fruit or nut pieces</td></tr>
       <tr><th>Meat</th><td>Chicken</td><td>Bison and bacon</td><td>Whole-muscle grass-fed brisket</td><td class="ours">Thai chicken breast</td></tr>
       <tr><th>Protein</th><td class="num">11 g</td><td class="num">7 g</td><td class="num">19 g</td><td class="ours num">12–15 g</td></tr>
-      <tr><th>Sugar</th><td class="num">0 g</td><td class="num">6 g</td><td class="num">0 g</td><td class="ours num">≤ 6 g</td></tr>
+      <tr><th>Sugar</th><td class="num">0 g</td><td class="num">6 g</td><td class="num">0 g</td><td class="ours num">2–6 g</td></tr>
       <tr><th>Calories</th><td class="num">~100</td><td class="num">130</td><td class="num">240</td><td class="ours num">130–160</td></tr>
       <tr><th>Texture</th><td>Firm but moist</td><td>Soft, moist, chewier than jerky</td><td>Smoked, firm stick</td><td class="ours">Soft, chewy, juicy</td></tr>
       <tr><th>How it keeps without a fridge</th><td>Natural cure from celery powder, added lactic acid, drying</td><td>Same method as Epic chicken</td><td>Smoked 9 hours, fermented with a lactic acid culture</td><td class="ours">Same idea, tested by a lab (Stage 2)</td></tr>
@@ -193,7 +193,7 @@ ul.clean{margin:0;padding-left:1.1em;display:grid;gap:6px}
         <div class="row"><span>Serving</span><span class="num">1 bar (50 g)</span></div>
         <div class="row big"><span>Calories</span><span class="num">130–160</span></div>
         <div class="row big"><span>Protein</span><span class="num">12–15 g</span></div>
-        <div class="row"><span>Sugar</span><span class="num">≤ 6 g</span></div>
+        <div class="row"><span>Sugar</span><span class="num">2–6 g by flavor</span></div>
         <div class="row"><span>Fat</span><span class="num">3–6 g</span></div>
         <div class="row"><span>Sodium</span><span class="num">≤ 450 mg</span></div>
         <div class="row"><span>Ingredients</span><span>Short list you can read</span></div>
@@ -210,6 +210,7 @@ ul.clean{margin:0;padding-left:1.1em;display:grid;gap:6px}
     <article class="flavor">
       <div class="swatch"><i style="background:var(--meat)"></i><i style="background:var(--amber)"></i></div>
       <h3>Teriyaki Pineapple</h3>
+      <div class="tag">Sugar 5–6 g</div>
       <div class="heat">Heat ●○○</div>
       <p>Sweet soy, ginger and sesame with chewy dried pineapple. The easy first try.</p>
       <span class="tag">Gateway flavor</span>
@@ -217,6 +218,7 @@ ul.clean{margin:0;padding-left:1.1em;display:grid;gap:6px}
     <article class="flavor">
       <div class="swatch"><i style="background:var(--chili)"></i><i style="background:var(--sesame)"></i></div>
       <h3>Thai Suki</h3>
+      <div class="tag">Sugar 3–4 g</div>
       <div class="heat">Heat ●●○</div>
       <p>Suki sauce, chili, garlic and coriander with toasted sesame. Tastes like a hot pot night.</p>
       <span class="tag">Most Thai</span>
@@ -224,6 +226,7 @@ ul.clean{margin:0;padding-left:1.1em;display:grid;gap:6px}
     <article class="flavor">
       <div class="swatch"><i style="background:var(--basil)"></i><i style="background:var(--chili)"></i></div>
       <h3>Kra Pao</h3>
+      <div class="tag">Sugar 2–3 g</div>
       <div class="heat">Heat ●●●</div>
       <p>Holy basil, bird's eye chili and garlic with cashew pieces. The one people talk about.</p>
       <span class="tag">Signature</span>
@@ -231,6 +234,7 @@ ul.clean{margin:0;padding-left:1.1em;display:grid;gap:6px}
     <article class="flavor">
       <div class="swatch"><i style="background:var(--amber)"></i><i style="background:var(--chili)"></i></div>
       <h3>Tamarind Mango</h3>
+      <div class="tag">Sugar 5–6 g</div>
       <div class="heat">Heat ●●○</div>
       <p>Sweet, sour and spicy with dried mango. The tamarind also helps keep the bar safe.</p>
       <span class="tag">Backup</span>
@@ -266,14 +270,40 @@ ul.clean{margin:0;padding-left:1.1em;display:grid;gap:6px}
 </section>
 
 <section>
-  <div class="eyebrow">Still to decide</div>
-  <h2>Choices for the two of you</h2>
+  <div class="eyebrow">Decided so far</div>
+  <h2>Locked choices</h2>
   <ul class="decide">
-    <li><b>Bar or stick?</b><span>A bar fits fruit pieces and looks like a protein bar. A stick in a casing is easier to make shelf-stable, like Primal Eats.</span></li>
-    <li><b>How sweet?</b><span>Epic's fruit bar has 6 g sugar. Thai taste likes sweet, but your buyers are picky about sugar.</span></li>
-    <li><b>Size and protein</b><span>A 50 g bar with 12–15 g protein, or a bigger 70 g "meal" bar with 20 g.</span></li>
-    <li><b>Brand name</b><span>Thai, English, or both. It should work on Instagram and on a pouch.</span></li>
+    <li><b>Format: flat bar</b><span>Fits fruit and nut pieces and looks like the protein bars buyers already know.</span></li>
+    <li><b>Size: 50 g</b><span>Target 12–15 g protein, 130–160 kcal.</span></li>
+    <li><b>Sugar: balanced, set per flavor</b><span>Sweet flavors such as teriyaki and tamarind up to 6 g. Savory ones such as kra pao 2–3 g. No bar above 6 g.</span></li>
   </ul>
+</section>
+
+<section>
+  <div class="eyebrow">Brand name</div>
+  <h2>Recommended: JING <span lang="th">จริง</span></h2>
+  <p>"Jing" means "real" in Thai. It says the main promise in one word: real chicken, real protein, no powder. Every Thai person knows it, it is easy to say in English, and it is short enough for a pouch and an Instagram handle.</p>
+  <div class="two">
+    <div class="panel">
+      <h3>How it reads</h3>
+      <ul class="clean">
+        <li><b>On the pack:</b> JING, with จริง in small type underneath.</li>
+        <li><b>Tagline:</b> Real chicken. Real protein.</li>
+        <li><b>Thai tagline:</b> ไก่จริง โปรตีนจริง</li>
+        <li><b>Flavor names:</b> JING Kra Pao, JING Thai Suki, JING Teriyaki Pineapple.</li>
+        <li><b>Community:</b> "Keep it jing" for run club and Hyrox posts.</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h3>Other options</h3>
+      <ul class="clean">
+        <li><b>ZAAP แซ่บ.</b> Fun and flavor-first. Many Thai restaurants already use Zaab, so it is harder to own.</li>
+        <li><b>HIW หิว.</b> "Hungry." Cute and casual, but it says less about real meat.</li>
+        <li><b>KIN กิน.</b> "Eat," and "kin" means family in English. Too close to the big US brand KIND.</li>
+      </ul>
+      <p class="note">A quick web search found no snack brand called JING in Thailand. Before printing anything, search the Thai Department of Intellectual Property trademark database and check that the Instagram handle and domain are free.</p>
+    </div>
+  </div>
 </section>
 
 <footer class="sources">

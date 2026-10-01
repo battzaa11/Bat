@@ -79,7 +79,7 @@ VERIFY both routes with a food lab or a food-science lecturer before buying equi
 
 Targets for each bar:
 - 15 g protein or more
-- Sugar under 8 g
+- Sugar 2 to 6 g, set per flavor
 - Short, clean ingredient list
 - Taste score of 4 out of 5 or higher from testers
 
