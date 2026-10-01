@@ -1,7 +1,22 @@
 # Real-Meat Protein Bar, Thailand: Starter Plan
 
-Status: first draft. Earlier conversation notes were not available, so this starts fresh.
+Status: second draft, updated with the founders' answers (see FOUNDERS.md).
 Everything marked VERIFY must be confirmed with Thai FDA, a food lab, or a lawyer before money is spent.
+
+## 0. Our situation
+
+| Item | Answer |
+|---|---|
+| Location | Bangkok |
+| Team | Two founders. The partner is Thai and based in Bangkok |
+| Budget | Up to 100,000 THB |
+| Timeline | Founder in Switzerland until February. Full work starts in Bangkok from February. MVP launch target is June |
+| Meat | Chicken breast |
+| Halal | Not at launch. Keep the option open (see section 4) |
+
+What this changes:
+- The budget is tight, so the plan uses a lean route: an OEM co-packer, stock pouches with printed labels, and online sales only.
+- February to June is only about four months. FDA registration and shelf-life testing are the slowest steps, so October to January must be used for remote groundwork.
 
 ## 1. Concept
 
@@ -59,24 +74,25 @@ From public sources, meat products are treated as a medium-risk food in Thailand
 - **Factory license.** Your production site needs approval and must meet Good Manufacturing Practice (GMP). Thailand also asks for HACCP in many cases.
 - **Labeling.** Thai-language label with ingredients, nutrition, allergens, net weight, dates and the FDA number. Nutrition labeling rules apply, and "high protein" claims have set thresholds.
 - **Meat sourcing.** Meat should come from a licensed slaughterhouse under the Department of Livestock Development. Keep supplier papers.
-- **Halal certification** (Central Islamic Council of Thailand). Optional but opens the southern market and exports. Chicken makes this easy.
-- **Foreigner ownership.** If your friend or you are not Thai, check the Foreign Business Act. A Thai-majority company, a BOI application, or a Thai partner is common. Get a Thai lawyer.
+- **Halal certification** (Central Islamic Council of Thailand). Recommendation: skip it at launch. It adds cost and time, and most Bangkok buyers do not require it. Do two cheap things now so it is easy later: pick a co-packer that already holds Halal certification, and use only Halal-friendly ingredients (no pork products, no alcohol-based flavors). Revisit before pitching 7-Eleven or export.
+- **Foreigner ownership.** The partner is Thai, which helps. If the other founder is not Thai, foreigners generally cannot hold more than 49% of a Thai company in restricted sectors such as retail, and need a work permit to work in Thailand. Agree the split in writing. Get one paid consultation with a Thai lawyer before registering. VERIFY.
 
 Contract manufacturing is strongly recommended over building a factory. A licensed co-packer already holds the factory license and can often register the product under their site.
 
-## 5. Production path
+## 5. Timeline to a June MVP
 
-| Stage | What to do | Rough time |
+| When | Founder in Switzerland | Partner in Bangkok |
 |---|---|---|
-| Kitchen R&D | Make 5 to 10 trial batches in a kitchen. Track weights and drying time | 4 to 6 weeks |
-| Lab check | Test water activity, pH, protein, microbiology | 2 to 3 weeks |
-| Co-packer | Find a licensed Thai meat-snack or jerky factory. Ask minimum order size | 4 to 8 weeks |
-| Pilot run | 500 to 2,000 bars to test the line | 2 to 4 weeks |
-| Shelf-life study | Accelerated plus real-time | 2 to 6 months |
-| FDA registration | File with the co-packer or your own company | 1 to 3 months |
-| Launch | Online first, then retail | after approval |
+| Oct to Nov | Brand name ideas, competitor study, first recipe tests at home. Study Swiss air-dried meat makers for ideas | Buy and taste every protein bar and meat snack in Bangkok. List 5 to 10 licensed jerky or meat-snack co-packers (OEM) |
+| Dec to Jan | Finalize 3 recipes and flavor names. Draft label text | Visit co-packers, get price quotes and minimum order sizes. Find a food lab. Book a lawyer consultation |
+| Feb | Kitchen trials together in Bangkok. Pick 2 recipes | Same |
+| Mar | Send samples for lab tests: water activity, microbiology, nutrition. Choose co-packer and sign | Same |
+| Apr | Pilot run at co-packer. Co-packer files FDA registration. Start accelerated shelf-life test | Same |
+| May | Labels, photos, social accounts, pre-orders, gym sampling | Same |
+| Jun | Launch online with the first batch | Same |
 
-Many steps can run in parallel. Registration and shelf-life study are the likely bottleneck.
+Biggest risk: FDA approval may not arrive by June. Start co-packer talks before February so the filing can happen in March or April.
+No product can be sold before it has an FDA number.
 
 ## 6. Cost and pricing (rough, to be replaced with real quotes)
 
@@ -104,43 +120,39 @@ VERIFY all numbers with supplier quotes.
 
 Brand angles to test: "Real meat, real protein", "Thai flavors", "No powder".
 
-## 8. Division of work with your friend
+## 8. Division of work between the founders
 
 Suggested split (adjust to your skills):
 - Person A: product, R&D, lab, co-packer, regulation.
 - Person B: brand, packaging design, online store, sales and marketing.
 - Both: sign a short partnership agreement covering ownership split, money in, who decides what, and exit terms. Do this before spending.
 
-## 9. Budget to reach first sales (very rough)
+## 9. Lean budget: 100,000 THB to first sales
 
-| Item | THB |
-|---|---|
-| R&D ingredients and equipment | 30,000 to 60,000 |
-| Lab tests and shelf-life study | 30,000 to 80,000 |
-| Company registration and legal | 30,000 to 100,000 |
-| FDA registration and consultant | 20,000 to 60,000 |
-| Packaging design and printing | 40,000 to 100,000 |
-| First production run | 100,000 to 300,000 |
-| Marketing and samples | 50,000 to 150,000 |
-| Total | about 300,000 to 850,000 |
+The earlier estimate of 300,000 to 850,000 THB assumed a custom setup. This version fits 100,000 THB.
 
-## 10. Next 30 days
+| Item | THB | Notes |
+|---|---|---|
+| Business registration and one lawyer consultation | 12,000 | Start simple. Upgrade to a company limited when sales justify it |
+| Kitchen R&D: chicken, ingredients, food dehydrator | 8,000 | |
+| Lab tests: water activity, microbiology, nutrition panel | 15,000 | VERIFY with lab quotes |
+| First OEM production run, about 1,500 bars | 37,000 | Co-packer files FDA registration under their factory |
+| Packaging: stock foil pouches, oxygen absorbers, printed labels | 8,000 | No custom printed film yet |
+| Logo and label design (freelancer, e.g. Fastwork) | 5,000 | |
+| Marketing: samples, gym events, small ads | 10,000 | |
+| Reserve for surprises | 5,000 | |
+| Total | 100,000 | |
 
-1. Decide the first meat and two flavors.
-2. Do three kitchen test batches and record weight loss and texture.
-3. Send samples to a Thai food lab (for example a university or private lab) for aw and microbiology.
-4. Contact 3 to 5 licensed co-packers and ask about minimums, price and whether they can register the product.
-5. Meet a Thai lawyer on company structure.
-6. Draft the brand name and check trademark availability with the Department of Intellectual Property.
+Main risk to this budget: many co-packers ask for 3,000 to 10,000 units minimum. Ask every co-packer for its minimum first, and look for small jerky makers that accept trial runs.
+VERIFY all numbers with real quotes.
 
-## 11. Questions for you
+## 10. Next 30 days (October to early November)
 
-- Where in Thailand will you be based (Bangkok, Chiang Mai, Phuket)?
-- Is your friend Thai, and who will own the company?
-- What is your starting budget and timeline?
-- Do you prefer chicken, pork, beef, or fish first?
-- Is the target buyer gym-goers, office workers, or hikers and travelers?
-- Is Halal certification important for you?
+1. Both founders: sign a one-page partnership agreement covering ownership split, money in, roles and exit.
+2. Partner: buy and taste competitor protein bars and meat snacks. Note price, protein, shelf life and the factory name on the label.
+3. Partner: list 5 to 10 licensed meat-snack co-packers near Bangkok and ask each for minimum order, price per unit and whether they hold Halal.
+4. Founder in Switzerland: make 3 test batches at home and record raw weight, dry weight, drying time and texture.
+5. Both: shortlist 10 brand names and check them on the Thai Department of Intellectual Property trademark search.
 
 ## Sources
 
