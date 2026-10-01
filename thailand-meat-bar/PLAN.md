@@ -1,6 +1,6 @@
-# Real-Meat Protein Bar, Thailand: Starter Plan
+# Real-Meat Protein Bar, Bangkok: Plan
 
-Status: second draft, updated with the founders' answers (see FOUNDERS.md).
+Status: third draft, shaped by the founders' answers in FOUNDERS.md.
 Everything marked VERIFY must be confirmed with Thai FDA, a food lab, or a lawyer before money is spent.
 
 ## 0. Our situation
@@ -8,156 +8,192 @@ Everything marked VERIFY must be confirmed with Thai FDA, a food lab, or a lawye
 | Item | Answer |
 |---|---|
 | Location | Bangkok |
-| Team | Two founders. The partner is Thai and based in Bangkok |
-| Budget | Up to 100,000 THB |
-| Timeline | Founder in Switzerland until February. Full work starts in Bangkok from February. MVP launch target is June |
+| Team | Founder A on product and business. Founder B on marketing and sales. Both Thai |
+| Availability | Founder A full-time in Bangkok from February. Founder B in Australia, works remotely at first |
+| Budget | Up to 100,000 THB from both. Spend less where possible |
+| Launch | MVP in June 2027 |
 | Meat | Chicken breast |
-| Halal | Not at launch. Keep the option open (see section 4) |
+| Success | 100 people who are interested and actually buy |
+| Markets | Thailand, then Asia |
 
-What this changes:
-- The budget is tight, so the plan uses a lean route: an OEM co-packer, stock pouches with printed labels, and online sales only.
-- February to June is only about four months. FDA registration and shelf-life testing are the slowest steps, so October to January must be used for remote groundwork.
+## 1. The big idea
 
-## 1. Concept
+A chicken protein bar for active Thai people.
+Soft, chewy and juicy, with Thai flavors and pieces of dried fruit.
+It is eaten like a normal protein bar: in a bag, after a run, at the desk.
 
-A shelf-stable bar where meat is the main ingredient, not a protein powder add-on.
-Think "jerky meets bar": chopped or ground dried meat bound with fruit paste, nuts, seeds and spices.
-Closest known references are Epic bars and Chomps style products in the US, and Thai-style dried meats such as moo yang, moo dad diew and nuea dad diew.
+## 2. Competition to know
 
-Why Thailand can work:
-- Thai consumers already eat dried, sweet-savory meat. The format is familiar.
-- The snack bar market is small but growing, about USD 34M in 2025 at roughly 5% a year. Protein bars are about 42% of it.
-- Existing protein bars are almost all whey, soy or nut based. Real meat is a clear gap.
-- Thailand is a major poultry exporter, so chicken is cheap and well regulated.
+Thai fitness people already buy ready-to-eat chicken breast from the 7-Eleven chiller.
+Examples are CP Fit chicken breast and Betagro chicken breast, in flavors such as black pepper, teriyaki and hot and spicy.
 
-Main risks:
-- A bar made from meat is harder to keep safe and shelf-stable than a nut bar.
-- Many shoppers will find "meat bar" strange unless the flavor is clearly savory.
-- Cold chain and Halal needs can limit distribution.
+What this means for us:
+- The habit already exists. People already eat chicken breast as a protein snack. That is good news.
+- A plain chilled chicken piece is not different enough. Our bar must win on format, texture and flavor.
+- The real long-term edge is a bar that keeps at room temperature and fits in a gym bag. The 7-Eleven products need a fridge.
 
-## 2. Recommended starting product
+Our points of difference:
+1. Bar shape, eaten in 4 to 5 bites, no microwave, no fork.
+2. Texture from dried fruit, nuts or seeds inside.
+3. Thai flavors you cannot buy as a protein snack today, such as kra pao and suki.
+4. Later: no fridge needed.
 
-| Decision | Recommendation | Reason |
-|---|---|---|
-| Meat | Chicken breast first | Cheapest, lowest fat, Halal friendly, widely accepted |
-| Later meats | Pork, beef, or Thai-style dried fish | Add after the first product proves out |
-| Style | Savory-sweet, Thai flavors | Easier than pretending to be a candy bar |
-| Flavors | Lemongrass chili, honey garlic pepper, tom yum | Local taste, strong story |
-| Binder | Dates, tamarind paste, honey, nut butter | Natural, helps water activity and texture |
-| Add-ins | Cashew, peanut, sesame, dried coconut | Thai ingredients, cheap, good texture |
-| Size | 40 g bar | Target 12 to 15 g protein |
-| Shelf life goal | 6 to 9 months at room temperature | Needed for 7-Eleven and online sales |
+## 3. Two-stage product plan
 
-Target nutrition per 40 g bar (to be confirmed by a lab):
-- Protein 12 to 15 g
-- Sugar under 8 g
-- No added whey or soy isolate
-- Short ingredient list, no artificial preservatives if the process allows it
+Spend a small amount first, then spend more only if the KPI is met.
 
-## 3. Food safety and shelf life (the hard part)
+### Stage 1: chilled MVP (February to June)
 
-A real-meat bar is only safe at room temperature if it is controlled by process, not hope.
-You need all of these, validated by a lab:
+Goal: prove that people like it and buy it again, before paying for shelf-life work.
 
-1. **Cook step.** A documented heat treatment that kills pathogens such as Salmonella, Listeria and E. coli. A validated log reduction is the standard in jerky.
-2. **Drying.** Dry to a low water activity (aw). A common target for shelf-stable meat snacks is aw 0.85 or lower, and many makers aim for 0.80 or lower to be safe. VERIFY the Thai FDA expectation.
-3. **Formulation hurdles.** Salt, sugar, humectants and acidity (pH) all help. Dates and honey bind water, so they help lower aw.
-4. **Packaging.** Nitrogen flush and an oxygen absorber in a high-barrier foil pouch.
-5. **Testing.** Water activity, pH, microbiology and a shelf-life study. A real shelf-life study takes months, so start early or use accelerated testing with a lab.
-
-Do not sell any batch before it passes lab checks.
-
-## 4. Thai regulation (VERIFY every item)
-
-From public sources, meat products are treated as a medium-risk food in Thailand. Expect:
-- **Thai FDA product registration** with a food serial number. Timing runs from about 5 days to 3 months depending on category.
-- **Factory license.** Your production site needs approval and must meet Good Manufacturing Practice (GMP). Thailand also asks for HACCP in many cases.
-- **Labeling.** Thai-language label with ingredients, nutrition, allergens, net weight, dates and the FDA number. Nutrition labeling rules apply, and "high protein" claims have set thresholds.
-- **Meat sourcing.** Meat should come from a licensed slaughterhouse under the Department of Livestock Development. Keep supplier papers.
-- **Halal certification** (Central Islamic Council of Thailand). Recommendation: skip it at launch. It adds cost and time, and most Bangkok buyers do not require it. Do two cheap things now so it is easy later: pick a co-packer that already holds Halal certification, and use only Halal-friendly ingredients (no pork products, no alcohol-based flavors). Revisit before pitching 7-Eleven or export.
-- **Foreigner ownership.** The partner is Thai, which helps. If the other founder is not Thai, foreigners generally cannot hold more than 49% of a Thai company in restricted sectors such as retail, and need a work permit to work in Thailand. Agree the split in writing. Get one paid consultation with a Thai lawyer before registering. VERIFY.
-
-Contract manufacturing is strongly recommended over building a factory. A licensed co-packer already holds the factory license and can often register the product under their site.
-
-## 5. Timeline to a June MVP
-
-| When | Founder in Switzerland | Partner in Bangkok |
-|---|---|---|
-| Oct to Nov | Brand name ideas, competitor study, first recipe tests at home. Study Swiss air-dried meat makers for ideas | Buy and taste every protein bar and meat snack in Bangkok. List 5 to 10 licensed jerky or meat-snack co-packers (OEM) |
-| Dec to Jan | Finalize 3 recipes and flavor names. Draft label text | Visit co-packers, get price quotes and minimum order sizes. Find a food lab. Book a lawyer consultation |
-| Feb | Kitchen trials together in Bangkok. Pick 2 recipes | Same |
-| Mar | Send samples for lab tests: water activity, microbiology, nutrition. Choose co-packer and sign | Same |
-| Apr | Pilot run at co-packer. Co-packer files FDA registration. Start accelerated shelf-life test | Same |
-| May | Labels, photos, social accounts, pre-orders, gym sampling | Same |
-| Jun | Launch online with the first batch | Same |
-
-Biggest risk: FDA approval may not arrive by June. Start co-packer talks before February so the filing can happen in March or April.
-No product can be sold before it has an FDA number.
-
-## 6. Cost and pricing (rough, to be replaced with real quotes)
-
-Assumptions: 40 g chicken bar, small co-packer run.
-
-| Item | Estimate per bar (THB) |
+| Item | Plan |
 |---|---|
-| Meat (about 20 g dry weight needs about 70 g raw) | 6 to 9 |
-| Binder, nuts, spices | 4 to 7 |
-| Packaging | 3 to 5 |
-| Co-packing labor and overhead | 5 to 9 |
-| Total cost | about 18 to 30 |
+| Format | 40 to 50 g bar, vacuum packed, kept chilled |
+| Base | Minced chicken breast, binder, dried fruit or nuts, Thai seasoning |
+| Cooking | Bake or steam in a tray mold, then slice into bars |
+| Shelf life | Start with 5 days chilled. Extend only after lab tests |
+| Where sold | Run clubs, Hyrox events, Instagram pre-orders, delivery |
 
-Suggested retail price: 59 to 79 THB per bar, or a 6-pack at 329 to 399 THB.
-Thai protein bars commonly sell in the 50 to 90 THB range. A meat bar can sit at the upper end if the story and quality are strong.
-Gross margin target after retailer cut: 40% or more online, 25 to 30% in modern retail.
-VERIFY all numbers with supplier quotes.
+### Stage 2: shelf-stable bar (after the KPI is met)
 
-## 7. Go-to-market
+Goal: a bar that keeps at room temperature for months.
+This is the hard technical part, because soft and juicy texture means more water, and more water means more risk of spoilage.
+Two possible routes:
 
-1. **Online first.** Shopee, Lazada, TikTok Shop and a simple Line or Instagram store. Lowest barrier, fast feedback.
-2. **Fitness channel.** Gyms, CrossFit boxes, running events, Muay Thai gyms. Give samples.
-3. **Convenience and health retail.** Pitch Tops, Villa Market, Gourmet Market, then 7-Eleven once volume and shelf life are proven.
-4. **Content.** Short videos of the cooking and drying process, protein per baht, and "real chicken, nothing else" claims.
+| Route | How it works | Texture | Cost and difficulty |
+|---|---|---|---|
+| A. Intermediate moisture | Partly dry the bar. Hold moisture with honey, dried fruit or glycerin. Lower the pH with tamarind or fruit acids | Soft and chewy | Lower cost. Needs careful lab work to prove it is safe |
+| B. Sealed and heat-treated in the pouch | Cook the bar inside a sealed pouch at high temperature, like canned food | Very soft and juicy | Needs a factory with the right equipment and stricter Thai rules for this kind of food |
 
-Brand angles to test: "Real meat, real protein", "Thai flavors", "No powder".
+Recommendation: start Stage 2 with route A. Test route B only if A cannot reach the texture.
+VERIFY both routes with a food lab or a food-science lecturer before buying equipment.
 
-## 8. Division of work between the founders
+## 4. First recipes to test
 
-Suggested split (adjust to your skills):
-- Person A: product, R&D, lab, co-packer, regulation.
-- Person B: brand, packaging design, online store, sales and marketing.
-- Both: sign a short partnership agreement covering ownership split, money in, who decides what, and exit terms. Do this before spending.
-
-## 9. Lean budget: 100,000 THB to first sales
-
-The earlier estimate of 300,000 to 850,000 THB assumed a custom setup. This version fits 100,000 THB.
-
-| Item | THB | Notes |
+| Flavor | Idea | Dried fruit or crunch |
 |---|---|---|
-| Business registration and one lawyer consultation | 12,000 | Start simple. Upgrade to a company limited when sales justify it |
-| Kitchen R&D: chicken, ingredients, food dehydrator | 8,000 | |
-| Lab tests: water activity, microbiology, nutrition panel | 15,000 | VERIFY with lab quotes |
-| First OEM production run, about 1,500 bars | 37,000 | Co-packer files FDA registration under their factory |
-| Packaging: stock foil pouches, oxygen absorbers, printed labels | 8,000 | No custom printed film yet |
-| Logo and label design (freelancer, e.g. Fastwork) | 5,000 | |
-| Marketing: samples, gym events, small ads | 10,000 | |
-| Reserve for surprises | 5,000 | |
-| Total | 100,000 | |
+| Teriyaki | Sweet soy, ginger, sesame | Dried pineapple |
+| Thai suki | Suki sauce, chili, garlic, coriander | Toasted sesame |
+| Kra pao | Holy basil, chili, garlic | Cashew |
+| Tamarind chili (backup) | Sweet, sour and spicy | Dried mango |
 
-Main risk to this budget: many co-packers ask for 3,000 to 10,000 units minimum. Ask every co-packer for its minimum first, and look for small jerky makers that accept trial runs.
-VERIFY all numbers with real quotes.
+Targets for each bar:
+- 15 g protein or more
+- Sugar under 8 g
+- Short, clean ingredient list
+- Taste score of 4 out of 5 or higher from testers
 
-## 10. Next 30 days (October to early November)
+## 5. Food safety for the chilled MVP
 
-1. Both founders: sign a one-page partnership agreement covering ownership split, money in, roles and exit.
-2. Partner: buy and taste competitor protein bars and meat snacks. Note price, protein, shelf life and the factory name on the label.
-3. Partner: list 5 to 10 licensed meat-snack co-packers near Bangkok and ask each for minimum order, price per unit and whether they hold Halal.
-4. Founder in Switzerland: make 3 test batches at home and record raw weight, dry weight, drying time and texture.
-5. Both: shortlist 10 brand names and check them on the Thai Department of Intellectual Property trademark search.
+Chilled food is easier than shelf-stable, but it still needs discipline.
+
+1. Cook the bar until the centre reaches at least 75°C. Check with a probe thermometer.
+2. Cool it quickly. Get it into the fridge within 2 hours.
+3. Vacuum pack with clean hands, gloves and clean surfaces.
+4. Keep it at 4°C or colder. Carry it in a cooler box with ice packs at events.
+5. Label every pack with the flavor, the date made, "keep refrigerated" and "eat within 5 days".
+6. Send one batch to a lab for a basic microbiology test before selling widely.
+
+## 6. Thai rules (VERIFY every item)
+
+For the chilled MVP:
+- Free tastings to collect feedback carry the lowest risk.
+- Before taking money, get a commercial registration and register the kitchen as a small food production site that is not a factory. The form is called Sor Bor 1. It applies to sites with fewer than 50 workers and less than 50 horsepower of machines. There is no licence fee, but the kitchen must meet basic GMP hygiene.
+- Check whether this product also needs its own food serial number (the "Or Yor" number). Some general foods do not, but meat products may. Ask the Thai FDA food division directly.
+- Founder B's family delivery business may already hold licences or a registered kitchen. Ask them first. It could save time and money.
+
+For the shelf-stable bar:
+- Expect to need product registration with a food serial number.
+- A licensed co-packer can often file this for you under their factory.
+- Halal: skip at launch. Pick a co-packer that already holds Halal, and avoid pork products and alcohol-based flavors, so adding it later is easy.
+
+## 7. Timeline
+
+| When | Founder A | Founder B |
+|---|---|---|
+| Oct to Jan | Recipe tests in Switzerland. Use school kitchen knowledge and teachers. Pick 3 flavors | Grow the Instagram audience around sport and food. Start a waitlist. Ask family about licences and kitchen |
+| Feb | Back in Bangkok. Kitchen trials. Commercial registration and Sor Bor 1 | Plan content. Find 3 to 5 run clubs and Hyrox gyms to partner with |
+| Mar | Free tastings at run clubs and Hyrox. Collect scores. Lab micro test | Film tastings and the cooking process for Instagram |
+| Apr | Fix recipes. Small paid batches by pre-order | Run pre-orders on Instagram and LINE |
+| May | Weekly batches. Track reorders | Build the community group |
+| Jun | MVP launch. KPI review at end of June | Launch campaign |
+| Jul onwards | If KPI met, start Stage 2 shelf-stable work | Same |
+
+Open question: when Founder B returns to Bangkok. Most of the marketing can be done from Australia until then.
+
+## 8. KPI and the decision rule
+
+Main KPI: about 100 people who are interested and actually buy.
+To make the decision rational, track these by the end of June:
+
+| KPI | Target |
+|---|---|
+| Unique paying customers | 100 |
+| Customers who buy a second time within 4 weeks | 30% or more |
+| Average taste score at tastings | 4 out of 5 or higher |
+| Waitlist or community members | 300 |
+| Cost to make one bar | Under 20 THB |
+
+Decision at the end of June:
+- **Most targets met:** go to Stage 2 and the shelf-stable bar.
+- **Taste good but few reorders:** test a new price, size or channel for 6 more weeks.
+- **Taste scores low:** fix the recipe or pivot the product.
+- **Nothing works:** stop, and keep what you learned. The high-protein ice cream idea is still on the shelf.
+
+## 9. Budget
+
+Total 100,000 THB, split between both founders. Stage 2 money is spent only if the KPI is met.
+
+### Stage 1: chilled MVP
+
+| Item | THB |
+|---|---|
+| Commercial registration and Sor Bor 1 setup | 3,000 |
+| Tools: probe thermometer, vacuum sealer, tray molds | 6,000 |
+| R&D ingredients | 5,000 |
+| Lab microbiology test | 5,000 |
+| Vacuum bags and stickers | 3,000 |
+| Ingredients for about 600 bars for tastings and first sales | 7,000 |
+| Cooler boxes and ice packs | 1,500 |
+| Logo and sticker design | 3,000 |
+| Event costs and free samples | 4,000 |
+| Reserve | 2,500 |
+| Stage 1 total | 40,000 |
+
+Sales from Stage 1 should pay back part of this.
+For example, 400 bars sold at 59 THB brings in about 23,600 THB.
+
+### Stage 2: shelf-stable (only if KPI met)
+
+| Item | THB |
+|---|---|
+| Lab work: water activity, pH, microbiology, nutrition | 15,000 |
+| Shelf-life study | 10,000 |
+| First run with a co-packer or improved own kitchen | 30,000 |
+| Labels and packaging | 5,000 |
+| Stage 2 total | 60,000 |
+
+All numbers are rough estimates. Replace them with real quotes.
+
+## 10. Pricing
+
+- Chilled MVP test price: 49 to 69 THB per bar. Check the 7-Eleven chicken breast prices on the shelf and position against them.
+- Bundle for run clubs: 5 bars for one price, ordered weekly.
+- Shelf-stable bar later: 59 to 79 THB.
+
+## 11. Next 30 days
+
+1. Founder A: make three test batches in Switzerland and write down raw weight, cooked weight, cooking time, texture and taste.
+2. Founder A: ask a food-science teacher at school about soft, shelf-stable meat products.
+3. Founder B: ask the family business what licences and kitchen they have, and whether we could use them.
+4. Founder B: post 3 to 4 stories about the idea and start a waitlist with a simple form.
+5. Both: write the ownership split and roles on one page and both sign it.
+6. Both: tell me when Founder B will return to Bangkok.
 
 ## Sources
 
 - [Thailand Meat Products Regulation (ChemLinked)](https://food.chemlinked.com/foodpedia/thailand-meat-products-regulation)
+- [Production of Food for Sale (Thai FDA)](https://en.fda.moph.go.th/our-services-new/roduction-of-food-for-sale)
 - [Product Registration in Thailand (Emerhub)](https://emerhub.com/thailand/fda-registration-thailand/fda-product-registration/)
-- [Thailand Food Regulation (ChemLinked)](https://food.chemlinked.com/foodpedia/food-regulation-thailand)
+- [Best High-Protein Post-Workout Snacks in 7-Eleven (ThaiRanked)](https://thairanked.com/en/rankings/healthy-7-eleven-thailand-high-protein-snacks-post-workout/)
 - [Thailand Snack Bar Market (Mordor Intelligence)](https://www.mordorintelligence.com/industry-reports/thailand-snack-bar-market)
-- [Thailand Meat Snacks Market (Renub)](https://www.renub.com/thailand-meat-snacks-market-p.php)

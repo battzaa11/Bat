@@ -1,55 +1,57 @@
 # Founders Profile
 
-This file records what we know about the founders, so future planning can build on it.
-Update it whenever an answer changes.
+What we know about the founders, so future planning builds on it. Update when answers change.
+Last updated: October 2026.
 
-## Known (as of October 2026)
+## Founder A (product)
 
 | Topic | Answer |
 |---|---|
-| Business | Shelf-stable protein bar made from real meat |
-| Earlier idea | A different food product in Thailand. Details not recorded yet |
-| City | Bangkok |
-| Partner | Thai, based in Bangkok. Business will be a partnership |
-| Founder now | In Switzerland. Back in Thailand and working on this from February 2027 |
-| Budget | Up to 100,000 THB |
-| MVP launch | June 2027 |
-| First meat | Chicken breast |
-| Halal | Not at launch. Recommended to keep the option open |
+| Nationality | Thai |
+| Now | Studying culinary in Switzerland. Back in Bangkok and full-time on this from February 2027 |
+| Role | Cooking, product development, business side |
+| Lifestyle | Sport, good food. Snacks often but picky, chooses healthier options |
+| Language | Talks in English. Will ask when a document should be in Thai |
+| Tone preferred | Plain, friendly, casual. Like talking to a Thai friend |
 
-## Open questions
+## Founder B (marketing and sales)
 
-### About you
-1. What is your nationality, and what visa will you hold in Thailand?
-2. What do you do in Switzerland now: job, studies, or other?
-3. What skills do you bring: cooking, food science, marketing, sales, design, finance, operations?
-4. Can you read and write Thai? Which language do you prefer for documents?
-5. Will this be full-time from February, or alongside another job?
-6. Why this product? Is there a personal story, such as training, sport or diet?
+| Topic | Answer |
+|---|---|
+| Nationality | Thai |
+| Now | In Australia. Probably cannot start in Bangkok from February. Return date unknown |
+| Role | Marketing and sales |
+| Assets | Instagram account with more than 6,000 followers. Sporty, likes physical activities |
+| Family | Family runs a food delivery business (details to confirm) |
 
-### About your partner
-7. What is their background, job and main skills?
-8. Can they work on this full-time or part-time before February?
-9. Do they have useful contacts: factories, gyms, shops, chefs, officials?
-10. Have you agreed an ownership split and who invests what?
+## Partnership
 
-### Money and goals
-11. Is the 100,000 THB from both of you together, or from each?
-12. Could you add more money later if the MVP sells well?
-13. Does either of you need income from this business in 2027?
-14. What does success look like in June: bars sold, revenue, or proof of demand?
-15. Long term, is this a side business, a main income, or a company to grow and sell? Is export to Switzerland or Europe a dream?
+| Topic | Answer |
+|---|---|
+| Structure | Partnership. Ownership split agreed (numbers not recorded yet) |
+| Budget | Up to 100,000 THB, split between both. Spending less is better |
+| Decision style | Look at KPIs rationally, then decide to continue, pivot or stop |
+| Success KPI | A small community of about 100 people who are interested and actually buy |
+| Markets | Thailand first, then Asia. Not Europe |
+| Exit idea | Sell the business to another company, especially if not entering big retail |
+| Earlier idea | High-protein ice cream |
 
-### Product and customers
-16. Picture your buyer. Who are they, where are they, and when do they eat the bar?
-17. Texture: chewy like jerky, or soft like a normal protein bar?
-18. Must the MVP keep at room temperature, or would a chilled version sold direct be acceptable to start?
-19. Any flavors you love or refuse?
+## Product taste and customer
 
-### Sales and marketing
-20. Do either of you have a social media following, and on which platforms?
-21. Where would you most like to see the bar sold first?
+| Topic | Answer |
+|---|---|
+| Customer | Active, minimalist people. Hyrox, run clubs, people who snack. Eats it like a normal protein bar |
+| Market focus | Made for Thai people |
+| Texture | Chewy, soft and juicy. Not dry like jerky. Must be shelf-stable in the end |
+| MVP | Chilled version is fine for a fast first test at run clubs and Hyrox |
+| Flavors liked | Sweet-spicy like teriyaki or Thai suki. Herbal like kra pao. Pieces of dried fruit for texture |
+| Meat | Chicken breast |
+| Halal | Not at launch |
+| First channels | Founder B's Instagram, online, sport clubs |
 
-### Working with Claude
-22. What earlier product idea did you have? Some research may still be useful.
-23. How do you prefer to receive work: plans, spreadsheets, checklists, slides, Thai translations?
+## Still open
+
+1. When does Founder B come back to Bangkok?
+2. What exactly does Founder B's family business do? Do they have a licensed kitchen, cold delivery, or a food licence we could use?
+3. What is the ownership split?
+4. Does either founder need income from the business in 2027?
