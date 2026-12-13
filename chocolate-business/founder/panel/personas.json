@@ -2,7 +2,7 @@
  {
   "id": "P001",
   "name": "Jordan",
-  "age": 35,
+  "age": 33,
   "segment": "Young worker in Korat (office, shop, teacher, nurse)",
   "income": 367000,
   "behaviour": "Cafe hopper",
@@ -13,7 +13,7 @@
  {
   "id": "P002",
   "name": "Grace",
-  "age": 21,
+  "age": 26,
   "segment": "Young worker in Korat (office, shop, teacher, nurse)",
   "income": 254000,
   "behaviour": "Gift giver",
@@ -24,7 +24,7 @@
  {
   "id": "P003",
   "name": "Lena",
-  "age": 27,
+  "age": 18,
   "segment": "High-school student (15-18), pocket money from parents",
   "income": 26000,
   "behaviour": "Cafe hopper",
@@ -46,7 +46,7 @@
  {
   "id": "P005",
   "name": "Felix",
-  "age": 16,
+  "age": 18,
   "segment": "University student in Korat",
   "income": 77000,
   "behaviour": "Friend-group planner",
@@ -57,29 +57,29 @@
  {
   "id": "P006",
   "name": "Mateo",
-  "age": 35,
+  "age": 15,
   "segment": "High-school student (15-18), pocket money from parents",
-  "income": 15000,
+  "income": 24000,
   "behaviour": "Gift giver",
   "behaviour_how": "Looks for something special to give a partner, parent or friend.",
-  "objection": "That's expensive compared with a 239 baht cafe workshop",
+  "objection": "It's at someone's house, is it a real business?",
   "habit": "you go to cafes with friends most weekends"
  },
  {
   "id": "P007",
   "name": "Sara",
-  "age": 26,
+  "age": 18,
   "segment": "High-school student (15-18), pocket money from parents",
-  "income": 29000,
+  "income": 19000,
   "behaviour": "Learner",
   "behaviour_how": "Wants to learn a real skill, maybe to sell homemade sweets later.",
-  "objection": "2.5 hours is a long time",
+  "objection": "My friends can't all come on the same day",
   "habit": "you hang out at Terminal 21 and The Mall Korat at weekends"
  },
  {
   "id": "P008",
   "name": "Ines",
-  "age": 28,
+  "age": 29,
   "segment": "Young worker in Korat (office, shop, teacher, nurse)",
   "income": 379000,
   "behaviour": "Friend-group planner",
@@ -101,7 +101,7 @@
  {
   "id": "P010",
   "name": "Elena",
-  "age": 23,
+  "age": 20,
   "segment": "University student in Korat",
   "income": 84000,
   "behaviour": "Sweets lover",
@@ -112,7 +112,7 @@
  {
   "id": "P011",
   "name": "Emma",
-  "age": 17,
+  "age": 15,
   "segment": "High-school student (15-18), pocket money from parents",
   "income": 41000,
   "behaviour": "Cafe hopper",
@@ -123,7 +123,7 @@
  {
   "id": "P012",
   "name": "Cole",
-  "age": 33,
+  "age": 32,
   "segment": "Young worker in Korat (office, shop, teacher, nurse)",
   "income": 293000,
   "behaviour": "Cafe hopper",
@@ -134,7 +134,7 @@
  {
   "id": "P013",
   "name": "Malik",
-  "age": 23,
+  "age": 27,
   "segment": "Young worker in Korat (office, shop, teacher, nurse)",
   "income": 315000,
   "behaviour": "Sweets lover",
@@ -145,7 +145,7 @@
  {
   "id": "P014",
   "name": "Selin",
-  "age": 30,
+  "age": 21,
   "segment": "University student in Korat",
   "income": 48000,
   "behaviour": "Learner",
@@ -156,9 +156,9 @@
  {
   "id": "P015",
   "name": "Ada",
-  "age": 32,
+  "age": 24,
   "segment": "University student in Korat",
-  "income": 39000,
+  "income": 70000,
   "behaviour": "Friend-group planner",
   "behaviour_how": "Organises outings for friends and needs everyone to agree on price and date.",
   "objection": "I've never made chocolate, mine will look bad",
@@ -167,56 +167,56 @@
  {
   "id": "P016",
   "name": "Sienna",
-  "age": 18,
+  "age": 24,
   "segment": "University student in Korat",
-  "income": 60000,
+  "income": 43000,
   "behaviour": "Reads every review",
   "behaviour_how": "Checks Google and Facebook reviews before trying anything new.",
-  "objection": "No reviews yet, I don't know this chef",
-  "habit": "you hang out at Terminal 21 and The Mall Korat at weekends"
+  "objection": "It's at someone's house, is it a real business?",
+  "habit": "you have a long school holiday from March to May"
  },
  {
   "id": "P017",
   "name": "Victor",
-  "age": 35,
+  "age": 23,
   "segment": "University student in Korat",
-  "income": 70000,
+  "income": 96000,
   "behaviour": "Cafe hopper",
   "behaviour_how": "Tries new cafes and DIY workshops at weekends and posts photos on Instagram and TikTok.",
-  "objection": "2.5 hours is a long time",
-  "habit": "you find things to do through Facebook, Instagram and TikTok"
+  "objection": "That's expensive compared with a 239 baht cafe workshop",
+  "habit": "you ride a motorbike around the city"
  },
  {
   "id": "P018",
   "name": "Noah",
-  "age": 15,
+  "age": 25,
   "segment": "Young worker in Korat (office, shop, teacher, nurse)",
-  "income": 445000,
+  "income": 184000,
   "behaviour": "Budget-careful",
   "behaviour_how": "Compares prices and usually picks the cheaper option.",
-  "objection": "That's expensive compared with a 239 baht cafe workshop",
-  "habit": "you find things to do through Facebook, Instagram and TikTok"
+  "objection": "I've never made chocolate, mine will look bad",
+  "habit": "you hang out at Terminal 21 and The Mall Korat at weekends"
  },
  {
   "id": "P019",
   "name": "Marcus",
-  "age": 20,
+  "age": 25,
   "segment": "Young worker in Korat (office, shop, teacher, nurse)",
-  "income": 196000,
+  "income": 227000,
   "behaviour": "Friend-group planner",
   "behaviour_how": "Organises outings for friends and needs everyone to agree on price and date.",
-  "objection": "It will melt in the Korat heat on the way home",
-  "habit": "you have a long school holiday from March to May"
+  "objection": "It's at someone's house, is it a real business?",
+  "habit": "you ride a motorbike around the city"
  },
  {
   "id": "P020",
   "name": "Ruby",
-  "age": 34,
+  "age": 30,
   "segment": "Young worker in Korat (office, shop, teacher, nurse)",
-  "income": 401000,
+  "income": 365000,
   "behaviour": "Budget-careful",
   "behaviour_how": "Compares prices and usually picks the cheaper option.",
-  "objection": "That's expensive compared with a 239 baht cafe workshop",
-  "habit": "you ride a motorbike around the city"
+  "objection": "I've never made chocolate, mine will look bad",
+  "habit": "you hang out at Terminal 21 and The Mall Korat at weekends"
  }
 ]

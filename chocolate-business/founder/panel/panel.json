@@ -3,7 +3,7 @@
  "seed": 988289,
  "customer": {
   "business": "Small chocolate workshops at a home studio in Korat (Nakhon Ratchasima), Thailand",
-  "target": "People aged 15 to 35 living in Korat city who look for fun weekend or school-holiday activities with friends (all money amounts are Thai baht, THB, not dollars)",
+  "target": "People aged 15 to 35 living in Korat city who look for fun weekend or school-holiday activities with friends",
   "where": "Korat city, near Save One market",
   "age": [
    15,
@@ -16,6 +16,10 @@
     "income": [
      12000,
      48000
+    ],
+    "age": [
+     15,
+     18
     ]
    },
    {
@@ -24,6 +28,10 @@
     "income": [
      36000,
      96000
+    ],
+    "age": [
+     18,
+     24
     ]
    },
    {
@@ -32,6 +40,10 @@
     "income": [
      180000,
      480000
+    ],
+    "age": [
+     23,
+     35
     ]
    }
   ],
@@ -87,7 +99,8 @@
    "you go to cafes with friends most weekends",
    "you have a long school holiday from March to May",
    "you ride a motorbike around the city"
-  ]
+  ],
+  "currency": "THB"
  },
- "pitch": "New small chocolate workshops at a home studio near Save One market, Korat, by a chef trained in Switzerland. Max 6 guests, no experience needed: the chocolate is tempered for you.\nChocolate Painting: 45 minutes, 390 THB. Paint your own chocolate picture with coloured cocoa butter and take it home.\nThai Flavours Chocolate Bar Lab: 1.5 hours, 690 THB. Design 3 bars with Thai toppings (mango, cashew, Thai tea, pandan, chilli) and take them home.\nBonbon Party: 2.5 hours, 1,190 THB. Paint, fill and close 12 shiny bonbons, take them home in a gift box with a recipe card.\nAll include photos sent on LINE and a cool pack for the trip home. If your chocolates come out dull or cracked, you get a replacement box. Book on LINE or Facebook.\nOpening gift until 30 April 2027: one extra Thai-flavour bar per guest."
+ "pitch": "New small chocolate workshops at a home studio near Save One market, Korat, by a chef trained in Switzerland. Max 6 guests, no experience needed.\nChocolate Painting: 45 minutes, 390 THB. Paint your own chocolate picture with coloured cocoa butter and take it home.\nThai Flavours Chocolate Bar Lab: about 2 hours, 690 THB. Learn a quick, easy way to temper chocolate yourself, then design 3 bars with Thai toppings (mango, cashew, Thai tea, pandan, chilli) and take them home with a tempering card to try at home.\nHandmade bonbons by the same chef, sold in gift boxes, so you can taste them before you book. Bonbon workshops come later.\nAll workshops include photos sent on LINE and a cool pack for the trip home. If your chocolates come out dull or cracked, you get a replacement. Book on LINE or Facebook.\nOpening gift until 30 April 2027: one extra Thai-flavour bar per guest."
 }

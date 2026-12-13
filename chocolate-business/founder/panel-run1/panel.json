@@ -1,0 +1,93 @@
+{
+ "n": 20,
+ "seed": 988289,
+ "customer": {
+  "business": "Small chocolate workshops at a home studio in Korat (Nakhon Ratchasima), Thailand",
+  "target": "People aged 15 to 35 living in Korat city who look for fun weekend or school-holiday activities with friends (all money amounts are Thai baht, THB, not dollars)",
+  "where": "Korat city, near Save One market",
+  "age": [
+   15,
+   35
+  ],
+  "segments": [
+   {
+    "name": "High-school student (15-18), pocket money from parents",
+    "share": 0.25,
+    "income": [
+     12000,
+     48000
+    ]
+   },
+   {
+    "name": "University student in Korat",
+    "share": 0.3,
+    "income": [
+     36000,
+     96000
+    ]
+   },
+   {
+    "name": "Young worker in Korat (office, shop, teacher, nurse)",
+    "share": 0.45,
+    "income": [
+     180000,
+     480000
+    ]
+   }
+  ],
+  "behaviours": [
+   {
+    "name": "Cafe hopper",
+    "share": 0.25,
+    "how": "Tries new cafes and DIY workshops at weekends and posts photos on Instagram and TikTok."
+   },
+   {
+    "name": "Friend-group planner",
+    "share": 0.2,
+    "how": "Organises outings for friends and needs everyone to agree on price and date."
+   },
+   {
+    "name": "Gift giver",
+    "share": 0.15,
+    "how": "Looks for something special to give a partner, parent or friend."
+   },
+   {
+    "name": "Budget-careful",
+    "share": 0.15,
+    "how": "Compares prices and usually picks the cheaper option."
+   },
+   {
+    "name": "Sweets lover",
+    "share": 0.1,
+    "how": "Loves desserts and chocolate, follows dessert shops online."
+   },
+   {
+    "name": "Learner",
+    "share": 0.1,
+    "how": "Wants to learn a real skill, maybe to sell homemade sweets later."
+   },
+   {
+    "name": "Reads every review",
+    "share": 0.05,
+    "how": "Checks Google and Facebook reviews before trying anything new."
+   }
+  ],
+  "objections": [
+   "That's expensive compared with a 239 baht cafe workshop",
+   "I've never made chocolate, mine will look bad",
+   "It's at someone's house, is it a real business?",
+   "No reviews yet, I don't know this chef",
+   "It will melt in the Korat heat on the way home",
+   "My friends can't all come on the same day",
+   "2.5 hours is a long time"
+  ],
+  "habits": [
+   "you hang out at Terminal 21 and The Mall Korat at weekends",
+   "you find things to do through Facebook, Instagram and TikTok",
+   "you go to cafes with friends most weekends",
+   "you have a long school holiday from March to May",
+   "you ride a motorbike around the city"
+  ]
+ },
+ "pitch": "New small chocolate workshops at a home studio near Save One market, Korat, by a chef trained in Switzerland. Max 6 guests, no experience needed: the chocolate is tempered for you.\nChocolate Painting: 45 minutes, 390 THB. Paint your own chocolate picture with coloured cocoa butter and take it home.\nThai Flavours Chocolate Bar Lab: 1.5 hours, 690 THB. Design 3 bars with Thai toppings (mango, cashew, Thai tea, pandan, chilli) and take them home.\nBonbon Party: 2.5 hours, 1,190 THB. Paint, fill and close 12 shiny bonbons, take them home in a gift box with a recipe card.\nAll include photos sent on LINE and a cool pack for the trip home. If your chocolates come out dull or cracked, you get a replacement box. Book on LINE or Facebook.\nOpening gift until 30 April 2027: one extra Thai-flavour bar per guest."
+}
