@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "I want to actually learn how to make chocolate so I could sell sweets later, but if they temper it for me I'm mostly just decorating. The bonbon one teaches the most, but 1,190 baht and 2.5 hours is too much pocket money and time for something I can't redo at home.",
+  "objection": "The tempering is done for me, so I'm paying to decorate, not to learn the real skill, and the one class that teaches more costs nearly a month of my spending money.",
+  "would_change_my_mind": "A shorter, cheaper student class that shows me how to temper chocolate myself, so I could practise at home.",
+  "price_too_cheap": 150,
+  "price_cheap": 350,
+  "price_expensive": 650,
+  "price_too_expensive": 1000
+}

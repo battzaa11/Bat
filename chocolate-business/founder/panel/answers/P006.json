@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "The bonbon gift box would make a really nice present, but 1,190 baht is way past what my pocket money covers, and even 390 for 45 minutes of painting is a lot when the cafe workshop my friends go to is 239. I'd rather buy a gift and still have money for the weekend.",
+  "objection": "It's expensive compared with a 239 baht cafe workshop, and the one that actually gives a proper gift box is the most expensive one.",
+  "would_change_my_mind": "A smaller gift-box version, like 6 bonbons for around 500 baht, or a student/pair price before Valentine's or Mother's Day.",
+  "price_too_cheap": 150,
+  "price_cheap": 250,
+  "price_expensive": 400,
+  "price_too_expensive": 600
+}

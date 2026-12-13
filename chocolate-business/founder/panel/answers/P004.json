@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "The bonbon gift box would be a cool present for my mom, but 1,190 baht is way more than my pocket money and 2.5 hours is a long time. I can buy a nice box of chocolates at the mall for a few hundred baht instead.",
+  "objection": "It's too expensive for a student, and the one that makes a real gift takes way too long. The 390 painting one is cheaper but a chocolate picture doesn't feel like a proper gift.",
+  "would_change_my_mind": "A student price around 250-300 baht for a short session where I still leave with a small gift box I could give someone, during the school holiday.",
+  "price_too_cheap": 100,
+  "price_cheap": 250,
+  "price_expensive": 450,
+  "price_too_expensive": 700
+}
