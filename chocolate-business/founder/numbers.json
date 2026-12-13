@@ -22,6 +22,10 @@
     {
       "label": "Consumables: gloves, piping bags",
       "cost": 12
+    },
+    {
+      "label": "Offer extras (blended): cool pack, gift ribbon and card, recipe card, guarantee reserve",
+      "cost": 42
     }
   ],
   "fixed_monthly": [],
