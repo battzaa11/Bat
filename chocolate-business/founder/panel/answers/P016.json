@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "It looks cute, but there are zero reviews and I've never heard of this chef, and it's in someone's home near Save One, not somewhere I know. I'm not spending my weekend money on something nobody has posted about yet.",
+  "objection": "No Google or Facebook reviews, no photos from real guests, and I don't know who this chef is. A home studio I've never seen makes me nervous.",
+  "would_change_my_mind": "Seeing lots of good Facebook reviews and real photos from people my age, or a friend going first and telling me it was fun.",
+  "price_too_cheap": 150,
+  "price_cheap": 250,
+  "price_expensive": 450,
+  "price_too_expensive": 700
+}

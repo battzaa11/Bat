@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "price",
+  "reason": "The 390 baht painting class is cheap enough that I could get my friends to agree on it for a weekend, and max 6 people is exactly our group size. I'd skip the bar lab and bonbon party though, those are too much to sell to the whole group.",
+  "objection": "None of us has ever made chocolate, so I worry ours will look ugly next to the photos, and a home studio near Save One isn't as easy to sell to friends as somewhere in Terminal 21.",
+  "would_change_my_mind": "",
+  "price_too_cheap": 150,
+  "price_cheap": 290,
+  "price_expensive": 500,
+  "price_too_expensive": 750
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I want to learn a skill I could use to sell sweets later, but if the chocolate is tempered for me I'm not learning the hard part, and on my student budget I won't pay 690 or 1,190 baht to a new chef with zero reviews.",
+  "objection": "No reviews yet and I don't know this chef. Is the Switzerland training real, and will I actually learn tempering and fillings or just decorate things they prepared?",
+  "would_change_my_mind": "Real reviews or videos from past guests, plus a hands-on class where I do the tempering myself and get a recipe I can reuse to sell, priced around 600 to 700 baht.",
+  "price_too_cheap": 150,
+  "price_cheap": 350,
+  "price_expensive": 700,
+  "price_too_expensive": 1000
+}

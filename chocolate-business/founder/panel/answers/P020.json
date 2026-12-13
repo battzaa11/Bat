@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "It looks cute, but I can do a 239 baht workshop at a cafe in town and get a drink there too. 390 baht for 45 minutes of painting chocolate is too much for me on a normal weekend, and the bigger classes are way over what I spend on fun with friends.",
+  "objection": "Too expensive for what it is compared with the cafe workshops I already know, and a home studio near Save One feels less like a fun place to hang out with friends.",
+  "would_change_my_mind": "A painting session under 300 baht, or a bring-a-friend deal so two of us go for about the price of one and a half.",
+  "price_too_cheap": 120,
+  "price_cheap": 220,
+  "price_expensive": 330,
+  "price_too_expensive": 450
+}
