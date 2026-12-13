@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "timing",
+  "reason": "The chocolate painting looks really cute for my feed, but it's school term right now and 390 baht is like two cafe trips out of my pocket money. I'd save it for the March holiday when my friends and I actually have free weekends.",
+  "objection": "My friends can't all come on the same day, and with only 6 spots I don't want to go alone or pay full price for something I'd rather do as a group.",
+  "would_change_my_mind": "A small group deal, like 3 friends for around 900 baht on a weekend we can all make, during the school holiday.",
+  "price_too_cheap": 99,
+  "price_cheap": 199,
+  "price_expensive": 350,
+  "price_too_expensive": 550
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "It looks cute, but it's brand new with no reviews and it's in someone's home, so I'd rather wait and see what my friends post first. 690 is a lot for me, and even 390 for 45 minutes feels pricey when a cafe or movie with friends costs less.",
+  "objection": "No reviews yet and I don't know this chef. Swiss-trained sounds nice, but anyone can write that, and I'm not paying to go to a stranger's house without seeing real photos or comments.",
+  "would_change_my_mind": "Seeing friends or local TikTok/Facebook posts with real reviews and photos, plus a 2-person promo on the painting class.",
+  "price_too_cheap": 150,
+  "price_cheap": 250,
+  "price_expensive": 390,
+  "price_too_expensive": 600
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "It looks fun and the cool pack fixes my melting worry, but I'm the one who has to get five friends to agree, and 690 baht for chocolate bars is where half the group drops out. The 390 painting is easier but 45 minutes feels short for the ride across town, so I'd save the post and probably never get everyone to commit.",
+  "objection": "Getting the whole group to say yes to 690 each for a home studio nobody has heard of yet, when we could eat and do karaoke for that.",
+  "would_change_my_mind": "A group deal, like book 6 and pay 590 each for the bar lab, or a friend posting photos from it so I can show the group it is worth it.",
+  "price_too_cheap": 150,
+  "price_cheap": 300,
+  "price_expensive": 550,
+  "price_too_expensive": 800
+}

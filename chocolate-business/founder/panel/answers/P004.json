@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "390 is like a third of my whole month's pocket money and 690 is more than half, just for me. If I want a gift for my mum or a friend I'd rather grab something small and ready-made than sit in a class, and it's not school holiday right now anyway.",
+  "objection": "It costs too much of my money for one afternoon, and the 2-hour one is way too long for me. Also I'd have to get my parents to take me to some house near Save One.",
+  "would_change_my_mind": "A cheaper short session for two friends, like 250 each, during the March-May holiday, where I can make a chocolate to give someone as a present.",
+  "price_too_cheap": 100,
+  "price_cheap": 200,
+  "price_expensive": 350,
+  "price_too_expensive": 500
+}
