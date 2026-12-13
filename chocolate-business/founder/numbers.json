@@ -1,31 +1,31 @@
 {
-  "business": "Chocolate workshops at home in Korat, March to early July 2027 (unit = one paying guest; 'a day' = one workshop day)",
+  "business": "Chocolate workshops at home in Korat, March to early July 2027: Chocolate Painting and Bar Lab (unit = one paying guest; 'a day' = one workshop day)",
   "unit": "guest",
-  "price": 890,
+  "price": 440,
   "variable": [
     {
-      "label": "Chocolate and cocoa butter colours (blended: 60% bar guests, 40% bonbon guests)",
-      "cost": 202
+      "label": "Chocolate and cocoa butter colours (blended: 70% painting guests at ~80, 30% bar guests at ~180 incl. tempering practice)",
+      "cost": 110
     },
     {
-      "label": "Toppings, cream and fillings",
-      "cost": 56
-    },
-    {
-      "label": "Take-home packaging",
-      "cost": 50
-    },
-    {
-      "label": "Drink and snack for the guest",
-      "cost": 30
-    },
-    {
-      "label": "Consumables: gloves, piping bags",
+      "label": "Toppings (bar guests only, blended)",
       "cost": 12
     },
     {
-      "label": "Offer extras (blended): cool pack, gift ribbon and card, recipe card, guarantee reserve",
-      "cost": 42
+      "label": "Take-home packaging",
+      "cost": 27
+    },
+    {
+      "label": "Drink for the guest",
+      "cost": 23
+    },
+    {
+      "label": "Cool pack",
+      "cost": 15
+    },
+    {
+      "label": "Flavour / tempering card (bar guests), guarantee reserve",
+      "cost": 5
     }
   ],
   "fixed_monthly": [],
@@ -72,7 +72,7 @@
     }
   ],
   "days_per_month": 8,
-  "capacity_per_day": 6,
+  "capacity_per_day": 12,
   "plan_per_day": 5,
   "ramp_per_day": [
     1.5,

@@ -1,0 +1,91 @@
+{
+  "business": "Chocolate workshops at home in Korat, March to early July 2027 (unit = one paying guest; 'a day' = one workshop day)",
+  "unit": "guest",
+  "price": 890,
+  "variable": [
+    {
+      "label": "Chocolate and cocoa butter colours (blended: 60% bar guests, 40% bonbon guests)",
+      "cost": 202
+    },
+    {
+      "label": "Toppings, cream and fillings",
+      "cost": 56
+    },
+    {
+      "label": "Take-home packaging",
+      "cost": 50
+    },
+    {
+      "label": "Drink and snack for the guest",
+      "cost": 30
+    },
+    {
+      "label": "Consumables: gloves, piping bags",
+      "cost": 12
+    },
+    {
+      "label": "Offer extras (blended): cool pack, gift ribbon and card, recipe card, guarantee reserve",
+      "cost": 42
+    }
+  ],
+  "fixed_monthly": [],
+  "startup": [
+    {
+      "label": "Polycarbonate moulds, bar and bonbon",
+      "cost": 20000
+    },
+    {
+      "label": "Chocolate melter / holding unit",
+      "cost": 30000
+    },
+    {
+      "label": "Small tools for 6 guests: scrapers, spatulas, bowls, thermometers, scale",
+      "cost": 20000
+    },
+    {
+      "label": "Marble slab and work table setup",
+      "cost": 15000
+    },
+    {
+      "label": "Airbrush, compressor, heat gun, cocoa butter colours",
+      "cost": 15000
+    },
+    {
+      "label": "Chocolate for practice, test sessions and Thai cacao samples",
+      "cost": 15000
+    },
+    {
+      "label": "Packaging and labels, first order",
+      "cost": 10000
+    },
+    {
+      "label": "Marketing: photos, free test sessions",
+      "cost": 5000
+    },
+    {
+      "label": "Running costs March-July, lump sum: extra electricity for AC, internet, small ads",
+      "cost": 10000
+    },
+    {
+      "label": "Registration, permits, other",
+      "cost": 5000
+    }
+  ],
+  "days_per_month": 8,
+  "capacity_per_day": 6,
+  "plan_per_day": 5,
+  "ramp_per_day": [
+    1.5,
+    3.5,
+    4.5,
+    5,
+    1.25,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}
