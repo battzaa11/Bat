@@ -15,6 +15,18 @@ the July graduation.
 - **Mentor's advice:** first work at a small bean-to-bar maker to learn the
   whole process.
 
+## Decisions (December 2026)
+
+- **Model:** combine three activities.
+  1. **Workshops** first, to start building the community.
+  2. **Tasting Thai cacao:** try beans and couverture from Thai makers and
+     use them.
+  3. **Bonbons and pralines** to sell, made when time allows.
+- **Money goal:** break even, not profit. Earn enough to cover the costs of
+  running it and of learning about chocolate.
+- **Main goal:** get the plan started.
+
 ## Status
 
-- December 2026: profile written. Business plan discussion not started yet.
+- December 2026: profile written; model and goals decided. Next: location,
+  kitchen, budget.
