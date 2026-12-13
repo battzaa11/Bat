@@ -32,8 +32,25 @@ the July graduation.
 - **Workspace:** own home, near Save One market, if possible.
 - **Budget:** up to 200,000 THB, everything included.
 
+## Workshops (decided December 2026)
+
+- **Style:** fun, hands-on chocolate making, not a lesson. Guests do not
+  temper; the chocolate is tempered beforehand.
+- **Customers:** ages about 15 to 35. Teenagers in the school holidays, and
+  friends and couples at weekends. No young children.
+- **Group size:** 4 to 6 guests per session.
+- **Formats, in order of launch:**
+  1. Make your own chocolate bar, with Thai toppings (about 1.5 hours).
+  2. Bonbon party: paint moulds, make ganache, fill and close (about 2.5 hours).
+  3. Taste Thailand: Thai cacao tasting, then make bars (special event).
+- **Room:** home room with air conditioning already installed. Size to be
+  measured.
+- **Testing:** early March, 2 or 3 free or cheap test sessions with friends
+  and invited people. Take photos, then post on Facebook, Instagram and LINE.
+
 ## Status
 
 - December 2026: profile written; model and goals decided. Location, workspace and
-  budget set. Next: workspace check (cooling, space), budget split, workshop
-  format and price, Thai food rules for selling bonbons.
+  budget set. Workshop customers, formats
+  and group size decided. Next: prices and break-even, room size, Thai food
+  rules for selling bonbons.
