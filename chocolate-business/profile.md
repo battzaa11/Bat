@@ -39,15 +39,20 @@ anything changes.
   producers when possible.
 - **Jobs in Thailand:** contact Thai chocolate makers about working with
   them after returning.
-- **February 2027:** move back to Thailand, then decide the next step with an
-  open mind about direction.
+- **End of February / early March 2027:** finish school and return to
+  Thailand. Rest for a while.
+- **March to July 2027:** the chocolate business project happens in this
+  window, in Thailand.
+- **July 2027:** return to Switzerland for the graduation ceremony, then start
+  a job (target start: after July).
 
 ## Contact
 
 - k.suphavich@gmail.com
 - Swiss mobile +41 78 609 36 94 (until leaving Switzerland)
 
-## Open questions
+## Timeline (confirmed December 2026)
 
-- **Return date:** is February 2027 still the return date? Earlier notes
-  mentioned taking a job after July, so the timing after February is open.
+Return to Thailand around end of February or early March 2027. The business
+runs during the rest period until July. In July, graduation in Switzerland,
+then a job. Contacting Thai makers is not urgent; the job starts after July.

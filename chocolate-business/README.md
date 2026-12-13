@@ -1,7 +1,8 @@
 # Chocolate Business
 
-Planning notes for a chocolate business in Thailand, to start after
-returning from Switzerland in early 2027.
+Planning notes for a chocolate business in Thailand, run from about March
+to July 2027, between returning from Switzerland and starting a job after
+the July graduation.
 
 - [profile.md](profile.md): background, skills, interests and plans.
 
