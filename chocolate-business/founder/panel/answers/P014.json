@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The Bar Lab is the one I'd actually want because I could learn tempering and maybe sell bars later, but 690 baht is a big piece of my month and I've never heard of this chef. With no reviews I'm not putting that money down yet.",
+  "objection": "No reviews, I don't know this chef. Is a 2-hour class really enough for me to temper at home, or is it just a fun photo activity?",
+  "would_change_my_mind": "Seeing real reviews or videos from students my age who went home and made good bars themselves, plus a student or bring-a-friend discount.",
+  "price_too_cheap": 150,
+  "price_cheap": 350,
+  "price_expensive": 550,
+  "price_too_expensive": 800
+}

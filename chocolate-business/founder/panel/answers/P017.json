@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "price",
+  "reason": "The 690 baht bar lab is way over my budget, but the 390 baht chocolate painting is something new I could post, so I'd maybe try it once with a friend on a weekend. Only the cheap one though, and only once.",
+  "objection": "390 for 45 minutes is a lot more than the 239 baht cafe workshops I usually do, and a home studio near Save One doesn't sound like a nice place to take photos.",
+  "would_change_my_mind": "A student or bring-a-friend discount that gets the painting closer to 250-300 baht, plus photos showing the studio looks good on Instagram.",
+  "price_too_cheap": 150,
+  "price_cheap": 250,
+  "price_expensive": 390,
+  "price_too_expensive": 550
+}

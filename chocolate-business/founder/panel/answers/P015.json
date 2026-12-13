@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "The painting one sounds cute for a friend outing, but 390 baht each for 45 minutes is more than a movie plus bubble tea, and I'd never get my whole group to agree to that. The 690 bar lab is way out of a student budget.",
+  "objection": "Getting four or five friends to all say yes to 390 baht for something short at a home studio we don't know, and then mine probably comes out ugly anyway.",
+  "would_change_my_mind": "A student or group price, like around 250-290 each for 4 or more friends, plus seeing real photos of what first-timers actually made.",
+  "price_too_cheap": 120,
+  "price_cheap": 220,
+  "price_expensive": 350,
+  "price_too_expensive": 450
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "It sounds fun for the holiday with friends, but it's brand new, at someone's house, and I can't find any Google or Facebook reviews yet. On my budget I'm not paying 390 or 690 to be the first one to try it.",
+  "objection": "It's at someone's house with zero reviews. Is this a real business, and is it safe and worth it, or will it be awkward?",
+  "would_change_my_mind": "Seeing real Google or Facebook reviews with photos from people my age, or a friend who already went and liked it.",
+  "price_too_cheap": 100,
+  "price_cheap": 200,
+  "price_expensive": 350,
+  "price_too_expensive": 550
+}

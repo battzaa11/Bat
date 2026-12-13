@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The 390 painting class could be a fun group thing, but I'm the one who has to sell it to five friends, and a brand-new class in someone's house with no reviews is hard to pitch. If it's awkward or bad, it's on me.",
+  "objection": "It's at someone's house near Save One, is it a real business? I can't show my friends any reviews or photos of past classes yet, and 690 is a lot for most of my group on our salaries.",
+  "would_change_my_mind": "A Facebook page with real photos and reviews from other groups who already went, plus a small group price if we book all 6 seats.",
+  "price_too_cheap": 150,
+  "price_cheap": 250,
+  "price_expensive": 450,
+  "price_too_expensive": 650
+}
