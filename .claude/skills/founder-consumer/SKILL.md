@@ -37,6 +37,11 @@ Write `founder/customer.json` (shape: `customer.example.json` in this folder):
 
 - `business`, and `target`: who the customer is, in one specific line.
 - `segments`: 2 to 4 groups with a `share` and an `income` range [low, high].
+  Optional per segment: `age` [youngest, oldest], so ages match the group (a
+  student segment gets student ages). Without it, every buyer's age comes from
+  the customer-wide `age`.
+- `currency` (optional): how money is shown to buyers, e.g. `"THB"` gives
+  "41,000 THB". Default `$`.
 - `behaviours`: 4 to 8 buying behaviours with a `share` and a `how` line
   (daily regular, deal hunter, reads every review, loyal to a competitor...).
 - `objections`: the 4 to 8 doubts this kind of buyer really has.

@@ -114,3 +114,24 @@ and why.
 Claims check: no health claims; the "Swiss-trained" wording is true
 (culinary training and internship in Switzerland), but do not say "Swiss
 chocolate" unless the chocolate is Swiss. Not legal advice.
+
+## 7. Changes after the quick panel (13 December 2026)
+
+From the panel (`panel/results.md`, simulated buyers) and the founder's
+decisions:
+
+- **Chocolate Painting added** (45 min, 390 THB): the panel's top choice
+  (7 of 12 buyers). Lead with it.
+- **Bar Lab now teaches tempering:** a quick, easy tempering section (guests
+  temper a small batch themselves) before making the bars. Answers the
+  "learners" who said tempered-for-you means they learn nothing. About 2
+  hours instead of 1.5; price stays 690 THB. Bonus: a tempering card to try at
+  home.
+- **Bonbons sold first, workshop later:** sell handmade bonbon boxes so people
+  can see and taste the result. That builds trust (the second reason people
+  passed) and shows what a Bonbon Party makes. The Bonbon Party opens later,
+  or as private group bookings. Selling packaged food brings in the Thai food
+  rules (possible FDA / อย. registration): check with the Nakhon Ratchasima
+  provincial public health office before selling.
+- Still open from the panel: a friends or student price, and real reviews and
+  videos from the March test sessions.

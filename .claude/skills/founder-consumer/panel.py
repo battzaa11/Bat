@@ -68,6 +68,8 @@ def validate_customer(c):
     for s in c["segments"]:
         if "name" not in s or "income" not in s or len(s["income"]) != 2:
             raise PanelError("every segment needs a name and an income [low, high]")
+        if "age" in s and (len(s["age"]) != 2 or int(s["age"][0]) > int(s["age"][1])):
+            raise PanelError("a segment's age must be [youngest, oldest]")
     for b in c["behaviours"]:
         if "name" not in b:
             raise PanelError("every behaviour needs a name")
@@ -98,10 +100,11 @@ def deal(customer, n=100, seed=7):
     for i in range(n):
         s, b = segs[i], behs[i]
         lo, hi = float(s["income"][0]), float(s["income"][1])
+        a_lo, a_hi = s.get("age", age)  # a segment's own age range beats the customer-wide one
         cards.append({
             "id": "P%03d" % (i + 1),
             "name": names[i],
-            "age": rng.randint(int(age[0]), int(age[1])),
+            "age": rng.randint(int(a_lo), int(a_hi)),
             "segment": s["name"],
             "income": int(round(rng.uniform(lo, hi), -3)),
             "behaviour": b["name"],
@@ -161,7 +164,7 @@ def load_state(d):
 BRIEF = """You are a simulated buyer on a consumer panel. A founder wants to know, before spending any money, whether real people like you would buy. Your answer is only useful if it is honest: most people do not buy most things, and a polite yes is worse than a clear no.
 
 === WHO YOU ARE ===
-{name}, {age}. {segment}. You earn about ${income:,} a year.
+{name}, {age}. {segment}. You earn about {money} a year.
 How you buy: {behaviour}. {behaviour_how}
 {habit_line}The first thing that comes to mind when you hear an offer like this: "{objection}"
 You are one of these people: {target}.
@@ -199,6 +202,7 @@ def write_briefs(d, wave=WAVE):
         if _answer_ok(out, c["id"]) is None:
             continue
         brief = BRIEF.format(pitch=state["pitch"], target=target, out=os.path.abspath(out),
+                             money=money(state["customer"], c["income"]),
                              habit_line=("Your day: %s.\n" % c["habit"]) if c.get("habit") else "",
                              reasons=" / ".join(REASONS), **c)
         bp = _path(d, "briefs", c["id"] + ".md")
@@ -272,6 +276,13 @@ def _num(v):
         return None
 
 
+def money(customer, amount):
+    """An amount in the profile's currency: "$85,000" by default, "85,000 THB" with "currency": "THB"."""
+    cur = customer.get("currency", "$")
+    num = "{:,}".format(int(amount))
+    return cur + num if cur == "$" else "%s %s" % (num, cur)
+
+
 def tally(d):
     state, cards = load_state(d)
     by_id = {c["id"]: c for c in cards}
@@ -297,8 +308,9 @@ def tally(d):
     incomes = sorted(r["income"] for r in rows)
     cut1, cut2 = incomes[len(incomes) // 3], incomes[2 * len(incomes) // 3]
     for r in rows:
-        r["income_band"] = ("under $%s" % "{:,}".format(cut1)) if r["income"] < cut1 else (
-            ("$%s and up" % "{:,}".format(cut2)) if r["income"] >= cut2 else "$%s to $%s" % ("{:,}".format(cut1), "{:,}".format(cut2)))
+        m = lambda v: money(state["customer"], v)
+        r["income_band"] = ("under %s" % m(cut1)) if r["income"] < cut1 else (
+            ("%s and up" % m(cut2)) if r["income"] >= cut2 else "%s to %s" % (m(cut1), m(cut2)))
 
     no = [r for r in rows if not r["buys"]]
     yes = [r for r in rows if r["buys"]]

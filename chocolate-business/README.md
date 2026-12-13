@@ -54,10 +54,21 @@ the July graduation.
 - **Testing:** early March, 2 or 3 free or cheap test sessions with friends
   and invited people. Take photos, then post on Facebook, Instagram and LINE.
 
+## Changes after the quick panel (December 2026)
+
+- **Workshops now:** Chocolate Painting (45 min, 390 THB, the lead workshop)
+  and Thai Flavours Bar Lab (about 2 h, 690 THB) with a quick, easy
+  tempering section.
+- **Bonbons:** sold as gift boxes first, so people can see and taste the
+  result. Bonbon Party workshop later, or for private groups.
+- Planning files from the founder skills are in `founder/`.
+
 ## Status
 
 - December 2026: profile written; model and goals decided. Location, workspace and
   budget set. Workshop customers, formats
-  and group size decided. Setup budget set at about 150,000
+  and group size decided. Founder skills run: CFO, competitors, pricing,
+  offer, quick consumer panel. CFO numbers still use the old mix (bar and
+  bonbon party) and need a re-run with painting, bar lab and bonbon sales. Setup budget set at about 150,000
   THB. Next: equipment list, real workshop prices in Korat, room size, Thai food
   rules for selling bonbons.

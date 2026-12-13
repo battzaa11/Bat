@@ -1,5 +1,11 @@
 # Pricing: chocolate workshops in Korat
 
+> **Update 13 December 2026, after the quick panel:** line-up is now
+> Chocolate Painting 390 THB (new, lead workshop), Bar Lab 690 THB (now about
+> 2 hours with a tempering section), and bonbon boxes sold as a product first.
+> The Bonbon Party at 1,190 THB is on hold (no panel buyer chose it). Panel
+> range for a workshop: about 200-700 THB. Bonbon box prices still to set.
+
 **Provisional.** Set from competitor prices and costs only. No buyer price
 range exists yet (no panel, no survey), so these are prices to TEST, not proof.
 All competitor prices come from search summaries (see `competitors.md`) and
