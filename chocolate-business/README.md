@@ -31,6 +31,12 @@ the July graduation.
 - **Location:** Korat (Nakhon Ratchasima). Workshops held there.
 - **Workspace:** own home, near Save One market, if possible.
 - **Budget:** up to 200,000 THB, everything included.
+  - Setup (equipment, first stock, packaging, marketing): about 150,000 THB.
+    Quality, professional equipment, the kind used in Switzerland.
+  - Reserve: about 50,000 THB.
+  - Workshops are expected to earn back roughly 80,000-100,000 THB by July
+    (rough estimate, prices not yet checked). Equipment is kept after July as
+    a long-term investment, so not all of the setup needs to be earned back.
 
 ## Workshops (decided December 2026)
 
@@ -52,5 +58,6 @@ the July graduation.
 
 - December 2026: profile written; model and goals decided. Location, workspace and
   budget set. Workshop customers, formats
-  and group size decided. Next: prices and break-even, room size, Thai food
+  and group size decided. Setup budget set at about 150,000
+  THB. Next: equipment list, real workshop prices in Korat, room size, Thai food
   rules for selling bonbons.
