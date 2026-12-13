@@ -26,7 +26,14 @@ the July graduation.
   running it and of learning about chocolate.
 - **Main goal:** get the plan started.
 
+## Practical setup
+
+- **Location:** Korat (Nakhon Ratchasima). Workshops held there.
+- **Workspace:** own home, near Save One market, if possible.
+- **Budget:** up to 200,000 THB, everything included.
+
 ## Status
 
-- December 2026: profile written; model and goals decided. Next: location,
-  kitchen, budget.
+- December 2026: profile written; model and goals decided. Location, workspace and
+  budget set. Next: workspace check (cooling, space), budget split, workshop
+  format and price, Thai food rules for selling bonbons.
