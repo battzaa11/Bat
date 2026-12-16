@@ -29,7 +29,7 @@ the July graduation.
 ## Practical setup
 
 - **Location:** Korat (Nakhon Ratchasima). Workshops held there.
-- **Workspace:** own home, near Save One market, if possible.
+- **Workspace:** own home near Save One market is a private living space and hard to convert. Options in `founder/venue-options.md`: cousin's cafe (Hibrewrycoffeeclub), rented space, or home for bonbon production only. Not decided yet.
 - **Budget:** up to 200,000 THB, everything included.
   - Setup (equipment, first stock, packaging, marketing): about 150,000 THB.
     Quality, professional equipment, the kind used in Switzerland.
