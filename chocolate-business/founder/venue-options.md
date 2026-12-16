@@ -35,7 +35,7 @@ rent.** A per-guest fee costs nothing if there are no guests; rent does.
   result (the founder's plan).
 - The cafe has 0 reviews listed, so workshops and a bonbon counter can bring
   it customers. That is the pitch to the cousin.
-- Keep home for private production (no guests), if the kitchen allows.
+- Keep home for private production (no guests). **Confirmed by the founder, 16 December 2026: the home kitchen can still make bonbons.**
 - Backup: rent by the session, not by the month.
 
 ## Questions for the cousin
@@ -59,3 +59,20 @@ rent.** A per-guest fee costs nothing if there are no guests; rent does.
 2. Propose a simple 3-month trial (March to May), then review.
 3. If it works, update `pitch.md`, `customer.json` and `idea.md` (they still
    say "home studio near Save One") and re-run the panel with the cafe venue.
+
+## Split that follows (16 December 2026)
+
+- **Home kitchen (has air conditioning):** makes the bonbons and the chocolate
+  for workshops. No guests come to the house.
+- **Cousin's cafe (if agreed):** runs the workshops and sells the bonbons from
+  a chilled display.
+- **Transport:** the Korat heat is the risk. Bonbons and tempered chocolate
+  need a cool box with cool packs between home and cafe. Test this in March.
+- **Equipment:** production tools (moulds, melter, airbrush) stay at home;
+  workshop tools (bowls, scrapers, aprons for 6) go to the cafe. A cafe venue
+  may save part of the 15,000 THB "marble slab and work table setup" line;
+  check once the cafe layout is known.
+- **Food rules:** selling bonbons made in a home kitchen may need its own
+  registration, separate from the cafe's licence. Ask the Nakhon Ratchasima
+  provincial public health office (and the Thai FDA, อย.) before the first
+  sale. I do not know the exact rules for chocolate.
