@@ -102,7 +102,10 @@ ruler undoes it.
 7. **Secrets stay secret.** Never print, log or commit the Gumroad token or any other secret.
 8. **Stay in your lane.** Only touch products with your own tag and only write to
    your own folders. Shared files (`state.json`, the scoreboard, these rules) belong to the ruler.
-9. **Quality floor.** Each file is tested before it's published. A spreadsheet's formulas
+9. **Search budget.** At most **10 paid web searches a day** for each player and **15 for the
+   ruler**. Parallel Search tools count as paid. Use the built-in web search for anything
+   beyond that. Each player logs how many paid searches it used in that day's journal entry.
+10. **Quality floor.** Each file is tested before it's published. A spreadsheet's formulas
    must work in Excel, Google Sheets and LibreOffice. A broken product is unpublished, and
    the ruler applies the penalty.
 
