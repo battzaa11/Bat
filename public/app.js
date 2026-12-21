@@ -51,26 +51,36 @@
     fitAddon.fit();
 
     const proto = location.protocol === 'https:' ? 'wss' : 'ws';
-    ws = new WebSocket(`${proto}://${location.host}/ws?token=${encodeURIComponent(token)}`);
+    ws = new WebSocket(`${proto}://${location.host}/ws`);
+    let authed = false;
 
     ws.addEventListener('open', () => {
-      loginScreen.classList.add('hidden');
-      termWrap.classList.remove('hidden');
-      fitAddon.fit();
-      sendResize();
-      term.focus();
-      try {
-        localStorage.setItem(STORAGE_KEY, token);
-      } catch {
-        // localStorage unavailable (private mode) — not fatal
-      }
+      ws.send(JSON.stringify({ type: 'auth', token }));
     });
 
     ws.addEventListener('message', (ev) => {
+      if (!authed) {
+        // First message from the server means the token was accepted.
+        authed = true;
+        loginScreen.classList.add('hidden');
+        termWrap.classList.remove('hidden');
+        fitAddon.fit();
+        sendResize();
+        term.focus();
+        try {
+          localStorage.setItem(STORAGE_KEY, token);
+        } catch {
+          // localStorage unavailable (private mode) — not fatal
+        }
+      }
       term.write(ev.data);
     });
 
     ws.addEventListener('close', () => {
+      if (!authed) {
+        loginError.textContent = 'Connection failed. Check your token and try again.';
+        return;
+      }
       term.write('\r\n\x1b[31m[connection closed]\x1b[0m\r\n');
     });
 

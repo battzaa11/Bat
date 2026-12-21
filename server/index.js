@@ -56,10 +56,20 @@ server.on('upgrade', (req, socket, head) => {
     return;
   }
 
-  if (!tokenMatches(url.searchParams.get('token'))) {
-    socket.write('HTTP/1.1 401 Unauthorized\r\n\r\n');
-    socket.destroy();
-    return;
+  // Reject cross-site WebSocket connections. Non-browser clients send no Origin.
+  const origin = req.headers.origin;
+  if (origin) {
+    let originHost;
+    try {
+      originHost = new URL(origin).host;
+    } catch {
+      originHost = null;
+    }
+    if (originHost !== req.headers.host) {
+      socket.write('HTTP/1.1 403 Forbidden\r\n\r\n');
+      socket.destroy();
+      return;
+    }
   }
 
   wss.handleUpgrade(req, socket, head, (ws) => {
@@ -67,30 +77,63 @@ server.on('upgrade', (req, socket, head) => {
   });
 });
 
+// Never hand server-only secrets to the shell.
+function shellEnv() {
+  const env = { ...process.env };
+  delete env.AUTH_TOKEN;
+  return env;
+}
+
+const AUTH_TIMEOUT_MS = 5000;
+
+// The token is sent as the first WebSocket message (not in the URL, which
+// would end up in logs and history). The shell starts only after it checks out.
 wss.on('connection', (ws) => {
-  const term = pty.spawn(SHELL_CMD, [], {
-    name: 'xterm-256color',
-    cols: 80,
-    rows: 24,
-    cwd: process.env.HOME,
-    env: process.env,
-  });
+  let term = null;
 
-  term.onData((data) => {
-    if (ws.readyState === WebSocket.OPEN) {
-      ws.send(data);
-    }
-  });
+  const authTimer = setTimeout(() => {
+    if (!term) ws.close(4401, 'auth timeout');
+  }, AUTH_TIMEOUT_MS);
 
-  term.onExit(() => {
-    if (ws.readyState === WebSocket.OPEN) ws.close();
-  });
+  function startShell() {
+    term = pty.spawn(SHELL_CMD, [], {
+      name: 'xterm-256color',
+      cols: 80,
+      rows: 24,
+      cwd: process.env.HOME,
+      env: shellEnv(),
+    });
+
+    term.onData((data) => {
+      if (ws.readyState === WebSocket.OPEN) {
+        ws.send(data);
+      }
+    });
+
+    term.onExit(() => {
+      if (ws.readyState === WebSocket.OPEN) ws.close();
+    });
+
+    // Harmless escape sequence the client treats as "authenticated".
+    ws.send('\x1b[0m');
+  }
 
   ws.on('message', (raw) => {
     let msg;
     try {
       msg = JSON.parse(raw);
     } catch {
+      return;
+    }
+
+    if (!term) {
+      if (msg.type === 'auth' && typeof msg.token === 'string' && tokenMatches(msg.token)) {
+        clearTimeout(authTimer);
+        startShell();
+      } else {
+        clearTimeout(authTimer);
+        ws.close(4401, 'unauthorized');
+      }
       return;
     }
 
@@ -103,13 +146,13 @@ wss.on('connection', (ws) => {
     }
   });
 
-  ws.on('close', () => {
-    term.kill();
-  });
+  function cleanup() {
+    clearTimeout(authTimer);
+    if (term) term.kill();
+  }
 
-  ws.on('error', () => {
-    term.kill();
-  });
+  ws.on('close', cleanup);
+  ws.on('error', cleanup);
 });
 
 server.listen(PORT, () => {
