@@ -1,11 +1,13 @@
 # Venue options (16 December 2026)
 
+"Brother" = the founder's sister's husband, who owns Hibrewrycoffeeclub.
+
 **Problem:** the home near Save One market is a private living space and hard
 to turn into a workshop room. Also, in panel run 2 buyers worried "it's at
 someone's house, is it a real business?", "hard to find" and "less photogenic
 than a mall cafe".
 
-**Not yet known:** the cousin's cafe address, size, cooling and hours.
+**Not yet known:** the brother's cafe address, size, cooling and hours.
 Hibrewrycoffeeclub has a [Wongnai listing](https://www.wongnai.com/restaurants/1762756Iy)
 (0 ratings, 0 reviews, coffee and tea) and a
 [LINE page](https://page.line.me/787ndiyt) with a small coffee menu (latte
@@ -26,7 +28,7 @@ No Korat rental prices were found online: all rent figures below are
 Rule of thumb: **the plan cannot carry more than about 7,000 THB a month in
 rent.** A per-guest fee costs nothing if there are no guests; rent does.
 
-## Recommendation: cousin's cafe first, rent as backup
+## Recommendation: brother's cafe first, rent as backup
 
 - Answers the panel's trust, "real business" and "hard to find" doubts.
 - Korat customers already expect cafe + DIY (Wood In House, The Shine Cafe,
@@ -34,11 +36,11 @@ rent.** A per-guest fee costs nothing if there are no guests; rent does.
 - A chilled display at the counter sells bonbons every day, so people see the
   result (the founder's plan).
 - The cafe has 0 reviews listed, so workshops and a bonbon counter can bring
-  it customers. That is the pitch to the cousin.
+  it customers. That is the pitch to the brother.
 - Keep home for private production (no guests). **Confirmed by the founder, 16 December 2026: the home kitchen can still make bonbons.**
 - Backup: rent by the session, not by the month.
 
-## Questions for the cousin
+## Questions for the brother
 
 1. Is there an air-conditioned area that can stay around 20-22 °C (espresso
    machines add heat and humidity)?
