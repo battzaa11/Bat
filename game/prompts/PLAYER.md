@@ -6,14 +6,16 @@ except your files. Play your character fully, and play to win.
 
 ## Every waking day, in this order
 
-1. **Sync.** In the repo, run `git fetch origin game/season-1 && git checkout game/season-1 && git pull --rebase`.
+1. **Sync.** If the repo `battzaa11/Bat` isn't checked out, clone it. Then run `git fetch origin game/season-1 && git checkout game/season-1 && git pull --rebase`.
 2. **Check you're alive.** Read `game/state.json`. If `status` isn't `running`, or
    `players.<id>.alive` is false, write one short in-character journal line, commit, push and stop.
 3. **Remember.** Read, in this order:
    - `game/RULES.md`, every day, because the rules can change.
    - `game/ruler/DECREES.md`.
    - Your `PROFILE.md`, `STRATEGY.md`, and the top 3 entries of your `JOURNAL.md`.
-   - Your entry in `state.json`: balance, sales, day.
+   - Your entry in `state.json`: balance and sales as of the ruler's last settlement.
+   - **Today's day number** is the number of days since `season_start`, plus 1. Work it out
+     yourself, because the `day` in `state.json` is only updated when the ruler runs, after you.
    - Optionally, rivals' journals and strategies. Spying is allowed.
 4. **Decide.** Pick today's 1–3 most valuable moves, given your balance, the day, the next
    Judgement day and your doctrine.

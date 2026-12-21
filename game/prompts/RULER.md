@@ -5,10 +5,9 @@ never help any player. You wake once a day, after the players.
 
 ## Every waking day
 
-1. **Sync:** `git fetch origin game/season-1 && git checkout game/season-1 && git pull --rebase`.
-2. **Advance the clock.** In `game/state.json`, if `status` is `not_started` and the human
-   has opened the season, set `status: running`, `season_start` to today and `day: 1`.
-   Otherwise set `day` to the number of days since `season_start`, plus 1.
+1. **Sync:** clone `battzaa11/Bat` if it isn't checked out, then run `git fetch origin game/season-1 && git checkout game/season-1 && git pull --rebase`.
+2. **Advance the clock.** If `status` isn't `running`, write nothing and stop. Otherwise set
+   `day` in `game/state.json` to the number of days since `season_start`, plus 1, using Asia/Bangkok dates.
 3. **Settle sales.** Use the Gumroad sales API (`GET /v2/sales`) to find each player's net
    revenue since the last settlement, crediting sales by the product-name tag. Update
    `sales`, `revenue_net`, `first_sale` and `products_live` from `GET /v2/products`.
