@@ -207,3 +207,25 @@ Fonts):
 
 Not legal advice on trademarks. No competitor names, logos or colours copied.
 Only fonts with a free licence.
+
+## Round 3 (21 Dec 2026): founder rejected round 2 (too cute, "not me")
+
+Direction now: short invented name, or a "31" name.
+
+- **ThirtyOneDegree:** no. "31 Degrees by Kad Kokoa" is a Thai chocolate
+  restaurant in Bangkok, and 31 Degrees (Australia) is a chocolatier, both
+  named after the dark-chocolate tempering temperature. thirtyonedegree.com is
+  free, but the clash is the problem.
+- **31%:** real story: couverture chocolate must contain at least 31% cocoa
+  butter (Codex CXS 87-1981; EU Directive 2000/36/EC). 31percent.com (2009) and
+  thirtyonepercent.com (2026) are taken; 31percentchocolate.com is free.
+  Risks: numbers are weak trademarks, "31" + chocolate in Thailand already
+  points to Kad Kokoa, "%" echoes % Arabica. Better as a signature bar name or
+  tagline than as the brand.
+- **Invented short:** every bare .com checked is taken (couvra, teobra,
+  kalve, ombria, caove, nouve, avicha, phavi, couvre, ovela, kaova, tembra,
+  lustro, obroma, temora, kavelo, noumi, ovrah, lumora, cavora, mokora,
+  tavira, nuvaa, aurao). Free with "chocolate": couvrachocolate.com,
+  teobrachocolate.com, ombriachocolate.com, kaovachocolate.com,
+  phavichocolate.com, avichachocolate.com, obromachocolate.com.
+  teobra.com expires 29 Dec 2026 and may come free.
