@@ -75,6 +75,41 @@ Project, Cocoa Break, Cacao Everywhere, The Shine Cafe, Mali.
 age (15-35): "Which would you book?" with Snap Club and Mod Chocolate Club
 mock-ups. Pick by votes and by which name they repeat back to you a day later.
 
+## 2b. Round 2: strategy first, then DTF (21 Dec 2026)
+
+Moodboard and scorecard: https://claude.ai/artifact/Ridt4BF9xeHE1A72zyXVRt
+(private to you until you share it).
+
+**Strategy:** serious craft, made playful. Archetype Creator with a touch
+of Jester. Brand oxymoron: good chocolate snaps in your hand and melts in
+your mouth. Founder: Chef Bat (Suphavich Kittichaisarot).
+
+**DTF** = Dot-com free, Trademark-able (distinctive, no clash found),
+Flexible (fits bonbons, Thai cacao, a café later). Each scored 1-5.
+.com status from the Verisign registry (RDAP) on 21 Dec 2026: "free" means
+not registered that day.
+
+| name | technique | .com | D | T | F | total |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Meltsnap** (เมลต์สแน็ป) | oxymoron + compound | meltsnap.com free | 5 | 4 | 5 | **14** |
+| Bat's Batch | founder + compound | batsbatch.com free | 5 | 3 | 4 | 12 |
+| Chef Bat | founder, short | chefbat.com free | 5 | 3 | 4 | 12 |
+| Batchocolate | compound (bat + batch + chocolate) | batchocolate.com free | 5 | 2 | 3 | 10 |
+| Softsnap | oxymoron | softsnap.com taken (2005); softsnapchocolate.com free | 3 | 3 | 4 | 10 |
+| Snapt | short, respelled | snapt.com taken (2002); snaptchocolate.com free | 3 | 3 | 4 | 10 |
+| Suvi | short (Suphavich) | suvichocolate.com free | 3 | 2 | 5 | 10 |
+| Darklight | oxymoron | darklightchocolate.com free | 3 | 2 | 3 | 8 |
+
+Dropped: snapclub.com, snapmelt.com (registered 2025), snapandmelt.com,
+snapbat.com, batsnap.com (registered Sept 2026), batchoc.com, slowsnap.com,
+snapbatch.com, coldmelt.com all taken. **Chocobat** is a Japanese chocolate
+snack sold since 1964 (Sanritsu). Avoid **Kitti...** (too close to KitKat).
+
+**Recommended: meltsnap, by Chef Bat.** Tagline: "Snaps in your hand. Melts
+in your mouth." / "หักดังเป๊าะ ละลายในปาก". Handles to try: @meltsnap,
+@meltsnap.club, LINE @meltsnap. Register meltsnap.com soon if you like it
+(about US$10-15 a year), before someone else does.
+
 ## 3. Checks you must finish yourself
 
 I could only run public web searches. This session cannot reach Instagram,
