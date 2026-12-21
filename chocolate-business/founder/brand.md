@@ -229,3 +229,32 @@ Direction now: short invented name, or a "31" name.
   teobrachocolate.com, ombriachocolate.com, kaovachocolate.com,
   phavichocolate.com, avichachocolate.com, obromachocolate.com.
   teobra.com expires 29 Dec 2026 and may come free.
+
+## Round 4 (21 Dec 2026): names in the "Teobra" sound
+
+Root: Theobroma (Greek "food of the gods"), the cacao tree's Latin name.
+All 10 bare .com domains below were **not registered** on 21 Dec 2026
+(Verisign RDAP lookup). Web search found no chocolate or café brand with
+these exact names; official trademark registers not checked yet.
+
+| name | Thai | the second half means | note |
+| --- | --- | --- | --- |
+| **Teomira** | เทโอมิร่า | *mira* = look, admire (Spanish/Italian): the moment guests see the shine | furthest from "Theobroma": best trademark chance |
+| **Teobrio** | เทโอบริโอ | *brio* = life, spirit (Italian, music term "con brio") | serious craft with energy |
+| **Teobri** | เทโอบรี | short form | shortest; a UK property firm "Teobri Property Developments" exists (other industry) |
+| Teobrina | เทโอบรีน่า | soft, feminine ending | elegant |
+| Teobrava | เทโอบราว่า | *brava* = bold, well done | |
+| Teobrisa | เทโอบรีซ่า | *brisa* = breeze | light, fresh |
+| Teobrela | เทโอเบรล่า | invented ending | |
+| Teorava | เทโอราว่า | invented ending | |
+| Teobrae | เทโอเบร | invented ending | spelling hard for Thai customers |
+| Obrosa | โอโบรซ่า | from "broma" (food) | drops the "Teo" |
+
+Dropped: **Tebroma** (a Russian chocolate maker sells as "Teobroma"),
+teobella, teovra, teolia, tiobra, teonella, obrima, obrava, bromea, brovana,
+obrela, tevora (.com taken).
+
+**Trademark caution:** "Theobroma" is used by many chocolate businesses
+(Theobroma patisserie chain in India, chocolatiers in Tokyo, Valais in
+Switzerland, Seoul, Quebec, St Petersburg, Venezuela, Australia). Names that
+start "Teobr..." sit close to them in class 30. Teomira is the most distinct.
