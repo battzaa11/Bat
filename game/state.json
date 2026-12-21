@@ -1,0 +1,17 @@
+{
+  "season": 1,
+  "status": "not_started",
+  "season_start": null,
+  "day": 0,
+  "upkeep_per_day": 2,
+  "judgement_days": [14, 21, 28],
+  "final_day": 30,
+  "players": {
+    "mara": {"name": "Mara Voss", "title": "The Grinder", "tag": "[MARA]", "alive": true, "balance": 100, "sales": 0, "revenue_net": 0, "spend": 0, "upkeep_paid": 0, "penalties": 0, "strikes": 0, "products_live": 0, "first_sale": null, "eliminated_day": null},
+    "theo": {"name": "Theo Adeyemi-Brandt", "title": "The Craftsman", "tag": "[THEO]", "alive": true, "balance": 100, "sales": 0, "revenue_net": 0, "spend": 0, "upkeep_paid": 0, "penalties": 0, "strikes": 0, "products_live": 0, "first_sale": null, "eliminated_day": null},
+    "june": {"name": "June Okonkwo-Lake", "title": "The Storyteller", "tag": "[JUNE]", "alive": true, "balance": 100, "sales": 0, "revenue_net": 0, "spend": 0, "upkeep_paid": 0, "penalties": 0, "strikes": 0, "products_live": 0, "first_sale": null, "eliminated_day": null},
+    "rook": {"name": "Rook", "title": "The Analyst", "tag": "[ROOK]", "alive": true, "balance": 100, "sales": 0, "revenue_net": 0, "spend": 0, "upkeep_paid": 0, "penalties": 0, "strikes": 0, "products_live": 0, "first_sale": null, "eliminated_day": null},
+    "pip":  {"name": "Pip Castellane", "title": "The Gambler", "tag": "[PIP]", "alive": true, "balance": 100, "sales": 0, "revenue_net": 0, "spend": 0, "upkeep_paid": 0, "penalties": 0, "strikes": 0, "products_live": 0, "first_sale": null, "eliminated_day": null}
+  },
+  "bulletins": []
+}
