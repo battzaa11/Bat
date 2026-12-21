@@ -170,7 +170,8 @@ palette like this.
 
 **Type** (free, with Thai and Latin, SIL Open Font License, from Google
 Fonts):
-- Display: **Mitr** (round, friendly; headlines, logo word).
+- Display: **Mitr** (round, friendly; headlines). The logo itself now uses
+  **Jost** (see "Logo direction" at the end).
 - Text: **Sarabun** (clear for long Thai text, captions, cards).
 
 **Logo brief:**
@@ -282,3 +283,27 @@ Chosen by the founder. From *Theobroma*, the cacao tree's Latin name,
 
 **Suggested full name:** "Teobroma, by Chef Bat". Handles to check:
 @teobroma.club, @teobroma.th, @teobromaworkshop.
+
+## Logo direction (21 Dec 2026)
+
+Chef Bat asked for something simple, like Läderach, Cédric Grolet and
+Felchlin: the name alone, one colour, a small line underneath. Four
+original concepts are on the design canvas (board 3,
+https://claude.ai/artifact/Ridt4BF9xeHE1A72zyXVRt). They are not copies of
+those houses' logos. All fonts are free (Google Fonts, OFL).
+
+| | Concept | Font | Feel |
+|---|---|---|---|
+| A | TEOBROMA, wide-spaced capitals, "CHOCOLATE WORKSHOP · CHEF BAT" | Jost | Clean, Swiss, works tiny. **Recommended** |
+| B | Teobroma, serif, italic "by Chef Bat" | Cormorant Garamond | Elegant, personal; thin under 20 px |
+| C | TEOBROMA, Bodoni capitals, a thin rule, "EST. 2027" | Bodoni Moda | Old chocolate house; the most "luxury" |
+| D | teobroma. lowercase, with a mango full stop | Jost Light | Modern, a little playful |
+
+- Thai lockup: เทโอโบรมา in **Trirong** under the Latin word.
+- Icon: a single "T" in a cocoa circle (a mango dot at 64 px and up; none
+  at 32 px).
+- Colours unchanged: cocoa on cream, cream on cocoa, mango only as a dot.
+- These are type set in fonts, not finished files. Once one is chosen, draw
+  it as a vector (designer, Canva or Figma), adjust the letter spacing by
+  hand, export SVG/PNG, and register the logo plus the name.
+
