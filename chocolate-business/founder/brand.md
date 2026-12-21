@@ -307,10 +307,13 @@ those houses' logos. All fonts are free (Google Fonts, OFL).
   it as a vector (designer, Canva or Figma), adjust the letter spacing by
   hand, export SVG/PNG, and register the logo plus the name.
 
-**Chosen (21 Dec 2026): concept A + the mango full stop from D.**
-TEOBROMA. in Jost Regular, letters spaced 0.32 em, cocoa `#3B2317` (or
-cream on cocoa), with the full stop in mango `#F2A93B` set tight after the
-A. Line underneath: CHOCOLATE WORKSHOP · CHEF BAT, Jost, spaced 0.34 em. In
-one-colour printing the dot goes cocoa too. Thai: เทโอโบรมา in Trirong
-below. Icon: "T." in a cocoa circle (plain "T" at 32 px).
-
+**Final choice (21 Dec 2026): concept D, "teobroma." lowercase.**
+- Word: teobroma in **Jost Light (300)**, letter spacing -0.01 em, cocoa
+  `#3B2317` (or cream `#FFF6EA` on cocoa).
+- Full stop in mango `#F2A93B`, slightly heavier (Jost 500): the drop of
+  chocolate. In one-colour printing it goes cocoa too.
+- Line underneath: CHOCOLATE WORKSHOP, Jost Regular, capitals spaced 0.3 em.
+- "by Chef Bat" lives outside the logo: website, Instagram bio, trademark
+  filing ("teobroma., by Chef Bat").
+- Thai: เทโอโบรมา in Trirong below. Icon: lowercase "t." in a cocoa circle
+  (plain "t" at 32 px).
