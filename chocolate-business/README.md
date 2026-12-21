@@ -29,6 +29,7 @@ the July graduation.
 ## Practical setup
 
 - **Location:** Korat (Nakhon Ratchasima). Workshops held there.
+- **Name:** Teobroma (เทโอโบรมา), "by Chef Bat"; see founder/brand.md.
 - **Workspace:** own home near Save One market is a private living space and hard to convert. Options in `founder/venue-options.md`: brother's cafe (Hibrewrycoffeeclub; "brother" = sister's husband), rented space, or home for bonbon production only. Home kitchen confirmed for bonbon production; workshop venue not decided yet.
 - **Budget:** up to 200,000 THB, everything included.
   - Setup (equipment, first stock, packaging, marketing): about 150,000 THB.

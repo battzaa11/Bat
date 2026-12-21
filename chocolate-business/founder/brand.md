@@ -186,16 +186,16 @@ Fonts):
 
 ## 6. The first five touchpoints
 
-1. **Sign (at the cafe, once agreed):** a cream A5 table card: "[Name]: chocolate painting, 45 min. Ask at the counter or LINE
+1. **Sign (at the cafe, once agreed):** a cream A5 table card: "Teobroma: chocolate painting, 45 min. Ask at the counter or LINE
    @[id]." With a photo of a real painted piece.
 2. **Packaging:** a cream box with a mango sticker (logo), and a small card:
-   "Keep cool. Best within [x] days. Made by you at [Name]."
+   "Keep cool. Best within [x] days. Made by you at Teobroma."
    (Set the days after testing your chocolate.)
 3. **Booking confirmation (LINE):** "You're in! [Date, time], [place]. Bring
    your friends, we'll bring the chocolate. Wear something you don't mind
    getting chocolate on. See you, Chef [nickname]."
 4. **First post:** "Hi Korat! I'm [nickname]. I trained in chocolate in
-   Switzerland and I'm coming home in March to start [Name].
+   Switzerland and I'm coming home in March to start Teobroma.
    Want to be in the first group? Message me." (Photo of you working with
    chocolate, with your chef's permission.)
 5. **Reply to the first complaint:** "Thank you for telling me, and I'm
@@ -258,3 +258,27 @@ obrela, tevora (.com taken).
 (Theobroma patisserie chain in India, chocolatiers in Tokyo, Valais in
 Switzerland, Seoul, Quebec, St Petersburg, Venezuela, Australia). Names that
 start "Teobr..." sit close to them in class 30. Teomira is the most distinct.
+
+## Decision (21 Dec 2026): workshop name = **Teobroma** (เทโอโบรมา)
+
+Chosen by the founder. From *Theobroma*, the cacao tree's Latin name,
+"food of the gods" (Greek *theos* god + *broma* food). Spelled without the
+"h": easier for Thai customers and a little apart from the brands below.
+
+**What the checks found (21 Dec 2026):**
+- **Thailand:** a web search found no chocolate, café or workshop brand called
+  Teobroma or Theobroma. The Thai trademark register is not checked yet.
+- **Abroad, many use it:** Theobroma patisserie chain in India (30+ cities,
+  bought for ₹2,410 crore in 2025), Musée du Chocolat Théobroma in Tokyo,
+  chocolatiers in Seoul, Valais (Switzerland), Quebec, Australia, Venezuela,
+  a restaurant in St Petersburg, and a "Teobroma" chocolate maker in Russia.
+- **Trademark:** "Theobroma" is the botanical name of cacao, so for chocolate
+  (class 30) the word alone is probably too descriptive to own. Register it as
+  a **logo + name**, e.g. "Teobroma, by Chef Bat", in classes 41 (workshops)
+  and 30. Ask DIP or a lawyer before printing much packaging.
+- **Domains:** teobroma.com is taken (since 2023). Free: teobromaworkshop.com,
+  teobromastudio.com, teobromaclub.com, teobromalab.com,
+  teobromachocolate.com.
+
+**Suggested full name:** "Teobroma, by Chef Bat". Handles to check:
+@teobroma.club, @teobroma.th, @teobromaworkshop.
