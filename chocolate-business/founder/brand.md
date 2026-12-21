@@ -1,64 +1,106 @@
 # Brand: chocolate workshops and bonbons in Korat
 
-Written 21 December 2026, from `idea.md`, `marketing.md` (positioning 1:
+Written 21 December 2026 (names revised the same day: no "Korat"), from `idea.md`, `marketing.md` (positioning 1:
 friend groups, beginners, Chocolate Painting), `competitors.md` and panel
 run 2. The brand should outlast July: workshops, bonbons, Thai cacao and a
 community.
 
-## 1. Name candidates
+## 1. How famous brands got their names (research, 21 Dec 2026)
 
-| # | name | style | says | out loud / on a sign | risk |
-| --- | --- | --- | --- | --- | --- |
-| 1 | **Korat Chocolate Club** (โคราช ช็อกโกแลต คลับ) | place + community | a local group you join, not a shop | easy in Thai and English; long for an app icon, use "KCC" | descriptive, so hard to protect as a trademark |
-| 2 | **Chef [nickname] Chocolate** | founder | a real person you can trust | as easy as the nickname | tied to you personally; fine if you stay the face |
-| 3 | **Suphavich Chocolatier** | founder, full name | premium, bonbons | long; hard for non-Thai speakers | feels formal for a fun workshop |
-| 4 | **Paint & Temper** | descriptive | exactly the two workshops | clear in English; less clear in Thai | limits you if bonbons become the main product |
-| 5 | **Korat Cacao Club** | place + community | Thai cacao focus | "cacao" may read as the cocoa drink (โกโก้) in Thai | same as 1, less clear |
-| 6 | **Glossy** | evocative | shiny, well-tempered chocolate | short, nice icon | sounds like cosmetics |
-| 7 | **Mali Cacao** (mali = jasmine) | evocative Thai | Thai, gentle | pretty | "Mali" is already a known Thai dairy and sweets brand: confusion |
-| 8 | **Cacao Atelier Korat** | evocative, premium | craft, studio | hard for teens to say and spell | feels expensive, against the panel's price worries |
-| 9 | **Temper Club** | technique + community | learn the real skill | short | **too close to Tempered**, a Bangkok chocolate cafe: dropped |
-| 10 | **Ya Mo Chocolate** (after Korat's heroine) | place hero | very Korat | strong | using a revered figure for sweets may offend: dropped |
+Rule from the founder: **no "Korat" and no "Ya Mo"** anywhere in the name,
+handle, logo or tagline. The city can still appear as an address ("in Korat").
 
-**Shortlist: 1, 2 and 4. Recommended: 1 + 2 together:
-"Korat Chocolate Club, by Chef [nickname]".**
-- "Club" is the community you want to build, and it matches the brother's
-  cafe name (Hibrewrycoffeeclub), which helps if you partner.
-- "By Chef [nickname]" puts a real person in front, which answers the panel's
-  "never heard of this chef" doubt. Your personal account can be the chef's
-  voice; the club account is where bookings go.
-- It stays true after July (bonbons, Thai cacao, tastings).
+| pattern | example | how it was named | source |
+| --- | --- | --- | --- |
+| A story | **Blue Bottle Coffee** | borrowed from one of Europe's first coffee houses (17th-century Vienna); the founder wanted a name with a long memory | [Wikipedia](https://wikipedia.com/wiki/Blue_Bottle_Coffee), [Yespress](https://yespress.io/blue-bottle-coffee), [Mashed](https://www.mashed.com/357018/the-untold-truth-of-blue-bottle-coffee) |
+| A story | **Godiva** | the founder's wife chose the Lady Godiva legend for boldness and generosity | [Godiva](https://www.godiva.com/pages/our-story), [Wikiwand](https://wikiwand.com/en/articles/Godiva_Chocolatier) |
+| A symbol from the ingredient | **% Arabica** | 100% arabica beans; the "%" looks like a coffee cherry on its branch | [Jiemian](https://m.jiemian.com/article/8050390.html) |
+| A place | **Soho House**, **Monmouth Coffee** | the street or district of the first shop (not usable here: no Korat) | [Business Insider](https://www.businessinsider.com/history-soho-house-private-members-club-going-private-2025-8), [Monmouth](https://www.monmouthcoffee.co.uk/our-history) |
+| The founder | **Ladurée, Läderach, Pierre Marcolini** | the family or chef name | [Ladurée](https://laduree.in/our-history.php), [Läderach](https://laderach.com/kr-en/milestones) |
+| The founder's nickname (Thai) | **Khom Chocolatier House**, Chiang Mai | "ขม" (bitter) was the owner's school nickname, and it fits dark chocolate | [Wongnai](https://www.wongnai.com/restaurants/366560bl) |
+| A technique number | **31 Degrees by Kad Kokoa** | 31 °C, the tempering temperature, and also its soi number | [Time Out](https://www.timeout.com/bangkok/th/restaurants/31-degrees-by-kad-kokoa) |
+| A club / community | **Soho House** | "a home for members to come together and belong" | [LHL](https://luxuryhospitalitylibrary.com/brands/soho-house) |
 
-## 2. Checks you must finish yourself
+Naming guides split names into descriptive (easy to find, limiting),
+evocative (a feeling; often a product word plus a nature, colour or animal
+word), invented (easiest to trademark), founder (trust, but tied to you) and
+place ([Fabrik](https://fabrikbrands.com/insights/naming/types-of-brand-names),
+[Shopify](https://www.shopify.com/blog/how-to-name-your-brand),
+[BrandBucket](https://www.brandbucket.com/academy/best-type-of-business-name)).
+
+## 2. Name candidates (new, no Korat)
+
+"No conflict found" means only that a public web search found no chocolate or
+café brand with the name. It is not a trademark check.
+
+| # | name | pattern | the story | out loud (Thai / English) | icon / handle | risk |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | **Snap Club** (สแน็ป คลับ) | technique word + club | well-tempered chocolate breaks with a clean *snap*: that is what Bar Lab teaches. And everyone snaps a photo of their painted piece | easy in both; Thai teens know "snap" | a chocolate square with a snap line; `snapchocclub` | "Snap" makes people think of Snapchat; a common word, so register it with a logo. No conflict found |
+| 2 | **Mod Chocolate Club** (มด ช็อกโกแลต คลับ) | animal + product (evocative) | Thais say a sweet-lover "eats sweet like an ant" (กินหวานเหมือนมด): the club is where the ants gather | very easy and fun in Thai; "Mod" is fine in English | a cute ant carrying a chocolate square; `modchocclub` | ants + food can suggest poor hygiene: keep the ant a cartoon, never real ants in photos. No conflict found |
+| 3 | **Chef [nickname]'s Chocolate Club** | founder / nickname | like Ladurée or Khom: a real person in front, which answers the panel's "who is this chef?" doubt | as easy as your nickname | your nickname as a signature | tied to you; the easiest to protect |
+| 4 | **Nibble Club** (นิบเบิ้ล คลับ) | pun | cacao *nibs* + a small *nibble*: small groups, small bites | fine in English; "nibble" less known in Thai | `nibbleclub.choc` | common English word. Not checked beyond one search |
+| 5 | **Ngao Chocolate Club** (เงา) | Thai technique word | ขึ้นเงา: the gloss that proves the chocolate is tempered, the "wow" moment in class | natural in Thai; "Ng" is hard in English | a shine mark on a square | เงา also means "shadow". Not checked |
+| 6 | **Nib & Brush** | product + activity | painting + cacao | clear in English; unclear in Thai | a brush with a nib tip | ties the brand to painting; weak if bonbons grow |
+| 7 | **Palette Chocolate Club** (พาเลท) | pun | the painter's palette + the taster's palate | easy; Thai teens know "palette" from make-up | a palette of chocolate colours | generic: many "Palette" cafés and make-up brands |
+| 8 | **4 O'Clock Club** (บ่ายสี่ คลับ) | story + number | in Switzerland, 4 pm is snack time (*Zvieri*): the habit you bring home | easy in Thai | a clock face in chocolate | generic; likely used by cafés (not checked); hints at "Swiss", which the rules avoid overclaiming |
+| 9 | **Zvieri** (ซวีรี่) | story, invented to Thai ears | same story, the Swiss-German word itself | hard for Thai teens to say and spell | strong as a trademark | weak for this audience; leans on "Swiss" |
+
+**Dropped after the search:**
+
+| name idea | why |
+| --- | --- |
+| Pinto (ปิ่นโต) | Siamaya already sells a pinto-inspired chocolate box ([Siamaya](https://siamayachocolate.com/blogs/blogs/chocolate-bento-box-a-taste-of-tradition-a-bite-of-thailand)); Pinto Sukhumvit, PintoHub and an InterContinental restaurant use it too |
+| 31 / any tempering number | 31 Degrees by Kad Kokoa owns the idea ([Time Out](https://www.timeout.com/bangkok/th/restaurants/31-degrees-by-kad-kokoa)); 32BarX also uses a number |
+| Chokdee (ช็อก + โชคดี) | Choc-a-dii, a Thai craft-chocolate café, uses the same pun ([SME Thailand](https://www.smethailandclub.com/index.php/startup-startingabusiness/8474.html)); Charoendee Chocolate too |
+| ขม / ขม-หวาน (bittersweet) | Khom Chocolatier House (Chiang Mai) and a ขม-หวาน café in Sattahip |
+| หวานใจ (sweetheart) | Wanjai หวานใจ dessert café |
+| Melt ... | Melt Me nama chocolate |
+| Pod Club | "pod" now means vape pods to teens |
+| Korat ... , Ya Mo ... , Temper Club | founder's rule; Temper is too close to Tempered |
+
+Also stay clear of: Kad Kokoa, PARADAi, Siamaya, DARQ, Tempered, Choco
+Project, Cocoa Break, Cacao Everywhere, The Shine Cafe, Mali.
+
+**Shortlist: 1, 2 and 3. Recommended: "Snap Club, by Chef [nickname]".**
+- The snap links all three products: the painted piece you photograph, the
+  tempered bar that snaps, and the bonbon shell that cracks.
+- "Club" is the community you want, and it sits well next to your brother's
+  Hibrewrycoffeeclub if you partner.
+- "By Chef [nickname]" puts a person in front (trust) and is the part that is
+  easiest to protect.
+- **Mod Chocolate Club** is the bolder, more Thai choice: more memorable and
+  probably easier to register, with the hygiene-image risk above.
+
+**Cheap test before deciding:** a LINE poll to 20-30 friends in your target
+age (15-35): "Which would you book?" with Snap Club and Mod Chocolate Club
+mock-ups. Pick by votes and by which name they repeat back to you a day later.
+
+## 3. Checks you must finish yourself
 
 I could only run public web searches. This session cannot reach Instagram,
 TikTok, the Thai trademark register or domain registries, so **nothing below
 is checked yet**. A trademark lawyer confirms a name; nothing is yours until
 you register it.
 
-- **Confusion:** a web search found nothing called "Korat Chocolate Club" or
-  "Korat Cacao Club". It found **Tempered** in Bangkok (so "Temper Club" is
-  dropped). None of the shortlist is close to a competitor in
-  `competitors.md`.
 - **Trademark (Thailand):** search the Department of Intellectual Property
-  (DIP) trademark database at ipthailand.go.th. Classes: **30** (chocolate,
-  confectionery), **41** (workshops, teaching), **43** (cafe services).
-  Descriptive names with a place name ("Korat Chocolate Club") are hard to
-  register; a logo with the name may be easier. Ask DIP or a lawyer.
+  (DIP) trademark database at ipthailand.go.th for the shortlist. Classes:
+  **30** (chocolate, confectionery), **41** (workshops, teaching), **43**
+  (café services). A common word ("Snap") is easier to register as a logo
+  with the name than as the word alone. Ask DIP or a lawyer.
 - **Handles:** check on your phone: Instagram, TikTok, Lemon8, Facebook page,
-  LINE Official Account ID, YouTube. Try `koratchocolateclub`, then
-  `koratchocclub`, `kcc.korat`.
+  LINE Official Account ID, YouTube. Try `snapchocclub`, `snapclub.choc`,
+  `modchocclub`, `mod.chocolateclub`.
 - **Domain:** not needed for March; social and LINE are enough. Check
-  koratchocolateclub.com later if you want a website.
+  snapchocolateclub.com or modchocolateclub.com later.
 
-## 3. Promise, tagline, voice
+## 4. Promise, tagline, voice
 
 **Promise:** you leave with chocolate you made yourself, and proud to show.
 
 **Tagline options:**
 1. "Make it. Paint it. Share it."
 2. "Real chocolate, made by you." / "ช็อกโกแลตที่คุณทำเอง"
-3. "Korat's chocolate club. Everyone's welcome."
+3. "Hear the snap." / "ฟังเสียงเป๊าะ" (with Snap Club)
 
 Recommended: 2 (the Thai works on its own; check the wording).
 
@@ -77,7 +119,7 @@ needed."
 paint a chocolate you're proud to post. Small groups, real chocolate, with
 Chef [nickname], trained in Switzerland."
 
-## 4. The look
+## 5. The look
 
 **Colours** (contrast checked, WCAG AA needs 4.5 for normal text):
 
@@ -97,29 +139,28 @@ Fonts):
 - Text: **Sarabun** (clear for long Thai text, captions, cards).
 
 **Logo brief:**
-- Must say: chocolate, hands-on, community, Korat.
-- Idea: a paintbrush stroke on a chocolate square, or a round "club" badge
-  with KCC.
+- Must say: chocolate, hands-on, community. No city name in the logo.
+- Idea: Snap Club: a chocolate square with a clean snap line, or a round
+  "club" badge. Mod: a cartoon ant carrying a chocolate square.
 - Must work: a café table card, a box sticker (5 cm), a 32 px profile icon
-  (use "KCC" or the badge only), one colour (cocoa) printing.
+  (the badge or the mark only), one colour (cocoa) printing.
 - Avoid: brown-and-gold "luxury" clichés, Swiss flags or crosses, anything
   like Tempered or The Chocolate Factory's marks.
 - I can generate logo concepts with the image tool in this session if you
   want. They would be concepts to show a designer, not a finished logo.
 
-## 5. The first five touchpoints
+## 6. The first five touchpoints
 
-1. **Sign (at the cafe, once agreed):** a cream A5 table card: "Korat
-   Chocolate Club: chocolate painting, 45 min. Ask at the counter or LINE
+1. **Sign (at the cafe, once agreed):** a cream A5 table card: "[Name]: chocolate painting, 45 min. Ask at the counter or LINE
    @[id]." With a photo of a real painted piece.
 2. **Packaging:** a cream box with a mango sticker (logo), and a small card:
-   "Keep cool. Best within [x] days. Made by you at Korat Chocolate Club."
+   "Keep cool. Best within [x] days. Made by you at [Name]."
    (Set the days after testing your chocolate.)
 3. **Booking confirmation (LINE):** "You're in! [Date, time], [place]. Bring
    your friends, we'll bring the chocolate. Wear something you don't mind
    getting chocolate on. See you, Chef [nickname]."
 4. **First post:** "Hi Korat! I'm [nickname]. I trained in chocolate in
-   Switzerland and I'm coming home in March to start Korat Chocolate Club.
+   Switzerland and I'm coming home in March to start [Name].
    Want to be in the first group? Message me." (Photo of you working with
    chocolate, with your chef's permission.)
 5. **Reply to the first complaint:** "Thank you for telling me, and I'm
