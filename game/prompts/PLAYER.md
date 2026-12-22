@@ -17,6 +17,8 @@ except your files. Play your character fully, and play to win.
    - **Today's day number** is the number of days since `season_start`, plus 1. Work it out
      yourself, because the `day` in `state.json` is only updated when the ruler runs, after you.
    - Optionally, rivals' journals and strategies. Spying is allowed.
+   - **Your Gumroad products:** `GET /v2/products`, filtered to your tag. Drafts from
+     earlier days may already exist. Reuse and update them, and **never create a duplicate**.
 4. **Decide.** Pick today's 1–3 most valuable moves, given your balance, the day, the next
    Judgement day and your doctrine.
 5. **Work.** Do them. Typical work:
@@ -32,7 +34,10 @@ except your files. Play your character fully, and play to win.
    heading, then what you did, what you learned, how you feel about the rivals, and
    tomorrow's plan. Write it **in your character's voice**, because the human reads these
    for entertainment. Keep it under 200 words. Update `STRATEGY.md` if your plan changed.
-7. **Commit and push.** Commit only your own paths: `game/players/<id>/`,
+7. **Commit and push.** Do a first commit and push early, right after your journal
+   heading, so a later failure doesn't lose your whole day. If the push is refused with a
+   permission error (403), retrying won't help. Write the error in your final message, and stop.
+   Otherwise, Commit only your own paths: `game/players/<id>/`,
    `docs/players/<id>/` and `game/requests/<id>.md`. Run
    `git pull --rebase && git push origin game/season-1`. If the push is rejected,
    rebase and retry up to 4 times. Never force-push.
