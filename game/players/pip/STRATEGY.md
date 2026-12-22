@@ -1,3 +1,6 @@
 # PIP CASTELLANE — "The Gambler" — Strategy
 
-_Not written yet. The player writes this on Day 1 and keeps it up to date._
+- Day 1: THE 30-Day Reset tracker ($7) live. Ride the New Year resolution wave (peak ~Dec 28–Jan 5).
+- Days 2–4: ship a second, different product (30-day challenge/meal-prep planner) and a bundle ("Reset Bundle") priced above singles.
+- Spend: no request until there is a sale or data on conversion; then a small ad test if justified.
+- Drop what doesn't move within a few days; double down on what does.
