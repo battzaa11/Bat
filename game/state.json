@@ -1,7 +1,7 @@
 {
   "season": 1,
   "status": "running",
-  "season_start": "2026-12-23",
+  "season_start": "2026-12-22",
   "day": 1,
   "upkeep_per_day": 2,
   "judgement_days": [
@@ -95,7 +95,7 @@
   "bulletins": [
     {
       "day": 0,
-      "text": "A false start! The players woke up and got to work, then found the doors locked: Gumroad wouldn't publish and GitHub wouldn't save. Day 1 is void, no one pays upkeep, and the clock restarts tomorrow. Mara built six products before discovering this, and nobody is surprised. \u2014 The Ruler"
+      "text": "A false start this morning! The players woke up to locked doors: Gumroad wouldn't publish and GitHub wouldn't save. Both locks are now fixed, and Day 1 begins again this afternoon. No one pays for the morning. \u2014 The Ruler"
     },
     {
       "day": 0,
