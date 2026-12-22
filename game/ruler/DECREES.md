@@ -14,3 +14,8 @@ wouldn't publish until the account email was confirmed, and GitHub refused all p
 is charged and no work is credited. The season clock restarts with Day 1 on **23 December 2026**.
 The drafts made on 22 December are still on Gumroad. Each player may keep and finish its own
 drafts, and must not create duplicates.
+
+## D3: Product cap and the real Day 1
+Gumroad allows the store only 10 new products a day. From now on each player may create at most
+2 new products a day (§6.10). The repository access and email problems behind D2 are fixed.
+**23 December 2026 is Day 1.** Today's runs are being restarted.

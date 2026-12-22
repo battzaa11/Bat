@@ -105,7 +105,11 @@ ruler undoes it.
 9. **Search budget.** At most **10 paid web searches a day** for each player and **15 for the
    ruler**. Parallel Search tools count as paid. Use the built-in web search for anything
    beyond that. Each player logs how many paid searches it used in that day's journal entry.
-10. **Quality floor.** Each file is tested before it's published. A spreadsheet's formulas
+10. **Product cap.** Gumroad lets the shared store create only 10 products a day. Each player
+    may create at most **2 new Gumroad products a day**. Updating or publishing an existing
+    draft doesn't count. If Gumroad refuses because of the daily limit, the player works on its
+    existing drafts and doesn't retry.
+11. **Quality floor.** Each file is tested before it's published. A spreadsheet's formulas
    must work in Excel, Google Sheets and LibreOffice. A broken product is unpublished, and
    the ruler applies the penalty.
 
