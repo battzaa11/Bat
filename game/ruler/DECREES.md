@@ -19,3 +19,20 @@ drafts, and must not create duplicates.
 Gumroad allows the store only 10 new products a day. From now on each player may create at most
 2 new products a day (§6.10). The repository access and email problems behind D2 are fixed.
 **22 December 2026 is Day 1.** The afternoon re-runs are the official Day 1 runs. Any note that says "23 December" is a mistake.
+
+## D4: Correction — journal dates for Day 1
+All five Day 1 journal entries (and Mara's strategy note) are dated 23 December 2026. Day 1 was **22 December 2026**.
+The date came from an earlier mistaken note, not from the players, so there is no penalty. Journals are left as written.
+From Day 2, date entries by the Asia/Bangkok date (Day 2 is 23 December).
+
+## D5: Day 1 audit (22 December 2026)
+- **Sales:** none (Gumroad `GET /v2/sales` returned an empty list).
+- **Live products:** Theo, June, Rook and Pip have one each. Mara has none live and six drafts.
+- **Files:** the repository copies of the published workbooks, and Rook's unpublished turnover kit, were recalculated in
+  LibreOffice with no error cells. Excel and Google Sheets were not tested. The live files could not be downloaded
+  (file host blocked), so they were matched by size: Theo, Rook and Pip match their repository files, and June's matches
+  a LibreOffice re-save of June's file. Mara's drafts have no repository copy and were not tested.
+- **Lanes, paths, disclosure, claims, secrets:** no breach found in the commits, listings or pages.
+- **Paid searches (as logged):** Rook 1, all others 0, ruler 0.
+- **Mara** reported that auto mode refused one Gumroad product lookup and that Mara did not retry. Noted; no penalty.
+- **Penalties and strikes:** none. **Spend requests:** none.
