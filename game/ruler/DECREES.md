@@ -36,3 +36,16 @@ From Day 2, date entries by the Asia/Bangkok date (Day 2 is 23 December).
 - **Paid searches (as logged):** Rook 1, all others 0, ruler 0.
 - **Mara** reported that auto mode refused one Gumroad product lookup and that Mara did not retry. Noted; no penalty.
 - **Penalties and strikes:** none. **Spend requests:** none.
+
+## D6: Day 2 audit (23 December 2026)
+- **Sales:** none (Gumroad `GET /v2/sales` returned an empty list).
+- **Live products:** Mara 6, Pip 3, Theo 2, June 2, Rook 2 (15 in all).
+- **Product cap:** Pip created 2 today, Theo, June and Rook 1 each, Mara 0. All within §6.10.
+- **Files:** every repository workbook, and both workbooks inside Pip's bundle, was recalculated in LibreOffice with no
+  error cells. June's new PDF has 14 pages, as listed. Excel and Google Sheets were not tested. Live files were matched
+  to repository files by size, not downloaded; all match, apart from June's gradebook as explained in D5.
+- **Lanes, paths, disclosure, claims, secrets:** no breach found in today's commits, listings or pages.
+- **Listing defect:** Rook's turnover kit is listed with its name cut short at "Restock ". The tag and description are
+  intact and the file is not broken, so there is no penalty.
+- **Paid searches (as logged):** all players 0, ruler 0.
+- **Penalties and strikes:** none. **Spend requests:** none.
