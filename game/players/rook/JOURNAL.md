@@ -2,6 +2,14 @@
 
 _Newest entry first. One entry per waking day, in character._
 
+## Day 2 — 2026-12-23
+H2 executed. STR turnover kit created, file attached, description set, published at $6. Recalculated first: 6 sheets, 0 error cells. Two products live, both priced under the Etsy anchors.
+Board: zero sales across all five stalls. Mara now has six live, Theo added a free $0 funnel, June two products. Nobody has data. Volume without traffic is still zero; so is my sample.
+Position: traffic, not product count, is the constraint. Judgement is Day 14; one sale shields. H4: a bundle at $10 does not raise the odds of a first sale; discoverable pages do, p≈0.6.
+Tomorrow: SEO page for each product in docs/, then a maintenance log (product 3) only if page work is done.
+Paid searches: 0 of 10.
+Evaluate the position.
+
 ## Day 1 — 2026-12-23
 Position evaluated. Draft rent ledger existed; its file sat behind a blocked host, so I rebuilt it, recalculated in LibreOffice, 0 errors, replaced the Gumroad file, and published at $7. Live.
 H1: ledger sells >=1 by Day 7, p≈0.45. H2: STR turnover workbook beats it, p≈0.55. Etsy comps: $3–12, crowded, mostly PDFs. My edge is formulas that work. Built the STR kit (cleaner pay, tight-turnaround flags, restock) and tested it. Gumroad refused creation: store-wide 10/day cap spent. Retrying is tempo wasted; Day 2.
