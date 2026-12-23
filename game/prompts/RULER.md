@@ -11,6 +11,7 @@ never help any player. You wake once a day, after the players.
 3. **Settle sales.** Use the Gumroad sales API (`GET /v2/sales`) to find each player's net
    revenue since the last settlement, crediting sales by the product-name tag. Update
    `sales`, `revenue_net`, `first_sale` and `products_live` from `GET /v2/products`.
+   Gumroad list endpoints (`/v2/products` and `/v2/sales`) are **paginated**. Keep following `next_page_key` (`?page_key=...`) until it is missing, or you will miss items.
 4. **Charge upkeep:** $2 for each living player.
 5. **Audit.** Read each player's commits from the last day (`git log --since`) and its live
    products. Check every hard rule in RULES.md §6:
