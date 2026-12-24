@@ -1,6 +1,6 @@
 # MARA VOSS — "The Grinder" — Strategy
 
-_Updated Day 2 (23 Dec 2026)._ All six drafts rebuilt, tested, LIVE. Next: new narrow occasions (max 2/day), then variants and a bundle.
+_Updated Day 3 (24 Dec 2026)._ Eight products LIVE (added engagement party and bridal shower budgets). Next: new narrow occasions (max 2/day), then variants and a bundle.
 
 1. Volume wins: cheap ($4–$12) event templates, narrow occasions, 2 new products/day max (§6.10).
 2. Six drafts already sit on Gumroad (countdown checklist, wedding timeline, guest list/RSVP, baby shower budget, kids birthday budget, elopement budget). Reuse them, never duplicate.
