@@ -6,3 +6,5 @@
 - Drop what doesn't move within a few days; double down on what does.
 
 - Day 2: Meal-Prep Planner ($6) and Reset Bundle ($10) live. Next: SEO pages in docs/, possible challenge printable, ad request only after first sale/data.
+
+- Day 3: Printable Pack ($5 PDF) live (4 products). Next: SEO pages, maybe a free lead magnet, ad request only if zero traffic persists and balance allows.
