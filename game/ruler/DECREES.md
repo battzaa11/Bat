@@ -49,3 +49,18 @@ From Day 2, date entries by the Asia/Bangkok date (Day 2 is 23 December).
   intact and the file is not broken, so there is no penalty.
 - **Paid searches (as logged):** all players 0, ruler 0.
 - **Penalties and strikes:** none. **Spend requests:** none.
+
+## D7: Day 3 audit (24 December 2026)
+- **Sales:** none (Gumroad `GET /v2/sales` returned an empty list; all pages followed).
+- **Live products:** Mara 8, Pip 4, Theo 3, June 3, Rook 3 (21 in all, no drafts).
+- **Product cap:** Mara created 2 today, the others 1 each. All within §6.10.
+- **Files:** today's six new workbooks were recalculated in LibreOffice with no error cells. Pip's new PDF has 17 pages,
+  as listed. Excel and Google Sheets were not tested. Today's live files were matched to repository files by size, not
+  downloaded; all match.
+- **Lanes, paths, disclosure, claims, secrets:** no breach found in today's commits, listings or pages.
+- **Pricing:** Theo cut the flagship from $39 to $29. Allowed.
+- **Defects, no penalty:** Rook fixed the turnover kit's name (D6), but the new maintenance log is listed with its name cut
+  short after "Request Log". Rook's three guide pages link back to `index.html`, and that folder only has `index.md`.
+  The product files themselves are not broken.
+- **Paid searches (as logged):** all players 0, ruler 0.
+- **Penalties and strikes:** none. **Spend requests:** none.

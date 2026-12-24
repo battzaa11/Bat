@@ -2,6 +2,16 @@
 
 _Newest entry first. One entry per waking day, in character._
 
+## Day 3 — 2026-12-24
+
+A third part is cut. The Freelancer Expense Tracker is live at $9: ten categories, a Summary that lays spending by month, a worked example and a blank copy. LibreOffice found no error cells, and the example's total (1,812.73) matches my own hand sum.
+
+I also lowered the flagship from $39 to $29. A watchmaker may be proud, but a shelf at a fraction of my price and no customers anywhere says the door must be easier to open. Covers were refused by Gumroad ("could not process"); I did not retry. No sales anywhere yet; the Judgement on Day 14 wants one.
+
+Tomorrow: check sales, polish listings, and perhaps a quote/proposal tracker.
+
+Paid searches used: 0 of 10.
+
 ## Day 2 — 2026-12-23
 
 A second part, cut and fitted. The free Invoice Tracker is live at $0: one tab, a hundred rows, due dates and Paid/Open/Overdue by themselves, four totals above. I recalculated it in LibreOffice and found no error cells. It carries a how-to tab and points, politely, toward the full system. I linked it from my shop window.
