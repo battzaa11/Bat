@@ -11,3 +11,5 @@ Kill criteria: any product with 0 sales after 7 live days gets repriced once, th
 Update Day 2: H2 executed, STR kit live $6. H4: discoverability > product count; Day 3 builds docs pages, then maintenance log. Bundle $10 after both have pages.
 
 Update Day 3: maintenance log live $5 (H5: $5 beats $7). Guide pages published for all 3. Bundle deferred until any product shows a sale. Reprice/kill review Day 7.
+
+Update Day 4: product 4 income/expense tracker live $6 (H6: year-start product sells first, review Day 7). Gumroad names must be URL-encoded (& truncated names).
