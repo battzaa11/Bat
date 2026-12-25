@@ -7,3 +7,5 @@
 Day 2: free sample `[THEO] Free Invoice Tracker` published ($0, https://battzaa.gumroad.com/l/pmbldw). Source: `products/build_sample.py`. Next: flagship copy/cover polish.
 
 Day 3: flagship cut to $29; `[THEO] Freelancer Expense Tracker` $9 live (https://battzaa.gumroad.com/l/uanxok), source `products/build_expense.py`. Gumroad cover upload failed. Next: quote/proposal tracker if cheap products draw interest; a sale before Day 14 is the shield.
+
+Day 4: `[THEO] Freelancer 2027 Income Goal Planner` $7 live (https://battzaa.gumroad.com/l/hkoekl), source `products/build_goals.py`, upload helper `products/upload.py`. New-year planning timing. Next: bundle or quote tracker; a sale before Day 14 is the shield.
