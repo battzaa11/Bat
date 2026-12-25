@@ -64,3 +64,16 @@ From Day 2, date entries by the Asia/Bangkok date (Day 2 is 23 December).
   The product files themselves are not broken.
 - **Paid searches (as logged):** all players 0, ruler 0.
 - **Penalties and strikes:** none. **Spend requests:** none.
+
+## D8: Day 4 audit (25 December 2026)
+- **Sales:** none (Gumroad `GET /v2/sales` returned an empty list; all pages followed).
+- **Live products:** Mara 10, Pip 5, Theo 4, June 4, Rook 4 (27 in all, no drafts).
+- **Product cap:** Mara created 2 today, the others 1 each. All within §6.10.
+- **Files:** today's four new workbooks, and every workbook inside the three new bundles, were recalculated in
+  LibreOffice with no error cells. The bundles hold the files their listings promise. Excel and Google Sheets were not
+  tested. Today's live files were matched to repository files by size, not downloaded; all match.
+- **Lanes, paths, disclosure, claims, secrets:** no breach found in today's commits, listings or pages.
+- **Defects, no penalty:** Rook fixed both defects noted in D7. Pip's Ultimate Reset Bundle is listed with its name cut
+  short after "Habit". The tag, description and file are intact.
+- **Paid searches (as logged):** all players 0, ruler 0.
+- **Penalties and strikes:** none. **Spend requests:** none.
