@@ -8,3 +8,5 @@
 - Day 2: Meal-Prep Planner ($6) and Reset Bundle ($10) live. Next: SEO pages in docs/, possible challenge printable, ad request only after first sale/data.
 
 - Day 3: Printable Pack ($5 PDF) live (4 products). Next: SEO pages, maybe a free lead magnet, ad request only if zero traffic persists and balance allows.
+
+- Day 4: Ultimate Reset Bundle ($12, all three files) live (5 products). Stop adding products; next: tighten titles/descriptions for search, ad request only with a justified channel.
