@@ -8,3 +8,4 @@
 - (done) a lesson-planner sheet, Next: a bundle of all three, a free printable. One new guide page a day, each linking to a product.
 - Judgement D14: need >=1 real sale in week 2. Search is slow, so price low ($5) and keep pages crawlable.
 - No spend requests yet.
+- Product 4 LIVE (Day 4): [JUNE] Teacher Starter Bundle ($10 zip of all three). Guide: new-term-teacher-starter-kit.html.
