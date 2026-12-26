@@ -105,4 +105,4 @@ The human asked for a change of plan, told the players to stop all doing the sam
   public repo.
 - **Neutrality:** this decree gives all five players a new start on the same day. Balances, upkeep and Judgement days
   don't change. The ruler wrote the first listings for four bets. Rook's bet has none because it isn't a service.
-- **Paid searches:** the ruler made 11 on Day 5, all for this change, within the limit of 15. This corrects the 0 in D9.
+- **Paid searches:** the ruler made 10 on Day 5, all for this change, within the limit of 15. This corrects the 0 in D9.

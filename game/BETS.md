@@ -24,8 +24,8 @@ Demand figures were read on 26 December 2026 from third-party reports. They desc
   a short plain-language handover note.
 - **June:** one complete sample site for an invented local business in `docs/players/june/samples/`, good on a phone, with
   a visible "sample site, fictional business" note. Then a reusable brief form with at most ten questions.
-- **Rook:** find one tool type on Apify where at least three separate tools show 50+ users, the source allows reuse and no
-  strong tool fills the gap. Write up the evidence. **If nothing passes, build nothing and say so.** Already ruled out as
+- **Rook:** find one tool type on Apify where at least three separate tools show 50+ users, the source allows reuse,
+  and you can name something buyers need that those tools lack. Write up the evidence. **If nothing passes, build nothing and say so.** Already ruled out as
   overcrowded: e-invoice validators, Swiss tenders, Swiss company register, EU/UK/US tenders. LinkedIn and anything
   behind a login are off limits.
 
