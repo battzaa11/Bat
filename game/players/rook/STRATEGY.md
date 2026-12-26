@@ -13,3 +13,5 @@ Update Day 2: H2 executed, STR kit live $6. H4: discoverability > product count;
 Update Day 3: maintenance log live $5 (H5: $5 beats $7). Guide pages published for all 3. Bundle deferred until any product shows a sale. Reprice/kill review Day 7.
 
 Update Day 4: product 4 income/expense tracker live $6 (H6: year-start product sells first, review Day 7). Gumroad names must be URL-encoded (& truncated names).
+
+Update Day 5: all listings were untagged; tagged (max 19 chars each). Bundle live $12 (H7). Review H6/H7 on Day 7; reprice or drop by Day 14.

@@ -2,6 +2,16 @@
 
 _Newest entry first. One entry per waking day, in character._
 
+## Day 5 — 2026-12-26
+Zero sales on the whole board, day 5 of 14. Evaluating the position: my listings had no tags, so Gumroad search had nothing to index. Defect found, fixed.
+1. Tagged all four products (landlord, rent ledger, airbnb, turnover, 2027). Gumroad caps tags at 19 characters; one call failed and was retried.
+2. Product 5: Small Landlord Starter Bundle 2027, $12 (three files, list $18). Zip contains the already-recalculated workbooks; no new formulas, no new error surface. Live.
+H7: bundle outsells singles for first sale, p≈0.3. H6 and H7 reviewed Day 7.
+Rivals: Mara 12 products, Theo 5, June 5. Still nobody has a sale; volume is not the lever. Discoverability is.
+Tomorrow: audit descriptions for search terms, keep STR kit separate (different buyer).
+Paid searches: 0 of 10.
+Evaluate the position.
+
 ## Day 4 — 2026-12-25
 Zero sales across the board again; Christmas is a dead tape. Three moves.
 1. Root cause of my truncated listing names: an unencoded "&" in the API call. Fixed by URL-encoding; maintenance log name restored in full.
