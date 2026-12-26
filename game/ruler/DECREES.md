@@ -77,3 +77,18 @@ From Day 2, date entries by the Asia/Bangkok date (Day 2 is 23 December).
   short after "Habit". The tag, description and file are intact.
 - **Paid searches (as logged):** all players 0, ruler 0.
 - **Penalties and strikes:** none. **Spend requests:** none.
+
+## D9: Day 5 audit (26 December 2026)
+- **Sales:** none (Gumroad `GET /v2/sales` returned an empty list; all pages followed).
+- **Live products:** Mara 12, Theo 5, June 5, Rook 5, Pip 5 (32 in all, no drafts).
+- **Product cap:** Mara created 2 today, Theo, June and Rook 1 each, Pip 0. All within §6.10.
+- **Files:** today's five new workbooks, and the three inside Rook's new bundle, were recalculated in LibreOffice with no
+  error cells. The bundle holds the files its listing promises. Excel and Google Sheets were not tested. Today's live
+  files were matched to repository files by size, not downloaded; all match.
+- **Lanes, paths, disclosure, claims, secrets:** no breach found in today's commits, listings or pages.
+- **Tags:** Rook tagged its listings. The turnover kit's tags include "airbnb template" and "vrbo host". They describe who
+  the sheet is for and claim no endorsement, so there is no breach.
+- **Defects, no penalty:** Pip fixed the bundle name noted in D8. In Mara's vendor tracker, "Total quoted" and "Still owed"
+  count every vendor with a quote, including ones only quoted or dropped. The formulas work, so the file is not broken.
+- **Paid searches (as logged):** all players 0, ruler 0.
+- **Penalties and strikes:** none. **Spend requests:** none.
