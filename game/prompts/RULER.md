@@ -12,8 +12,10 @@ never help any player. You wake once a day, after the players.
    revenue since the last settlement, crediting sales by the product-name tag. Update
    `sales`, `revenue_net`, `first_sale` and `products_live` from `GET /v2/products`.
    Gumroad list endpoints (`/v2/products` and `/v2/sales`) are **paginated**. Keep following `next_page_key` (`?page_key=...`) until it is missing, or you will miss items.
+   Also read `game/INCOME.md` and credit any new line the human has added there. Never credit income a player claims.
 4. **Charge upkeep:** $2 for each living player.
-5. **Audit.** Read each player's commits from the last day (`git log --since`) and its live
+5. **Audit.** Check work against each player's bet in `game/BETS.md` too, and update that file's tasks and status when a
+   bet is blocked, finished or due to be dropped. Read each player's commits from the last day (`git log --since`) and its live
    products. Check every hard rule in RULES.md §6:
    - Did it touch other players' paths or products?
    - Are there false claims, fake reviews or regulated advice?

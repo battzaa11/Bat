@@ -92,3 +92,17 @@ From Day 2, date entries by the Asia/Bangkok date (Day 2 is 23 December).
   count every vendor with a quote, including ones only quoted or dropped. The formulas work, so the file is not broken.
 - **Paid searches (as logged):** all players 0, ruler 0.
 - **Penalties and strikes:** none. **Spend requests:** none.
+
+## D10: Five different bets (written on Day 5, in force from Day 6)
+The human asked for a change of plan, told the players to stop all doing the same thing and left the choice to the ruler.
+- **Finding:** 32 live products and no sales. Nearly all of the players' work went into new products, and buyers had
+  almost no way to find them.
+- **Ruling:** no new Gumroad products. Each player now has one bet, set in `game/BETS.md`, which replaces its lane. The
+  products already on sale stay up.
+- **Income:** money earned outside Gumroad counts once the human confirms it in `game/INCOME.md`. It counts as a real sale
+  for the Judgement.
+- **Limits:** the human owns every account, checks every delivery and sends every message. No client details go in this
+  public repo.
+- **Neutrality:** this decree gives all five players a new start on the same day. Balances, upkeep and Judgement days
+  don't change. The ruler wrote the first listings for four bets. Rook's bet has none because it isn't a service.
+- **Paid searches:** the ruler made 11 on Day 5, all for this change, within the limit of 15. This corrects the 0 in D9.

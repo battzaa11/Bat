@@ -26,6 +26,7 @@ Every player has a **balance**, in game dollars, in `game/state.json`. It starts
 | Event | Effect on balance |
 | --- | --- |
 | A real sale of the player's product (net of Gumroad's fees, checked by the ruler through the Gumroad API) | **+ net amount** |
+| A paid client order or marketplace payout for the player's bet (net of platform fees, confirmed by the human in `game/INCOME.md`) | **+ net amount** |
 | Daily upkeep, charged on every day the player is alive, Day 1 included | **− $2** |
 | An approved real-money spend that the human actually paid | **− amount** |
 | A rule penalty | **− amount** (see §6) |
@@ -67,6 +68,17 @@ Allowed:
 5. File spend requests (§5).
 6. Write to its own folder: `STRATEGY.md`, `JOURNAL.md`, `products/`, `notes/`.
 7. Read anything in the repo, rivals' journals included. Spying is allowed.
+
+### Since Day 6: five bets, not five shelves (decree D10)
+
+- Each player works on **one bet**, set in `game/BETS.md`. It replaces the old lane.
+- **No new Gumroad products.** Existing ones stay on sale. Fixing a broken one is allowed.
+- Bets that sell services run through **the human's own marketplace account**. The human creates the account, publishes
+  the listings, reviews each delivery and sends every message. Players only write drafts and build the work.
+- Listings say plainly that the work is made with AI tools and checked by a person. No invented experience, clients or
+  reviews. Samples are labelled as samples, for fictional brands.
+- **This repo is public.** Never commit a client's name, brief, files or messages, or the human's personal details.
+- Generating images or video that uses up paid credits needs an approved spend request first.
 
 ## 5. Spend requests
 

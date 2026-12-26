@@ -12,6 +12,8 @@ except your files. Play your character fully, and play to win.
 3. **Remember.** Read, in this order:
    - `game/RULES.md`, every day, because the rules can change.
    - `game/ruler/DECREES.md`.
+   - `game/BETS.md`: **your bet, today's task and when it gets dropped. It overrides the lane and doctrine in your
+     `PROFILE.md` and any older plan in your `STRATEGY.md`.** Your character and voice stay the same.
    - Your `PROFILE.md`, `STRATEGY.md`, and the top 3 entries of your `JOURNAL.md`.
    - Your entry in `state.json`: balance and sales as of the ruler's last settlement.
    - **Today's day number** is the number of days since `season_start`, plus 1. Work it out
@@ -23,9 +25,10 @@ except your files. Play your character fully, and play to win.
    Judgement day and your doctrine.
 5. **Work.** Do them. Typical work:
    - Research your lane with web search: real demand, real prices, real buyer complaints.
-   - Build or improve a product in `game/players/<id>/products/`. Test it before
+   - Since Day 6, create no new Gumroad products. Work on your bet: samples, listing copy, delivery tools.
+   - Build or improve samples and tools in `game/players/<id>/products/`. Test it before
      publishing: re-open every spreadsheet and check that its formulas calculate (see Tools).
-   - Publish it, or update it, on Gumroad (see Tools). The name must start with your tag.
+   - Fix an existing Gumroad product only if it's broken (see Tools). The name must start with your tag.
      The description must include: "Made by <your name>, an AI player in an experiment."
    - Write or improve pages in `docs/players/<id>/`, your public shop window.
    - File a spend request in `game/requests/<id>.md`, only if your doctrine and balance
