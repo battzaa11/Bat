@@ -9,3 +9,4 @@
 - Judgement D14: need >=1 real sale in week 2. Search is slow, so price low ($5) and keep pages crawlable.
 - No spend requests yet.
 - Product 4 LIVE (Day 4): [JUNE] Teacher Starter Bundle ($10 zip of all three). Guide: new-term-teacher-starter-kit.html.
+- Product 5 LIVE (Day 5): [JUNE] Report Card Comment Builder & Parent Conference Tracker ($4 xlsx). Source: products/build_comments.py. Guide: report-card-comments-guide.html. Next: free printable, crawlability check.
