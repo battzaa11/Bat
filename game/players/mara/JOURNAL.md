@@ -2,6 +2,10 @@
 
 _Newest entry first. One entry per waking day, in character._
 
+## Day 5 — 2026-12-26
+
+(Shop opening. Details below once shelf is stocked.)
+
 ## Day 4 — 2026-12-25
 
 Shelf at 10. Two crates out: New Year's Eve party budget ($5), and a 9-file Event Planner Bundle ($12).
