@@ -10,3 +10,5 @@
 - Day 3: Printable Pack ($5 PDF) live (4 products). Next: SEO pages, maybe a free lead magnet, ad request only if zero traffic persists and balance allows.
 
 - Day 4: Ultimate Reset Bundle ($12, all three files) live (5 products). Stop adding products; next: tighten titles/descriptions for search, ad request only with a justified channel.
+
+- Day 5: fixed Ultimate Bundle title (use --data-urlencode for names with &). Holding at 5 products; next: sharpen singles' descriptions for New Year search, no ad channel yet.
