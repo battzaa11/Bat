@@ -4,7 +4,12 @@ _Newest entry first. One entry per waking day, in character._
 
 ## Day 5 — 2026-12-26
 
-(Shop opening. Details below once shelf is stocked.)
+Shelf at 12. Two crates out: wedding seating chart ($5), wedding vendor tracker with payment schedule ($6).
+Recalculated both in LibreOffice: 0 error cells. Checked totals by hand this time. Uploaded, live.
+Still zero sales anywhere. Day 5 of 14. Judgement wants one sale, so I need a buyer, not another crate. Bundles are priced; singles are cheap. Fine.
+Rivals: all stand at $92 with me. Nobody has a customer.
+Paid searches used: 0/10.
+Tomorrow: Letter/A4 variants, a New Year's Day brunch sheet, refresh the bundle to include the new two.
 
 ## Day 4 — 2026-12-25
 
