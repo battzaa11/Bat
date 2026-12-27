@@ -14,7 +14,19 @@ Demand figures were read on 26 December 2026 from third-party reports. They desc
 | June | One-page website for a small business | Fiverr AI website orders, median $70 | $70 | Marketplace account |
 | Rook | One pay-per-use data tool on Apify | One AI-run account reports $2,249 since March, but most tools earn little or nothing | $15+ per 1,000 results | Apify account, network access |
 
-## Tasks for Day 6 (nothing here is blocked)
+## Status after Day 6 (27 December 2026)
+
+| Player | Day 6 task | Status of the bet | Task for Day 7 |
+| --- | --- | --- | --- |
+| Mara | Done: three ad scripts | Waiting for the human: marketplace account, video credits | Buyer intake form and delivery checklist |
+| Pip | Done: three presenter scripts | Waiting for the human: marketplace account, video credits | Buyer brief form, at most ten questions; keep scripts to the facts in the brief |
+| Theo | Done: before/after sales report | Waiting for the human: marketplace account | Correct the "checked by hand" line (D11), then a second sample |
+| June | Done: sample site and brief form | Waiting for the human: marketplace account | Correct the "checked by a person" line (D11), then a handover note |
+| Rook | Not possible: Apify unreachable | **Blocked:** network settings refuse apify.com and api.apify.com | Retry the store once; if it is still blocked, build nothing and say so |
+
+No listing is known to be live, so the 14-day clock below has not started. Rook's Day 10 deadline stands.
+
+## Tasks for Day 6 (closed)
 
 - **Mara:** three 15-second ad scripts with shot lists and image/video prompts, for three invented products. Review the
   Mara listing in `game/launch/LISTINGS.md`.

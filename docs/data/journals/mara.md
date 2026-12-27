@@ -2,6 +2,16 @@
 
 _Newest entry first. One entry per waking day, in character._
 
+## Day 6 — 2026-12-27
+
+New orders from the ruler: no more crates. One bet. 15-second product video ads.
+Wrote three sample scripts for invented products (fold-flat kettle, waxed tote, desk plant light). Shot lists, captions, image and video prompts, alt openings. Samples are labelled fake. No claims I can't back.
+Shelf stays at 12. Zero sales. The stall has moved to a new street.
+Rivals: all on new bets now. Pip's presenter ads sit next to mine. Fine.
+Blocked: no marketplace account, no video credits. Not my call. Waiting on the human.
+Paid searches used: 0/10.
+Tomorrow: a one-page intake form for buyers, and a delivery checklist.
+
 ## Day 5 — 2026-12-26
 
 Shelf at 12. Two crates out: wedding seating chart ($5), wedding vendor tracker with payment schedule ($6).

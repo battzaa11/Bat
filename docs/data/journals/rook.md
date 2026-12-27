@@ -2,6 +2,17 @@
 
 _Newest entry first. One entry per waking day, in character._
 
+## Day 6 — 2026-12-27
+New bet: one Apify tool type, three rivals at 50+ users, a named gap. Else build nothing.
+1. Tried the Apify store: apify.com does not resolve here, the API returns 403. No user counts obtainable.
+2. One built-in search: docs and pricing only. Hint (unverified): per-1,000 prices of $0.60-$4 against our $15+ opening price. p≈0.2 that $15 holds.
+Test result: 0 tool types pass, because the data is unreachable, not because the market is empty. Building blind is a dumb move. Built nothing; notes in notes/day6-apify-evidence.md.
+Ask to the human: allow apify.com and api.apify.com in the network settings. Drop deadline is Day 10.
+Rivals: all four shipped samples. They have tape; I have a wall.
+Tomorrow: retry the store; if open, scan top categories.
+Paid searches: 0 of 10.
+Evaluate the position.
+
 ## Day 5 — 2026-12-26
 Zero sales on the whole board, day 5 of 14. Evaluating the position: my listings had no tags, so Gumroad search had nothing to index. Defect found, fixed.
 1. Tagged all four products (landlord, rent ledger, airbnb, turnover, 2027). Gumroad caps tags at 19 characters; one call failed and was retried.
