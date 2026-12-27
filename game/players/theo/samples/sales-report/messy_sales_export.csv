@@ -1,0 +1,125 @@
+Order ID,Date,Product,Qty,Amount,Region
+ORD-1037,"Aug 22, 2026",Gift Set,5,210,south
+ORD-1051,2026-07-26,Wick Trimmer,4,$36.00,East
+ORD-1011,2026-11-03,Gift Set,1,42,East
+ORD-1017,09/10/2026,Gift Set,1,$42.00,North 
+ORD-1071,2026-11-09,Gift Set,2,84,west
+ORD-1103,30/12/2026,Cedar Candle,6,$108.00,south
+ORD-1113,2026-10-18,Lavender Candle,5,$80.00,East
+ORD-1022,"Dec 06, 2026",Cedar Candle,4,72,south
+ORD-1036,2026-09-28,Citrus Candle,1,$15.00,SOUTH
+ORD-1077,10/08/2026,citrus candle,4,$60.00,East
+ORD-1044,2026-08-05,Gift Set,2,84,North 
+ORD-1054,23/10/2026,Lavender Candle,4,$64.00,west
+ORD-1106,20/10/2026,Wick Trimmer,3,$27.00,south
+ORD-1104,28/11/2026,cedar candle,3,54,SOUTH
+ORD-1098,2026-08-06,Wick Trimmer,3,27,west
+ORD-1034,2026-11-10,Gift Set,3,$126.00,south
+ORD-1020,2026-11-02,Wick Trimmer,2,$18.00,East
+ORD-1069,2026-08-22,Citrus Candle,4,$60.00, West
+ORD-1063,"Oct 12, 2026",Lavender Candle,5,80,SOUTH
+ORD-1112,05/11/2026,wick trimmer,2,$18.00,south
+ORD-1015,07/10/2026,Citrus Candle,1,15,north
+ORD-1078,21/09/2026,Lavender Candle,1,16,North 
+ORD-1040,2026-07-23,Gift Set,4,$168.00,North 
+ORD-1084,"Nov 09, 2026",Gift Set,6,$252.00,East
+ORD-1008,2026-11-27,Gift Set,3,$126.00,North 
+ORD-1048,2026-10-21,Lavender Candle,5,$80.00,south
+ORD-1046,03/08/2026,Cedar Candle,6,$108.00, West
+ORD-1007,06/12/2026,Lavender Candle,4,$64.00,south
+ORD-1006,"Nov 24, 2026",Lavender Candle,3,$48.00,north
+ORD-1079,01/07/2026,Citrus Candle,4,$60.00,North 
+ORD-1094,07/09/2026,Cedar Candle,6,$108.00,East
+ORD-1095,2026-09-12,gift set,4,$168.00,East
+ORD-1039,30/12/2026,Lavender Candle,4,64,SOUTH
+ORD-1062,"Sep 08, 2026",Lavender Candle,4,64,SOUTH
+ORD-1111,2026-10-09,Cedar Candle,2,$36.00, West
+ORD-1096,2026-08-21,Citrus Candle,1,15,north
+ORD-1090,2026-07-20,Citrus Candle,2,$30.00,west
+ORD-1018,19/10/2026,Wick Trimmer,3,$27.00,south
+ORD-1075,"Sep 04, 2026",Gift Set,2,$84.00, West
+ORD-1005,"Nov 16, 2026",Cedar Candle,5,$90.00,East
+ORD-1025,01/07/2026,Wick Trimmer,2,$18.00,north
+ORD-1047,2026-11-10,Gift Set,5,$210.00,north
+ORD-1053,31/10/2026,wick trimmer,2,$18.00,North 
+ORD-1021,2026-10-03,Wick Trimmer,5,$45.00,East
+ORD-1002,16/10/2026,Cedar Candle,2,$36.00,East
+ORD-1056,2026-08-09,citrus candle,2,$30.00,North 
+ORD-1050,2026-11-01,Cedar Candle,5,$90.00, West
+ORD-1023,"Oct 10, 2026",Gift Set,4,$168.00,North 
+ORD-1027,02/10/2026,gift set,1,$42.00,south
+ORD-1042,04/12/2026,Wick Trimmer,4,$36.00,East
+ORD-1086,2026-12-22,Lavender Candle,1,$16.00,north
+ORD-9999,2026-08-02,Cedar Candle,,,north
+ORD-1101,16/09/2026,Lavender Candle,4,$64.00,SOUTH
+ORD-1026,23/08/2026,wick trimmer,4,$36.00,East
+ORD-1061,2026-08-28,cedar candle,1,$18.00,North 
+ORD-1043,"Aug 03, 2026",Cedar Candle,1,$18.00,East
+ORD-1065,07/09/2026,Cedar Candle,6,$108.00, West
+ORD-1085,"Nov 07, 2026",Wick Trimmer,1,9,west
+ORD-1088,2026-09-01,Gift Set,3,$126.00,East
+ORD-1064,2026-07-23,Citrus Candle,1,$15.00,north
+ORD-1114,"Jul 24, 2026",Citrus Candle,2,$30.00,north
+ORD-1041,02/08/2026,Cedar Candle,2,$36.00,North 
+ORD-1045,13/09/2026,Wick Trimmer,2,$18.00,south
+ORD-1052,07/11/2026,Wick Trimmer,5,$45.00,East
+ORD-1003,2026-08-01,Lavender Candle,6,$96.00,south
+ORD-1073,"Dec 24, 2026",Lavender Candle,2,$32.00,North 
+ORD-1030,2026-10-01,Lavender Candle,6,$96.00,SOUTH
+ORD-1060,"Oct 07, 2026",citrus candle,5,$75.00,north
+ORD-1119,2026-12-29,Gift Set,5,$210.00, West
+ORD-1040,2026-07-23,Gift Set,4,$168.00,North 
+ORD-1035,05/09/2026,Lavender Candle,6,$96.00,west
+ORD-1110,04/09/2026,Citrus Candle,4,$60.00,west
+ORD-1083,"Nov 04, 2026",Lavender Candle,3,$48.00, West
+ORD-1068,11/08/2026,Citrus Candle,1,$15.00,East
+ORD-1001,2026-10-02,Wick Trimmer,1,9,south
+ORD-1118,2026-10-23,Gift Set,3,126,south
+ORD-1076,07/11/2026,Citrus Candle,5,$75.00,North 
+ORD-1116,16/07/2026,Gift Set,3,$126.00,East
+ORD-1033,"Dec 04, 2026",Lavender Candle,2,32,North 
+ORD-1049,"Dec 06, 2026",Cedar Candle,5,$90.00,East
+ORD-1024,18/07/2026,Lavender Candle,4,$64.00,north
+ORD-1074,2026-10-12,Citrus Candle,1,15,west
+ORD-1108,"Oct 14, 2026",gift set,5,$210.00,south
+ORD-1093,2026-12-25,Citrus Candle,5,$75.00,south
+ORD-1009,21/07/2026,Wick Trimmer,3,$27.00,SOUTH
+ORD-1012,19/09/2026,Citrus Candle,6,$90.00,south
+ORD-1014,"Dec 27, 2026",Citrus Candle,6,$90.00,SOUTH
+ORD-1055,31/08/2026,Gift Set,1,$42.00, West
+ORD-1081,"Jul 11, 2026",Gift Set,1,$42.00,East
+ORD-9998,not a date,Gift Set,1,$42.00,south
+ORD-1032,"Sep 30, 2026",Lavender Candle,5,$80.00,North 
+ORD-1080,2026-09-02,Wick Trimmer,1,$9.00,East
+ORD-1102,2026-07-01,citrus candle,3,45,North 
+ORD-1038,"Dec 15, 2026",Citrus Candle,6,$90.00,south
+ORD-1091,"Oct 26, 2026",Gift Set,4,$168.00,north
+ORD-1107,"Jul 08, 2026",Gift Set,5,$210.00,west
+ORD-1004,2026-07-13,Lavender Candle,1,$16.00,North 
+ORD-1072,19/10/2026,gift set,5,210,SOUTH
+ORD-1029,2026-09-06,Gift Set,6,$252.00,East
+ORD-1016,2026-11-04,Cedar Candle,2,$36.00,south
+ORD-1000,2026-09-21,Lavender Candle,4,$64.00,north
+ORD-1005,"Nov 16, 2026",Cedar Candle,5,$90.00,East
+ORD-1099,2026-11-08,Citrus Candle,1,$15.00,south
+ORD-1070,"Jul 05, 2026",Citrus Candle,1,$15.00,North 
+ORD-1010,2026-12-03,Cedar Candle,1,$18.00,North 
+ORD-1058,28/12/2026,Gift Set,5,$210.00,SOUTH
+ORD-1097,2026-11-07,Gift Set,3,$126.00,north
+ORD-1082,"Nov 13, 2026",Lavender Candle,6,96,SOUTH
+ORD-1089,"Nov 15, 2026",Cedar Candle,6,$108.00,SOUTH
+ORD-1092,05/12/2026,Lavender Candle,1,$16.00,west
+ORD-1105,2026-07-27,Cedar Candle,6,$108.00,SOUTH
+ORD-1117,2026-11-13,Lavender Candle,1,$16.00,west
+ORD-1087,2026-10-05,Gift Set,5,$210.00,west
+ORD-1066,26/08/2026,Cedar Candle,3,54,East
+ORD-1115,2026-10-14,Gift Set,4,$168.00,SOUTH
+ORD-1019,2026-08-29,Lavender Candle,1,$16.00,north
+ORD-1028,2026-10-31,Gift Set,3,$126.00,west
+ORD-1013,"Jul 18, 2026",Cedar Candle,3,$54.00,west
+ORD-1100,09/10/2026,Cedar Candle,2,$36.00,south
+ORD-1031,"Dec 12, 2026",Cedar Candle,6,108,North 
+ORD-1057,"Jul 25, 2026",Gift Set,4,$168.00,North 
+ORD-1059,24/07/2026,Citrus Candle,1,$15.00,north
+ORD-1109,13/07/2026,Wick Trimmer,2,$18.00,SOUTH
+ORD-1067,"Oct 15, 2026",Citrus Candle,5,$75.00,north
