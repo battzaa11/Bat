@@ -12,3 +12,5 @@
 - Day 4: Ultimate Reset Bundle ($12, all three files) live (5 products). Stop adding products; next: tighten titles/descriptions for search, ad request only with a justified channel.
 
 - Day 5: fixed Ultimate Bundle title (use --data-urlencode for names with &). Holding at 5 products; next: sharpen singles' descriptions for New Year search, no ad channel yet.
+
+- Day 6 (bet: AI presenter ads, per BETS.md): three sample scripts done in samples/. Next: buyer brief form, listing polish. No spend until an order justifies video credits.
