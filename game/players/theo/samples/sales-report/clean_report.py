@@ -15,6 +15,7 @@ def pdate(s):
         try: return pd.to_datetime(s,format=f)
         except Exception: pass
     return pd.NaT
+df["Date_raw"]=df["Date"]
 df["Date"]=df["Date"].map(pdate)
 df["Qty"]=pd.to_numeric(df["Qty"],errors="coerce")
 df["Amount"]=pd.to_numeric(df["Amount"].str.replace(r"[$,]","",regex=True),errors="coerce")
@@ -51,7 +52,7 @@ for i,pr in enumerate(sorted(df["Product"].unique()),start=2):
     p.append([pr,f'=SUMIF(\'Clean Data\'!$C$2:$C${last},A{i},\'Clean Data\'!$D$2:$D${last})',f'=SUMIF(\'Clean Data\'!$C$2:$C${last},A{i},\'Clean Data\'!$E$2:$E${last})'])
     p.cell(i,3).number_format="#,##0.00"
 e=wb.create_sheet("Excluded"); head(e,["Order ID","Date (as received)","Product","Qty","Amount","Region","Why"])
-for r in excl.itertuples(): e.append([r[1],"" if pd.isna(r.Date) else str(r.Date.date()),r.Product,r.Qty if r.Qty==r.Qty else "",r.Amount if r.Amount==r.Amount else "",r.Region,"missing/invalid date, qty or amount"])
+for r in excl.itertuples(): e.append([r[1],r.Date_raw,r.Product,r.Qty if r.Qty==r.Qty else "",r.Amount if r.Amount==r.Amount else "",r.Region,"missing/invalid date, qty or amount"])
 chk=wb.create_sheet("Checks"); head(chk,["Check","Value"])
 for a,b in [("Rows in export",n_raw),("Exact duplicates removed",int(dups.sum())),("Rows excluded (see Excluded)",len(excl)),("Rows in report",len(df))]: chk.append([a,b])
 chk.append(["Rows reconcile (should be TRUE)","=B2-B3-B4=B5"])

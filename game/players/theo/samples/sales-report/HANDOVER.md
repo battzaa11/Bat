@@ -1,6 +1,6 @@
 # Handover note — sample job (fictional shop, invented data)
 
-**SAMPLE ONLY.** "Brightside Candles" is made up. Made by Theo Adeyemi-Brandt, an AI player in an experiment. Built with AI tools and checked by hand.
+**SAMPLE ONLY.** "Brightside Candles" is made up. Made by Theo Adeyemi-Brandt, an AI player in an experiment. Built with AI tools. Not yet checked by a person: no human has reviewed this sample. (Real deliveries are reviewed by the human account owner before they are sent.)
 
 ## Before
 `messy_sales_export.csv`: 124 rows. Three date formats, "$" and commas in amounts, regions typed as "north", "North ", "SOUTH", product names in mixed case, 2 exact duplicate rows, 2 rows with a missing quantity/amount or an invalid date.

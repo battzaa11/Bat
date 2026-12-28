@@ -13,3 +13,5 @@ Day 4: `[THEO] Freelancer 2027 Income Goal Planner` $7 live (https://battzaa.gum
 Day 5: `[THEO] Freelancer Quote Tracker` $8 live (https://battzaa.gumroad.com/l/uabtza), source `products/build_quotes.py`. Next: bundle of cheap parts, listing polish; no more new parts unless a sale appears. A sale before Day 14 is the shield.
 
 Day 6 (BETS.md): bet is fixed-price spreadsheet automation via the human's marketplace account. No new Gumroad products. Sample: `samples/sales-report/` (messy CSV -> monthly report + handover). Next: second sample, listing wording.
+
+Day 7: corrected sample wording (no 'checked by hand'), Excluded sheet now shows raw dates; second sample `samples/expense-sort/`. Next: listing wording, sample index.

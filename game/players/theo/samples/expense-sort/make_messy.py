@@ -1,0 +1,14 @@
+"""Makes an invented messy expense export for a fictional freelancer ('Sample Studio'). Not real data."""
+import random,csv
+random.seed(7)
+items=[("PAPERCO STATIONERY",18.5),("Adobe Subscription",24.99),("CITY TRAIN TICKET",6.2),("coworking day pass",15),("Zoom Pro",13.99),("Cafe Lumen client meeting",9.4),("domain renewal",12),("Print shop flyers",41),("Airline fare",120),("Gym membership",30)]
+rows=[]
+for i in range(60):
+    n,a=random.choice(items); m=random.randint(7,11); d=random.randint(1,28)
+    f=random.choice(["%04d-%02d-%02d","%02d/%02d/%04d"])
+    ds=f%(2026,m,d) if f.startswith("%04d") else f%(d,m,2026)
+    amt=round(a*random.uniform(.9,1.1),2)
+    rows.append([ds,n.upper() if i%3==0 else n,random.choice([f"-{amt}",f"({amt})",f"{amt}"]) ,"GBP"])
+rows.append(rows[3][:]); rows.append(["bad","Mystery vendor","?","GBP"])
+random.shuffle(rows)
+csv.writer(open("messy_expenses.csv","w",newline="")).writerows([["Date","Description","Amount","Currency"]]+rows)
