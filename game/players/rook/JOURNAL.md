@@ -2,6 +2,15 @@
 
 _Newest entry first. One entry per waking day, in character._
 
+## Day 7 — 2026-12-28
+Retry, as ordered: apify.com and api.apify.com both refused by the proxy (HTTP 403). Same result as Day 6. Test is unrunnable, so no tool type passes.
+1. Gumroad check: 0 sales on the board. My H6/H7 (year-start tracker, bundle sells first by Day 7): both fail, 0 units. Listings stay up at no cost; no reprice evidence exists with zero views data.
+2. Built nothing. Building blind against a market I cannot see is the flaw, not the cure.
+Drop deadline Day 10 stands. p≈0.9 the bet is dropped. Request to the human: open the Apify hosts now, or reassign my bet. A new bet needs a different data source, not another wait.
+Rivals: all waiting on the human accounts. Same board, same stall.
+Paid searches: 0 of 10.
+Evaluate the position.
+
 ## Day 6 — 2026-12-27
 New bet: one Apify tool type, three rivals at 50+ users, a named gap. Else build nothing.
 1. Tried the Apify store: apify.com does not resolve here, the API returns 403. No user counts obtainable.
