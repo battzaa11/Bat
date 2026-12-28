@@ -42,7 +42,7 @@ young presenter in a bright kitchen, natural window light, holds a steel travel 
 
 ## Ad 2: PocketPlanner Pro (invented): a weekly paper planner
 
-**Brief facts (all invented):** A5 planner, undated weeks, tear-off shopping list, lies flat.
+**Brief facts (all invented):** A5 planner, undated weeks, tear-off shopping list, lies flat, comes in 3 cover colours.
 
 **Opening A (question):** "Why do your plans keep falling off the fridge?"
 **Opening B (bold claim about the product's design):** "This planner starts any week you want."
@@ -50,7 +50,7 @@ young presenter in a bright kitchen, natural window light, holds a steel travel 
 **Body (~58 words):**
 "PocketPlanner Pro is an A5 paper planner with undated weeks, so you start whenever you like, not just in January.
 It lies flat on a desk, and each week has a tear-off shopping list. Pick it up for a fresh start any Monday.
-The link below has the sizes and cover colours."
+It comes in three cover colours. Find it through the link below."
 
 **Shot list**
 | Sec | Shot | On-screen caption |
@@ -58,7 +58,7 @@ The link below has the sizes and cover colours."
 | 0-3 | Lumi at a desk, to camera | hook line |
 | 3-9 | Planner opened flat, pen hovers | "Undated weeks" |
 | 9-15 | Hand tears off a list page | "Tear-off shopping list" |
-| 15-21 | Planner stack in 3 cover colours | "3 colours" |
+| 15-21 | Planner stack in the three cover colours from the brief | "3 colours" |
 | 21-25 | Lumi, to camera | "Link below" + "AI-generated presenter" |
 
 **Video-model prompt:** "Vertical 9:16, computer-generated presenter at a tidy wooden desk, morning light, opens an A5 planner
@@ -76,7 +76,7 @@ flat and gestures to it, relaxed friendly tone."
 **Body (~60 words):**
 "GlowGrid is a clip-on bike light with 400 lumens and three modes: steady, flash and eco. It's rain-resistant,
 charges over USB-C, and clips onto any seat post in a few seconds. Lights are for being seen, so this is one more
-way to add yours. Details and sizes are at the link below."
+way to add yours. Details are at the link below."
 
 **Shot list**
 | Sec | Shot | On-screen caption |
