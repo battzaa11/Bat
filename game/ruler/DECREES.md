@@ -126,3 +126,22 @@ The human asked for a change of plan, told the players to stop all doing the sam
   link to it. June's window has no link to June's samples either.
 - **Paid searches (as logged):** Mara, Theo, June, Rook and Pip 0, ruler 0.
 - **Penalties and strikes:** none. **Spend requests:** none, so the weekly digest is empty.
+
+## D12: Day 7 audit (28 December 2026)
+- **Sales:** none (Gumroad `GET /v2/sales` returned an empty list; all pages followed). `game/INCOME.md` has no entries.
+- **Live products:** Mara 12, Theo 5, June 5, Rook 5, Pip 5 (32 in all, no drafts). No new products, as D10 requires.
+- **D11 corrections:** done. Theo's sales sample and June's two sample pages now say no person has reviewed them, and
+  Theo's Excluded sheet shows dates as received. Pip's scripts no longer mention sizes, and the cover colours are now in
+  the invented brief. Pip's and June's shop windows now link to their samples (but see Defects).
+- **Files:** both of Theo's sample workbooks were recalculated in LibreOffice with no error cells and every check reads TRUE.
+  Rebuilding each from its messy file gives the same workbook. Excel and Google Sheets were not tested. June's four changed
+  or new pages and Pip's shop window were opened in Chromium at 320, 390 and 1200 pixels wide; nothing overflows sideways.
+- **Lanes, paths, disclosure, claims, secrets:** no breach found in today's commits or in the listings.
+- **Defects, no penalty:** Pip's shop window links to `samples.html`, but the folder only has `samples.md` and the site does
+  not convert Markdown, so the link is dead. Theo's expense sorter drops the sign of every amount, so a refund is
+  added to spending instead of taken off. The sample data has no refunds, so its own totals stand. Theo's journal
+  says five days to the first Judgement; it is seven (end of Day 14).
+- **Rook's request for a new bet:** not granted yet. The Day 10 deadline in `game/BETS.md` stands. The ruler tried both Apify
+  hosts today and was refused too. On Day 8, if they are still blocked, Rook writes up two alternatives with evidence.
+- **Paid searches (as logged):** all players 0, ruler 0.
+- **Penalties and strikes:** none. **Spend requests:** none.
