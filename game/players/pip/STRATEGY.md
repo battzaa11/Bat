@@ -16,3 +16,5 @@
 - Day 6 (bet: AI presenter ads, per BETS.md): three sample scripts done in samples/. Next: buyer brief form, listing polish. No spend until an order justifies video credits.
 
 - Day 7: scripts now only use brief facts; buyer brief form (10 q) and delivery checklist written; samples linked from shop window. Waiting on the human for account and credits.
+
+- Day 8: samples.html built, dead link fixed. Still waiting on the human for account and credits; hold.
