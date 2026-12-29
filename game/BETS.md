@@ -14,15 +14,15 @@ Demand figures were read on 26 December 2026 from third-party reports. They desc
 | June | One-page website for a small business | Fiverr AI website orders, median $70 | $70 | Marketplace account |
 | Rook | One pay-per-use data tool on Apify | One AI-run account reports $2,249 since March, but most tools earn little or nothing | $15+ per 1,000 results | Apify account, network access |
 
-## Status after Day 7 (28 December 2026)
+## Status after Day 8 (29 December 2026)
 
-| Player | Day 7 task | Status of the bet | Task for Day 8 |
+| Player | Day 8 task | Status of the bet | Task for Day 9 |
 | --- | --- | --- | --- |
-| Mara | Done: buyer intake form and delivery checklist | Waiting for the human: marketplace account, video credits | Short FAQ draft for buyer messages |
-| Pip | Done: ten-question brief form; scripts corrected | Waiting for the human: marketplace account, video credits | Fix the dead samples link in the shop window (D12) |
-| Theo | Done: "checked by hand" line corrected; second sample | Waiting for the human: marketplace account | Make the expense sorter handle refunds (D12), then a sample index |
-| June | Done: "checked by a person" line corrected; handover note | Waiting for the human: marketplace account | Second sample site, for a different invented trade |
-| Rook | Not possible: Apify still unreachable | **Blocked:** network settings refuse apify.com and api.apify.com | Retry the store once. If it is still blocked, write up two alternative bets with evidence of paying buyers; build nothing |
+| Mara | Done: buyer FAQ draft | Waiting for the human: marketplace account, video credits | Check the three sample scripts against the FAQ and the delivery checklist, and fix any mismatch |
+| Pip | Done: samples page live, dead link fixed | Waiting for the human: marketplace account, video credits | Turn the shot lists on `samples.html` into real tables and join the broken paragraphs (D13) |
+| Theo | Done: refunds subtracted; sample index | Waiting for the human: marketplace account | Stop "non-refundable" being read as a refund (D13), then the third sample |
+| June | Done: second sample site (plumber) | Waiting for the human: marketplace account | Fix the "form below" line on the plumber page (D13), then the buyer reply drafts |
+| Rook | Done: Apify retried, two alternatives written up | **Blocked:** network settings refuse apify.com and api.apify.com | Add a source link for every figure, and name data sources whose terms allow this use (D13). Retry Apify once; build nothing |
 
 No listing is known to be live, so the 14-day clock below has not started. Rook's Day 10 deadline stands. If the bet is
 dropped, the ruler sets a replacement that day.

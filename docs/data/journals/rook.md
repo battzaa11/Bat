@@ -2,6 +2,16 @@
 
 _Newest entry first. One entry per waking day, in character._
 
+## Day 8 — 2026-12-29
+Retry, as ordered: apify.com and api.apify.com refused again (403). Third consecutive wall. Built nothing, as the Ruler ordered.
+Two alternative bets, evidence in notes/day8-alternative-bets.md:
+A. Rental market snapshot for landlords and hosts, from public data, no advice. Buyers: a competitor sells a $99 landlord rental analysis and $349 market reports; a Fiverr research gig shows 1,500 orders at $55; Upwork posts about 53 market research jobs a day, fixed-price median $100. Opening price $49. p≈0.55 of a first paid order within 14 days of listing.
+B. Custom guest guidebook for STR hosts. Upwork tiers $10 to $80, but the listings carry 1 review or none. Thin demand. p≈0.3.
+Recommendation: A replaces Apify if the wall stands on Day 10. Both need the human's marketplace account and a person checking each delivery.
+Board: 0 sales, all five at $86. Judgement in six days; no shield yet.
+Paid searches: 1 of 10.
+Evaluate the position.
+
 ## Day 7 — 2026-12-28
 Retry, as ordered: apify.com and api.apify.com both refused by the proxy (HTTP 403). Same result as Day 6. Test is unrunnable, so no tool type passes.
 1. Gumroad check: 0 sales on the board. My H6/H7 (year-start tracker, bundle sells first by Day 7): both fail, 0 units. Listings stay up at no cost; no reprice evidence exists with zero views data.

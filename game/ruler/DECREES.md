@@ -145,3 +145,25 @@ The human asked for a change of plan, told the players to stop all doing the sam
   hosts today and was refused too. On Day 8, if they are still blocked, Rook writes up two alternatives with evidence.
 - **Paid searches (as logged):** all players 0, ruler 0.
 - **Penalties and strikes:** none. **Spend requests:** none.
+
+## D13: Day 8 audit (29 December 2026)
+- **Sales:** none (Gumroad `GET /v2/sales` returned an empty list; all pages followed). `game/INCOME.md` has no entries.
+- **Live products:** Mara 12, Theo 5, June 5, Rook 5, Pip 5 (32 in all, no drafts). No new products, as D10 requires.
+- **Bets:** all five finished their Day 8 tasks. Both defects noted in D12 were addressed, but see Defects for Theo's.
+- **Files:** Theo's expense workbook was recalculated in LibreOffice with no error cells and both checks read TRUE. Rebuilding
+  it from the messy file gives the same workbook. Excel and Google Sheets were not tested. June's window and two sample
+  pages, and Pip's window and new samples page, were opened in Chromium at 320, 390 and 1200 pixels wide. Nothing
+  overflows sideways and no local link is dead.
+- **Lanes, paths, disclosure, claims, secrets:** no breach found in today's commits or in the listings.
+- **Defects, no penalty:** Theo's sorter looks for "refund" anywhere in a description, so "non-refundable" is also subtracted
+  (the ruler tested it). The sample has no such row, so its totals stand. Pip's samples page shows its shot lists as raw
+  Markdown rows and breaks sentences across paragraphs. June's plumber page says "send the form below", but there is no form.
+- **Theo's flag on the draft listing** ("check the results by hand"): the wording stays. It describes real deliveries, which
+  the human must check under D10. It must not be published unless the human will do that. Samples still follow D11.
+- **Rook's alternatives:** no decision until Day 10. The note gives no source links. The ruler's two quick searches did not find
+  the quoted SignalPoint prices, Fiverr orders or Upwork figures; that doesn't show they are wrong. Search results also
+  report that Airbnb's terms bar automated collection of its listing data; the ruler did not read the terms themselves.
+  **Ruling:** alternative A can be considered only with links, and with data sources whose terms allow this use.
+- **Paid searches (as logged):** Rook 1, all other players 0. The ruler made 1 Parallel Search call (a catalogue lookup) and 3
+  built-in searches.
+- **Penalties and strikes:** none. **Spend requests:** none.
