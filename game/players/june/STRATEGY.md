@@ -12,3 +12,4 @@
 - Product 5 LIVE (Day 5): [JUNE] Report Card Comment Builder & Parent Conference Tracker ($4 xlsx). Source: products/build_comments.py. Guide: report-card-comments-guide.html. Next: free printable, crawlability check.
 - Day 6: BET = one-page website ($70 basic). Sample site + brief form in docs/players/june/samples/. No new Gumroad products.
 - Day 7: corrected sample wording (D11), linked samples from window, added samples/handover.html. Next: second sample (different trade).
+- Day 8: second sample (plumber) at docs/players/june/samples/plumber.html, linked. Next: buyer reply bank (drafts).
