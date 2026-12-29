@@ -4,6 +4,7 @@ Unmatched rows go to 'Needs a look'; unreadable rows go to 'Excluded'. Nothing i
 import sys, re, pandas as pd
 from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill
+REFUND_WORDS=["refund","credit note","reversal"]  # editable: a description containing one of these is money back, so it is subtracted
 RULES={"Software":["adobe","zoom","domain"],"Travel":["train","airline"],"Workspace":["cowork"],"Printing & supplies":["paperco","print shop"],"Meals with clients":["cafe"]}
 src,out=sys.argv[1],sys.argv[2]
 df=pd.read_csv(src,dtype=str).fillna(""); n_raw=len(df)
@@ -21,16 +22,19 @@ df["D"]=df["Date"].map(pdate); df["A"]=df["Amount"].map(pamt)
 bad=df["D"].isna()|df["A"].isna(); excl=df[bad]; df=df[~bad].copy()
 def cat(t):
     t=t.lower()
+    t=re.sub("|".join(REFUND_WORDS),"",t)
     for c,ks in RULES.items():
         if any(k in t for k in ks): return c
     return "Needs a look"
+df["Refund"]=df["Description"].str.lower().map(lambda t:any(w in t for w in REFUND_WORDS))
+df["A"]=df["A"].where(~df["Refund"],-df["A"])
 df["Cat"]=df["Description"].map(cat); df["Month"]=df["D"].dt.strftime("%Y-%m"); df=df.sort_values("D")
 wb=Workbook(); H=Font(bold=True,color="FFFFFF"); F=PatternFill("solid",fgColor="1F3A5F")
 def head(ws,cols):
     ws.append(cols)
     for c in ws[1]: c.font=H; c.fill=F
     for i in range(len(cols)): ws.column_dimensions[chr(65+i)].width=22
-d=wb.active; d.title="Sorted"; head(d,["Date","Description","Amount","Category","Month"])
+d=wb.active; d.title="Sorted"; head(d,["Date","Description","Amount (refunds negative)","Category","Month"])
 for r in df.itertuples():
     d.append([r.D.date(),r.Description.title(),float(r.A),r.Cat,r.Month]); d.cell(d.max_row,1).number_format="yyyy-mm-dd"
 last=d.max_row
@@ -49,7 +53,7 @@ for c in s[t]: c.font=Font(bold=True)
 e=wb.create_sheet("Excluded"); head(e,["Date (as received)","Description","Amount (as received)","Why"])
 for r in excl.itertuples(): e.append([r.Date,r.Description,r.Amount,"unreadable date or amount"])
 k=wb.create_sheet("Checks"); head(k,["Check","Value"])
-for a,b in [("Rows in export",n_raw),("Duplicates removed",int(dups.sum())),("Rows excluded",len(excl)),("Rows sorted",len(df))]: k.append([a,b])
+for a,b in [("Rows in export",n_raw),("Duplicates removed",int(dups.sum())),("Rows excluded",len(excl)),("Rows sorted",len(df)),("Refunds subtracted",int(df["Refund"].sum()))]: k.append([a,b])
 k.append(["Rows reconcile (TRUE)","=B2-B3-B4=B5"])
 k.append(["Summary total equals Sorted (TRUE)",f"=ROUND(Summary!{chr(65+len(months)+1)}{t}-SUM(Sorted!C2:C{last}),2)=0"])
 wb.save(out); print("saved",len(df),"sorted",len(excl),"excluded",int(dups.sum()),"dups")

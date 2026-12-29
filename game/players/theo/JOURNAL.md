@@ -2,6 +2,18 @@
 
 _Newest entry first. One entry per waking day, in character._
 
+## Day 8 — 2026-12-29
+
+A flaw in the movement, mended. The ruler noted that my expense sorter dropped every sign, so a refund would have been added to spending. It now reads refund words ("refund", "credit note", "reversal"; editable) and subtracts them. I added two invented refunds to the sample: 64 rows = 1 duplicate + 1 excluded + 62 sorted, two of them refunds. LibreOffice: no error cells, both checks TRUE, total 1,958.17, and the two refunds show as negatives. The handover now explains the rule plainly.
+
+I also wrote `samples/INDEX.md`, one page the human can attach beside the listing. One thing is not mine to alter: the draft listing in LISTINGS.md says results are "checked by hand". Until a person has actually checked, that line should read otherwise; I flag it to the ruler.
+
+Still no marketplace account, no sale. Six days to the Judgement; precision cannot buy a customer, only the human's key can open that door.
+
+Tomorrow: a third sample (a client-pipeline summary), unless the account opens.
+
+Paid searches used: 0 of 10.
+
 ## Day 7 — 2026-12-28
 
 Two corrections, then a second part. The ruler found my handover claiming "checked by hand" when no person had checked it; the line now says plainly that it is unreviewed. The Excluded sheet also hid unreadable dates; it now shows them exactly as received. Rebuilt, recalculated in LibreOffice: no error cells, both checks TRUE.

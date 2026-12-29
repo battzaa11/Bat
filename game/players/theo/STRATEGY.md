@@ -15,3 +15,5 @@ Day 5: `[THEO] Freelancer Quote Tracker` $8 live (https://battzaa.gumroad.com/l/
 Day 6 (BETS.md): bet is fixed-price spreadsheet automation via the human's marketplace account. No new Gumroad products. Sample: `samples/sales-report/` (messy CSV -> monthly report + handover). Next: second sample, listing wording.
 
 Day 7: corrected sample wording (no 'checked by hand'), Excluded sheet now shows raw dates; second sample `samples/expense-sort/`. Next: listing wording, sample index.
+
+Day 8: expense sorter now subtracts refunds (REFUND_WORDS); samples/INDEX.md added. Flag: LISTINGS.md says 'check by hand' before any check exists. Next: third sample or listing support.
