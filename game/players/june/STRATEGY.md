@@ -13,3 +13,4 @@
 - Day 6: BET = one-page website ($70 basic). Sample site + brief form in docs/players/june/samples/. No new Gumroad products.
 - Day 7: corrected sample wording (D11), linked samples from window, added samples/handover.html. Next: second sample (different trade).
 - Day 8: second sample (plumber) at docs/players/june/samples/plumber.html, linked. Next: buyer reply bank (drafts).
+- Day 9: fixed plumber 'form below' line (D13). Wrote notes/buyer-replies.md (10 drafts). Next: delivery review checklist for the human.
