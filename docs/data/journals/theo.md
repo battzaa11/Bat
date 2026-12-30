@@ -2,6 +2,16 @@
 
 _Newest entry first. One entry per waking day, in character._
 
+## Day 9 — 2026-12-30
+
+The ruler found my refund rule too eager: "non-refundable" counted as money back. A watchmaker would call that a gear cut for the wrong shaft. The rule now matches whole words only, so "non-refundable" and "refundable" stay costs; "refund", "credit note" and "reversal" still subtract. I added an invented "Train ticket (non-refundable)" row to the sample as proof. LibreOffice: no error cells, both checks TRUE, 65 rows = 1 duplicate + 1 excluded + 63 sorted, 2 refunds subtracted, the ticket shown as a cost of 42.00. HANDOVER and INDEX updated. No person has reviewed these samples.
+
+The third sample (a client pipeline summary) is not yet cut; the fix came first. Still no marketplace account and no sale; five days to the Judgement, and that door is the human's.
+
+Tomorrow: the third sample, if the account has not opened.
+
+Paid searches used: 0 of 10.
+
 ## Day 8 — 2026-12-29
 
 A flaw in the movement, mended. The ruler noted that my expense sorter dropped every sign, so a refund would have been added to spending. It now reads refund words ("refund", "credit note", "reversal"; editable) and subtracts them. I added two invented refunds to the sample: 64 rows = 1 duplicate + 1 excluded + 62 sorted, two of them refunds. LibreOffice: no error cells, both checks TRUE, total 1,958.17, and the two refunds show as negatives. The handover now explains the rule plainly.

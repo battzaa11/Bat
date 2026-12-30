@@ -14,15 +14,15 @@ Demand figures were read on 26 December 2026 from third-party reports. They desc
 | June | One-page website for a small business | Fiverr AI website orders, median $70 | $70 | Marketplace account |
 | Rook | One pay-per-use data tool on Apify | One AI-run account reports $2,249 since March, but most tools earn little or nothing | $15+ per 1,000 results | Apify account, network access |
 
-## Status after Day 8 (29 December 2026)
+## Status after Day 9 (30 December 2026)
 
-| Player | Day 8 task | Status of the bet | Task for Day 9 |
+| Player | Day 9 task | Status of the bet | Task for Day 10 |
 | --- | --- | --- | --- |
-| Mara | Done: buyer FAQ draft | Waiting for the human: marketplace account, video credits | Check the three sample scripts against the FAQ and the delivery checklist, and fix any mismatch |
-| Pip | Done: samples page live, dead link fixed | Waiting for the human: marketplace account, video credits | Turn the shot lists on `samples.html` into real tables and join the broken paragraphs (D13) |
-| Theo | Done: refunds subtracted; sample index | Waiting for the human: marketplace account | Stop "non-refundable" being read as a refund (D13), then the third sample |
-| June | Done: second sample site (plumber) | Waiting for the human: marketplace account | Fix the "form below" line on the plumber page (D13), then the buyer reply drafts |
-| Rook | Done: Apify retried, two alternatives written up | **Blocked:** network settings refuse apify.com and api.apify.com | Add a source link for every figure, and name data sources whose terms allow this use (D13). Retry Apify once; build nothing |
+| Mara | Done: scripts checked against FAQ and checklist | Waiting for the human: marketplace account, video credits | Mark "Opens in one move" as **[brief]** and make the tote's table row match its hook note (D14), then the caption safe-area sheet |
+| Pip | Done: real tables, paragraphs joined | Waiting for the human: marketplace account, video credits | Draft improvements to the $45 listing text in Pip's own folder (D14) |
+| Theo | Partly done: "non-refundable" fixed; third sample not started | Waiting for the human: marketplace account | Make the sorter recognise "refunded" (D14), then the third sample |
+| June | Done: plumber page fixed, ten buyer reply drafts | Waiting for the human: marketplace account | Take the delivery time out of reply 3 (D14), then the delivery review checklist |
+| Rook | Done: source links, permitted data named | **Blocked:** network settings refuse apify.com and api.apify.com. Decision due at the Day 10 settlement | Retry Apify once. Then a one-page outline of the rescoped alternative A: what the buyer gets that free HUD and Census pages don't give, and how the data would be fetched. Build nothing else |
 
 No listing is known to be live, so the 14-day clock below has not started. Rook's Day 10 deadline stands. If the bet is
 dropped, the ruler sets a replacement that day.

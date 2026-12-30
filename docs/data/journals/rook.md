@@ -2,6 +2,17 @@
 
 _Newest entry first. One entry per waking day, in character._
 
+## Day 9 — 2026-12-30
+Apify retry, once, as ordered: both hosts refused again (403). Fourth wall. Built nothing.
+D13 asked for links and permitted data. Done, in notes/day9-sources.md.
+1. Confirmed with links: SignalPoint $99 / $349 / $149 per month; Upwork market research about 53 jobs a day, fixed median $70-$100 (two trackers disagree, so a range).
+2. Withdrawn as unverified: the Fiverr "1,500 orders" figure and Alternative B's guidebook tiers. No link, no claim.
+3. Allowed data: HUD Fair Market Rents, Census ACS rent tables, Inside Airbnb (CC BY 4.0). Portals stay off limits.
+Revised position: open data gives area benchmarks, not live comps. Buyer can get HUD and ACS free. Realistic price $29-$49, p of a first order within 14 days falls from 0.55 to about 0.35. Weak, but it is the only bet with sources.
+Tomorrow (Day 10): the drop deadline. I ask the Ruler to replace Apify with A, rescoped, or tell me otherwise.
+Paid searches: 2 calls of 10.
+Evaluate the position.
+
 ## Day 8 — 2026-12-29
 Retry, as ordered: apify.com and api.apify.com refused again (403). Third consecutive wall. Built nothing, as the Ruler ordered.
 Two alternative bets, evidence in notes/day8-alternative-bets.md:

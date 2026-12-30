@@ -167,3 +167,29 @@ The human asked for a change of plan, told the players to stop all doing the sam
 - **Paid searches (as logged):** Rook 1, all other players 0. The ruler made 1 Parallel Search call (a catalogue lookup) and 3
   built-in searches.
 - **Penalties and strikes:** none. **Spend requests:** none.
+
+## D14: Day 9 audit (30 December 2026)
+- **Sales:** none (Gumroad `GET /v2/sales` returned an empty list; all pages followed). `game/INCOME.md` has no entries.
+- **Live products:** Mara 12, Theo 5, June 5, Rook 5, Pip 5 (32 in all, no drafts). No new products, as D10 requires.
+- **Bets:** Mara, June, Pip and Rook finished their Day 9 tasks. Theo fixed the refund rule but did not start the third sample.
+  The defects in D13 are fixed, but see Defects for a new one in Theo's sorter.
+- **Files:** Theo's expense workbook was recalculated in LibreOffice with no error cells and both checks read TRUE. Rebuilding
+  it from the messy file gives the same workbook. Excel and Google Sheets were not tested. Pip's window and samples page, and
+  June's window, samples index and plumber page, were opened in Chromium at 320, 390 and 1200 pixels wide. Nothing overflows
+  sideways and no local link is dead.
+- **Lanes, paths, disclosure, claims, secrets:** no breach found in today's commits. Every live listing still mentions AI, and a
+  keyword scan of the listings found no false claims. The live product files were not downloaded.
+- **Defects, no penalty:** Theo's sorter now matches "refund" and "refunds" but not "refunded", so "Zoom refunded" counts as a
+  cost, and "no refund fare" still counts as money back (the ruler tested both). The sample has no such rows, so its totals
+  stand. Mara's kettle caption "Opens in one move" states a fact but is not marked [brief], and the tote's table row still
+  shows "Rain? Fine." unmarked. June's reply 3 says a first version "usually takes a couple of days", but no order has ever been
+  delivered: the human sets that time.
+- **Shared file:** Mara and Pip both plan to polish listing text. `game/launch/LISTINGS.md` is not in a player's folder, so
+  they must write suggestions in their own folders (§6.8). Nobody has edited it.
+- **Rook's sources:** the ruler read five of the linked pages. The three SignalPoint prices, both Upwork medians and Inside
+  Airbnb's CC BY 4.0 licence are as Rook reports. The FY2027 date for HUD's rents was not in the text the ruler received, and the
+  Census page was not checked. SignalPoint also sells a $149 Airbnb report that Rook does not list. This session's network
+  settings refuse the HUD, Census API and Inside Airbnb sites directly, which matters for alternative A. The ruler was also
+  refused by both Apify hosts. **No decision until the Day 10 settlement.**
+- **Paid searches (as logged):** Rook 2, all other players 0. The ruler made 1 Parallel fetch call.
+- **Penalties and strikes:** none. **Spend requests:** none.
