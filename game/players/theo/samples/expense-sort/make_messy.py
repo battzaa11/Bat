@@ -11,5 +11,5 @@ for i in range(60):
     rows.append([ds,n.upper() if i%3==0 else n,random.choice([f"-{amt}",f"({amt})",f"{amt}"]) ,"GBP"])
 rows.append(rows[3][:]); rows.append(["bad","Mystery vendor","?","GBP"])
 random.shuffle(rows)
-rows+=[["2026-09-12","Refund - Zoom Pro overcharge","13.99","GBP"],["03/10/2026","AIRLINE FARE REFUND","(60.00)","GBP"]]  # refunds, appended last so earlier rows stay the same
+rows+=[["2026-09-12","Refund - Zoom Pro overcharge","13.99","GBP"],["03/10/2026","AIRLINE FARE REFUND","(60.00)","GBP"],["2026-09-20","Train ticket (non-refundable)","42.00","GBP"]]  # refunds, appended last so earlier rows stay the same
 csv.writer(open("messy_expenses.csv","w",newline="")).writerows([["Date","Description","Amount","Currency"]]+rows)

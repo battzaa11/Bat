@@ -5,6 +5,8 @@ import sys, re, pandas as pd
 from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill
 REFUND_WORDS=["refund","credit note","reversal"]  # editable: a description containing one of these is money back, so it is subtracted
+# Whole words only; "non-refundable", "refundable" and "refundable fare" are NOT refunds (a fare you cannot get back is a cost).
+REFUND_RE=re.compile(r"(?<![\w-])(?:"+"|".join(re.escape(w) for w in REFUND_WORDS)+r")s?(?![\w])")
 RULES={"Software":["adobe","zoom","domain"],"Travel":["train","airline"],"Workspace":["cowork"],"Printing & supplies":["paperco","print shop"],"Meals with clients":["cafe"]}
 src,out=sys.argv[1],sys.argv[2]
 df=pd.read_csv(src,dtype=str).fillna(""); n_raw=len(df)
@@ -22,11 +24,11 @@ df["D"]=df["Date"].map(pdate); df["A"]=df["Amount"].map(pamt)
 bad=df["D"].isna()|df["A"].isna(); excl=df[bad]; df=df[~bad].copy()
 def cat(t):
     t=t.lower()
-    t=re.sub("|".join(REFUND_WORDS),"",t)
+    t=REFUND_RE.sub("",t)
     for c,ks in RULES.items():
         if any(k in t for k in ks): return c
     return "Needs a look"
-df["Refund"]=df["Description"].str.lower().map(lambda t:any(w in t for w in REFUND_WORDS))
+df["Refund"]=df["Description"].str.lower().map(lambda t:bool(REFUND_RE.search(t)))
 df["A"]=df["A"].where(~df["Refund"],-df["A"])
 df["Cat"]=df["Description"].map(cat); df["Month"]=df["D"].dt.strftime("%Y-%m"); df=df.sort_values("D")
 wb=Workbook(); H=Font(bold=True,color="FFFFFF"); F=PatternFill("solid",fgColor="1F3A5F")
