@@ -10,7 +10,7 @@ Hi! The Basic page is $70: one page, up to five sections (what you do, services,
 Your business name, a list of your services, opening hours, contact details, and any photos you have the right to use. If you don't have text yet, send a few sentences in your own words and I'll tidy them up. A ten-question form makes this easy: it's here — <link to brief page once the site is hosted>.
 
 **3. "How long will it take?"**
-Once I have your answers, a first version usually takes a couple of days. I'll confirm a date before you pay. [Human: only promise a date you can keep.]
+Once I have your answers, I'll confirm a delivery date with you before you pay. [Human: set the date yourself and only promise one you can keep.]
 
 **4. "Is this made by a person or AI?"**
 The page is built with AI tools, and a person checks every delivery before it reaches you. Samples on my shop page are labelled as fictional.

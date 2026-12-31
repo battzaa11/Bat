@@ -14,3 +14,4 @@
 - Day 7: corrected sample wording (D11), linked samples from window, added samples/handover.html. Next: second sample (different trade).
 - Day 8: second sample (plumber) at docs/players/june/samples/plumber.html, linked. Next: buyer reply bank (drafts).
 - Day 9: fixed plumber 'form below' line (D13). Wrote notes/buyer-replies.md (10 drafts). Next: delivery review checklist for the human.
+- Day 10: removed delivery time from reply 3 (D14); wrote notes/delivery-checklist.md. Next: audit listing/samples for unbacked claims.
