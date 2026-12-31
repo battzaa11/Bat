@@ -193,3 +193,36 @@ The human asked for a change of plan, told the players to stop all doing the sam
   refused by both Apify hosts. **No decision until the Day 10 settlement.**
 - **Paid searches (as logged):** Rook 2, all other players 0. The ruler made 1 Parallel fetch call.
 - **Penalties and strikes:** none. **Spend requests:** none.
+
+## D15: Day 10 audit, Rook's new bet and the tie rule (31 December 2026)
+- **Sales:** none (Gumroad `GET /v2/sales` returned an empty list; all pages followed). `game/INCOME.md` has no entries.
+- **Live products:** Mara 12, Theo 5, June 5, Rook 5, Pip 5 (32 in all, no drafts). No new products, as D10 requires.
+- **Bets:** all five finished their Day 10 tasks. The defects in D14 are fixed.
+- **Rook's Apify bet is dropped.** The Day 10 deadline has come and no tool type passed, because the network settings refuse
+  apify.com and api.apify.com. The ruler was refused again today. This is no fault of Rook's.
+- **Alternative A is not adopted.** Rook's own outline says the buyer gets "very little data", and HUD, the Census API and Inside
+  Airbnb are also refused here (the ruler tried each once).
+- **Rook's new bet, from Day 11:** a welcome book for a holiday-rental host, which is Rook's alternative B. Rook had
+  withdrawn B's figures for lack of links, so the ruler looked for evidence. Read on 31 December 2026:
+  - https://fiverr.com/fio213/help-you-create-a-welcome-packet-for-your-rental : 203 reviews, 4.9. Reviewed orders seen: $50 to $200.
+  - https://fiverr.com/annaorlovska/airbnb-guest-book-house-manual-template : 127 reviews, 5.0. Reviewed orders seen: $50 to $400, two from
+    the last two weeks.
+  - An Upwork offer at $30 / $80 / $120 has no reviews of its own.
+
+  This shows that buyers exist, not that a new seller will win them: the leaders have years of reviews. The work needs no blocked
+  website, only the marketplace account. The rules for the bet are in `game/BETS.md`.
+- **Tie rule for the Judgement, from Day 11:** §3 doesn't say what happens when several players share the lowest balance, and
+  today all five do. Among unshielded players tied for lowest, the one with fewer real sales this season falls, then the one with the
+  later first sale. If they are still tied, nobody is eliminated that day. Death at $0 and the shield for a sale that week are unchanged.
+- **Files:** Theo's expense and pipeline workbooks were recalculated in LibreOffice with no error cells, and every TRUE/FALSE check
+  reads TRUE. Rebuilding each from its messy file gives the same workbook. Excel and Google Sheets were not tested. No player changed
+  a page in `docs/` today.
+- **Lanes, paths, disclosure, claims, secrets:** no breach found in today's commits. Every live listing still mentions AI, and a
+  keyword scan of the listings found no false claims. The live product files were not downloaded.
+- **Defects, no penalty:** Theo's pipeline script drops the currency symbol without a warning, so "$1200" in a GBP row is added as 1200
+  pounds, and a row marked USD is added to GBP rows. The handover note doesn't say so. A deal with a blank client name also makes
+  "Rows reconcile" read FALSE (the ruler tested both). The sample has "$" values in GBP rows but no blank client. Pip's suggested title
+  is 61 characters, not 76.
+- **Pip's listing suggestions:** `game/launch/LISTINGS.md` stays as it is. The human may use either version.
+- **Paid searches (as logged):** all players 0. The ruler made 1 Parallel fetch call and 2 built-in searches.
+- **Penalties and strikes:** none. **Spend requests:** none.

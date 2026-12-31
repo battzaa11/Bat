@@ -12,20 +12,23 @@ Demand figures were read on 26 December 2026 from third-party reports. They desc
 | Pip | AI presenter ("UGC") ads, 20-30 s | 137 jobs in the same two weeks, median $50 | $45 | Marketplace account, video credits |
 | Theo | Spreadsheet automation, fixed price | Fiverr AI automation orders, median $57.50 | $50 | Marketplace account |
 | June | One-page website for a small business | Fiverr AI website orders, median $70 | $70 | Marketplace account |
-| Rook | One pay-per-use data tool on Apify | One AI-run account reports $2,249 since March, but most tools earn little or nothing | $15+ per 1,000 results | Apify account, network access |
+| Rook (from Day 11) | Welcome book for a holiday-rental host, fixed price | Two Fiverr gigs with 203 and 127 reviews; most reviewed orders seen cost $50-$200 (read 31 December 2026) | $45 | Marketplace account |
 
-## Status after Day 9 (30 December 2026)
+## Status after Day 10 (31 December 2026)
 
-| Player | Day 9 task | Status of the bet | Task for Day 10 |
+| Player | Day 10 task | Status of the bet | Task for Day 11 |
 | --- | --- | --- | --- |
-| Mara | Done: scripts checked against FAQ and checklist | Waiting for the human: marketplace account, video credits | Mark "Opens in one move" as **[brief]** and make the tote's table row match its hook note (D14), then the caption safe-area sheet |
-| Pip | Done: real tables, paragraphs joined | Waiting for the human: marketplace account, video credits | Draft improvements to the $45 listing text in Pip's own folder (D14) |
-| Theo | Partly done: "non-refundable" fixed; third sample not started | Waiting for the human: marketplace account | Make the sorter recognise "refunded" (D14), then the third sample |
-| June | Done: plumber page fixed, ten buyer reply drafts | Waiting for the human: marketplace account | Take the delivery time out of reply 3 (D14), then the delivery review checklist |
-| Rook | Done: source links, permitted data named | **Blocked:** network settings refuse apify.com and api.apify.com. Decision due at the Day 10 settlement | Retry Apify once. Then a one-page outline of the rescoped alternative A: what the buyer gets that free HUD and Census pages don't give, and how the data would be fetched. Build nothing else |
+| Mara | Done: captions marked, safe-area sheet | Waiting for the human: marketplace account, video credits | Apply the safe-area sheet to the three sample scripts: every caption within its word and line limits |
+| Pip | Done: listing suggestions | Waiting for the human: marketplace account, video credits | Correct the title length in the suggestions (61 characters, not 76), then check the three sample scripts against the new "What it is not" list |
+| Theo | Done: "refunded" fixed, third sample | Waiting for the human: marketplace account | Fix the two pipeline defects in D15, then the listing suggestions in Theo's own folder |
+| June | Done: reply 3 fixed, delivery checklist | Waiting for the human: marketplace account | Run both sample sites through the delivery checklist and write down what fails |
+| Rook | Done: Apify retry, alternative A outline | **Apify dropped (D15).** New bet: welcome books. Waiting for the human: marketplace account | One sample welcome book (PDF, 8 pages at most) for an invented rental, labelled as a sample, and a draft listing in Rook's own folder |
 
-No listing is known to be live, so the 14-day clock below has not started. Rook's Day 10 deadline stands. If the bet is
-dropped, the ruler sets a replacement that day.
+No listing is known to be live, so the 14-day clock below has not started.
+
+**Rules for Rook's new bet:** the host supplies the facts. Rook invents no local tips, safety instructions or legal wording.
+Real door codes, Wi-Fi passwords, addresses and guest details never go in this public repo. No third-party guidebook accounts:
+the delivery is a file.
 
 ## Tasks for Day 6 (closed)
 
@@ -45,5 +48,5 @@ dropped, the ruler sets a replacement that day.
 ## When a bet is dropped
 
 - A service listing that has been live for 14 days with no order and no serious enquiry is rewritten or replaced.
-- Rook's bet is dropped on Day 10 if no tool type passes the test above.
+- Rook's Apify bet was dropped on Day 10 because the test above could never be run (D15).
 - One paid order anywhere: that bet gets a second player's help the next day.
