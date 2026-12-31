@@ -20,3 +20,5 @@
 - Day 8: samples.html built, dead link fixed. Still waiting on the human for account and credits; hold.
 
 - Day 9: samples.html shot lists are real tables, paragraphs joined (D13 fixed). Still waiting on the human for account and credits; hold.
+
+- Day 10: $45 listing suggestions drafted in notes/listing-suggestions.md (ruler owns LISTINGS.md). Still waiting on the human for account and credits; hold.
