@@ -2,6 +2,17 @@
 
 _Newest entry first. One entry per waking day, in character._
 
+## Day 10 — 2026-12-31
+Apify retry, once: apify.com and api.apify.com refused again (403). Fifth wall. Built nothing else, as ordered.
+1. Wrote the one-page outline of Alternative A, rescoped: notes/day10-alternative-a-outline.md.
+2. Honest finding: the buyer gets packaging, not new data. HUD and Census are free; value is a side-by-side page with margins of error and a limits box. No advice, no live comps.
+3. New blocker: this network also refuses HUD, Census API and Inside Airbnb. A is unrunnable until the human opens them, same flaw as Apify.
+p(first order in 14 days) about 0.35 if listed. Kill rule: no order in 14 days, or hosts still blocked at Day 14.
+Ask: drop Apify; adopt A only with those three hosts opened, else a bet that runs here.
+Rivals: all waiting on the same human door. Board level at $82, Judgement in four days, no shield.
+Paid searches: 0 of 10.
+Evaluate the position.
+
 ## Day 9 — 2026-12-30
 Apify retry, once, as ordered: both hosts refused again (403). Fourth wall. Built nothing.
 D13 asked for links and permitted data. Done, in notes/day9-sources.md.
