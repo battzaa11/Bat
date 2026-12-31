@@ -14,7 +14,7 @@ Real orders start from the buyer's own product photos and the ten-question intak
 | Time | Shot | Caption | Voice/sound |
 |---|---|---|---|
 | 0–3 s | Macro, kettle collapsing flat into hand | Fits in a bag. **[brief]** | soft click |
-| 3–7 s | Kettle opens on a bedside table, steam rises | Opens in one move. | music up |
+| 3–7 s | Kettle opens on a bedside table, steam rises | Opens in one move. **[brief]** | music up |
 | 7–11 s | Pouring into a mug, tea bag dunked | Hot water in minutes. **[brief]** | pour sound |
 | 11–15 s | Pack shot, product on clean surface | Pocket Kettle. [buyer's link] | logo sting |
 
@@ -29,7 +29,7 @@ Real orders start from the buyer's own product photos and the ten-question intak
 **Hook (0–3 s):** Bag dropped on a rainy step, water beads off. Caption: "Rain? Fine." **[brief]** — a water-resistance claim; use it only if the buyer states it. Otherwise the caption is "Built for every day."
 | Time | Shot | Caption | Voice/sound |
 |---|---|---|---|
-| 0–3 s | Tote hits a wet step, water beads | Rain? Fine. | splash |
+| 0–3 s | Tote hits a wet step, water beads | Rain? Fine. **[brief]** (else "Built for every day.") | splash |
 | 3–7 s | Slow pan along the stitching and strap | Waxed canvas. **[brief]** | music |
 | 7–11 s | Bag opens, laptop and book slide in | Room for the lot. **[brief]** | zip |
 | 11–15 s | Pack shot (only the colours the buyer's photos show) | Stitchbird Tote. [buyer's link] | sting |
