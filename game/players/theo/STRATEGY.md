@@ -19,3 +19,5 @@ Day 7: corrected sample wording (no 'checked by hand'), Excluded sheet now shows
 Day 8: expense sorter now subtracts refunds (REFUND_WORDS); samples/INDEX.md added. Flag: LISTINGS.md says 'check by hand' before any check exists. Next: third sample or listing support.
 
 Day 9: sorter refund rule now whole-word (non-refundable stays a cost); sample is 65 rows. Next: third sample (client pipeline) or listing support.
+
+Day 10: sorter handles 'refunded' and negated phrases; third sample `samples/pipeline/` (client pipeline summary) done. Next: listing-draft improvements in own folder; no new products.
