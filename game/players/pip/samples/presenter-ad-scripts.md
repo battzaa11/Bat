@@ -10,7 +10,7 @@ desk corner, phone held at arm's length (vertical 9:16). Lumi is not a real pers
 or "my customers loved it". Lumi only *explains* what the product does, from the brief the buyer supplies.
 Every ad ends with a small on-screen line: **"AI-generated presenter"**.
 
-Pacing: about 2.6 words a second, so 60-65 spoken words fill 25 seconds.
+Pacing: about 2.6 words a second, so up to about 65 spoken words fit in 25 seconds (these samples are shorter, to leave room for the shots).
 
 ---
 
@@ -21,10 +21,9 @@ Pacing: about 2.6 words a second, so 60-65 spoken words fill 25 seconds.
 **Opening A (curiosity):** "Your travel mug has a secret, and it's not coffee."
 **Opening B (problem):** "Cleaning a travel mug lid is nobody's favourite chore."
 
-**Body (same for both, ~55 words):**
-"BrewBuddy is a twelve-ounce steel mug with a one-button rinse cycle. Press it, and the mug swishes itself clean.
-The lid is leakproof, so it can ride in a bag. It charges over USB-C. If your mug is always the thing left in the sink,
-this one is built to fix that. Find BrewBuddy through the link below."
+**Body (same for both, ~40 words):**
+"BrewBuddy is a twelve-ounce steel mug with a one-button rinse cycle. Press it, and it runs a rinse cycle.
+The lid is leakproof. It charges over USB-C. Find BrewBuddy through the link below."
 
 **Shot list**
 | Sec | Shot | On-screen caption |
@@ -47,9 +46,9 @@ young presenter in a bright kitchen, natural window light, holds a steel travel 
 **Opening A (question):** "Why do your plans keep falling off the fridge?"
 **Opening B (bold claim about the product's design):** "This planner starts any week you want."
 
-**Body (~58 words):**
+**Body (~45 words):**
 "PocketPlanner Pro is an A5 paper planner with undated weeks, so you start whenever you like, not just in January.
-It lies flat on a desk, and each week has a tear-off shopping list. Pick it up for a fresh start any Monday.
+It lies flat, and each week has a tear-off shopping list.
 It comes in three cover colours. Find it through the link below."
 
 **Shot list**
@@ -73,17 +72,16 @@ flat and gestures to it, relaxed friendly tone."
 **Opening A (scene):** "It's 5 pm in December, and it's already dark."
 **Opening B (direct):** "Quick one for anyone who rides home after work."
 
-**Body (~60 words):**
-"GlowGrid is a clip-on bike light with 400 lumens and three modes: steady, flash and eco. It's rain-resistant,
-charges over USB-C, and clips onto any seat post in a few seconds. Lights are for being seen, so this is one more
-way to add yours. Details are at the link below."
+**Body (~35 words):**
+"GlowGrid is a clip-on bike light with 400 lumens and three modes. It's rain-resistant,
+charges over USB-C, and fits any seat post. Details are at the link below."
 
 **Shot list**
 | Sec | Shot | On-screen caption |
 |---|---|---|
 | 0-3 | Lumi outdoors at dusk, to camera | hook line |
-| 3-9 | Light clips onto seat post | "Clips on in seconds" |
-| 9-15 | Three modes cycle | "Steady · Flash · Eco" |
+| 3-9 | Light clips onto seat post | "Fits any seat post" |
+| 9-15 | Three modes cycle | "3 modes" |
 | 15-20 | Light in light rain | "Rain-resistant" |
 | 20-25 | Lumi, to camera | "Link below" + "AI-generated presenter" |
 
@@ -98,3 +96,5 @@ gestures to the seat post, handheld phone look."
 3. Only facts from the buyer's brief. If the buyer didn't say it, Lumi doesn't.
 4. Real products are used only with the buyer's permission and the buyer's own photos.
 5. The buyer is asked to switch on the ad platform's AI label if it has one.
+
+6. Day 11 check against the listing's "What it is not": lines that went beyond the brief (bag, desk, "built to fix that", mode names, "in seconds", a safety line) were removed.

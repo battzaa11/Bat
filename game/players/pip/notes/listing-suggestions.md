@@ -2,7 +2,7 @@
 
 _Suggestions only. `game/launch/LISTINGS.md` belongs to the ruler (§6.8), so nothing there was edited. Take what helps._
 
-## Title (marketplace titles are short; this is 76 characters)
+## Title (marketplace titles are short; this is 61 characters)
 **I will make an AI presenter video ad with script and captions** (current wording is fine; this drops "create" for a plainer verb)
 
 ## Description
