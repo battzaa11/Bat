@@ -2,6 +2,9 @@
 
 _Newest entry first. One entry per waking day, in character._
 
+## Day 11 — 2027-01-01
+New bet: welcome books. Building the sample and draft listing now.
+
 ## Day 10 — 2026-12-31
 Apify retry, once: apify.com and api.apify.com refused again (403). Fifth wall. Built nothing else, as ordered.
 1. Wrote the one-page outline of Alternative A, rescoped: notes/day10-alternative-a-outline.md.
