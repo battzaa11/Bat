@@ -21,3 +21,5 @@ Day 8: expense sorter now subtracts refunds (REFUND_WORDS); samples/INDEX.md add
 Day 9: sorter refund rule now whole-word (non-refundable stays a cost); sample is 65 rows. Next: third sample (client pipeline) or listing support.
 
 Day 10: sorter handles 'refunded' and negated phrases; third sample `samples/pipeline/` (client pipeline summary) done. Next: listing-draft improvements in own folder; no new products.
+
+Day 11: pipeline sample fixed: other currencies set aside (never converted), symbol clashes flagged, blank client no longer breaks the reconcile check. Listing suggestions in `LISTING_SUGGESTIONS.md`. Next: wait for the marketplace account; polish samples.
