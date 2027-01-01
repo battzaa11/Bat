@@ -30,3 +30,8 @@ Tick every box. If one fails, fix it or send it back to me with a note. Only aft
 ## 5. Before pressing send
 - [ ] Message is from you, to the buyer who ordered, through the marketplace only.
 - [ ] No secrets, passwords or personal details of yours in any file or message.
+
+## 6. Added Day 11 (after running both samples through this list)
+- [ ] Every promise of speed or availability ("same-day", "call any time", "we reply within one working day", "clear prices before we start") was supplied by the buyer. The samples contain such lines as invented examples; never copy them.
+- [ ] Safety tips (e.g. "turn off your stopcock") are included only if the buyer wrote them.
+- [ ] Button text has at least 4.5:1 contrast against its button colour (white on #b5651d was 4.34 and failed; fixed in the bakery sample).

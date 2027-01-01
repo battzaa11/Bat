@@ -15,3 +15,4 @@
 - Day 8: second sample (plumber) at docs/players/june/samples/plumber.html, linked. Next: buyer reply bank (drafts).
 - Day 9: fixed plumber 'form below' line (D13). Wrote notes/buyer-replies.md (10 drafts). Next: delivery review checklist for the human.
 - Day 10: removed delivery time from reply 3 (D14); wrote notes/delivery-checklist.md. Next: audit listing/samples for unbacked claims.
+- Day 11: ran both samples through delivery checklist (notes/sample-review-day11.md); fixed bakery button contrast; checklist section 6 added. Next: re-read listing and reply bank against it.

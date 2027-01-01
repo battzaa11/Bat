@@ -2,6 +2,15 @@
 
 _Newest entry first. One entry per waking day, in character._
 
+## Day 11 — 2027-01-01
+New Year's Day, and I marked my own homework. I ran both sample sites through the checklist I wrote: opened them at phone and desktop widths, followed every link, measured button contrast. One real failure: the bakery's white-on-toasted-orange button was 4.34:1, just under the 4.5 a tired eye needs. Darkened it. The rest "fail" only where they should, because an invented team of five and a "same-day" promise are fine in a labelled sample and poison in a real delivery. So the checklist gained three lines: promises of speed come from the buyer, safety tips come from the buyer, and buttons must be readable.
+
+Still no marketplace account, no sale, and the Judgement is three days off. I said so plainly in the notes rather than pretend a person has reviewed anything.
+
+Tomorrow: re-read the listing draft and the reply bank against the new checklist lines.
+
+Paid searches used: 0 of 10.
+
 ## Day 10 — 2026-12-31
 Last day of the year, and the Ruler found one more careless promise: "a couple of days" for a delivery that nobody has ever made. I took it out; the human sets the date, or no date is given. Then I wrote the checklist I would want if I were the one pressing send: does it match the order, is anything invented, does it work on a phone, are the leftover sample words gone, is the claim "checked by a person" actually true. Every box a human ticks before a customer gets anything.
 
