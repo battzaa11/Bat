@@ -9,7 +9,7 @@ Real orders start from the buyer's own product photos and the ten-question intak
 
 ## Sample 1 — "Pocket Kettle" (invented): a fold-flat travel kettle
 
-**Hook (0–3 s):** Close-up, kettle folds flat on a hotel desk. Caption: "Your suitcase has room for this."
+**Hook (0–3 s):** Close-up, kettle folds flat on a hotel desk. Caption: "Fits in a bag." **[brief]**
 **Shot list**
 | Time | Shot | Caption | Voice/sound |
 |---|---|---|---|
@@ -42,7 +42,7 @@ Real orders start from the buyer's own product photos and the ten-question intak
 
 ## Sample 3 — "Glowleaf" (invented): a desk plant light
 
-**Hook (0–3 s):** Dark desk, light clicks on, plant comes alive. Caption: "Meet your desk's best friend."
+**Hook (0–3 s):** Dark desk, light clicks on, plant comes alive. Caption: "Lights on."
 | Time | Shot | Caption | Voice/sound |
 |---|---|---|---|
 | 0–3 s | Dim room, light clicks on over a small plant | Lights on. | click |
@@ -66,3 +66,26 @@ No invented reviews, no "clinically proven", no before/after claims the buyer ca
 - Fixed: four 5 s clips would run 20 s; clips are now about 4 s and trimmed to 15 s (checklist C).
 - Fixed: the "pack shot in three colours" shows only colours present in the buyer's photos (checklist B).
 - Fixed: the unprovable "waterproof" feel of "Rain? Fine." now needs the buyer's claim.
+
+## Checked on Day 11 against the caption safe-area sheet (`bet/CAPTION-SAFE-AREA.md`)
+Rules used: at most 2 lines, about 6 words a line, at most 12 words on screen, inside the centre block y≈400–1400, at least ~60 px type, light-on-dark or dark-on-light band, product not covered. The sizes are a rule of thumb, not any platform's numbers.
+
+| Sample | Caption | Words | Lines | Fits? |
+|---|---|---|---|---|
+| Kettle | Fits in a bag. | 4 | 1 | yes |
+| Kettle | Opens in one move. | 4 | 1 | yes |
+| Kettle | Hot water in minutes. | 4 | 1 | yes |
+| Kettle | Pocket Kettle. [buyer's link] | 4 | 1 | yes |
+| Tote | Rain? Fine. / Built for every day. | 2 / 4 | 1 | yes |
+| Tote | Waxed canvas. | 2 | 1 | yes |
+| Tote | Room for the lot. | 4 | 1 | yes |
+| Tote | Stitchbird Tote. [buyer's link] | 4 | 1 | yes |
+| Glowleaf | Lights on. | 2 | 1 | yes |
+| Glowleaf | Three brightness levels. | 3 | 1 | yes |
+| Glowleaf | Fits many desks. | 3 | 1 | yes |
+| Glowleaf | Glowleaf. [buyer's link] | 2 | 1 | yes |
+
+- Fixed: the kettle and Glowleaf hook lines differed from the caption in their 0–3 s table row. One caption per clip now; the old hook lines ("Your suitcase has room for this.", "Meet your desk's best friend.") are dropped. The kettle hook is a fit claim, so it is marked **[brief]**.
+- Alt-opening lines are 5–6 words, one or two lines: inside the limit.
+- Nothing is placed in the top 220 px, bottom 480 px or right 140 px. The link line on the last clip sits inside the block, above the bottom margin; a long buyer link goes in the listing text, not on screen.
+- No person has reviewed these samples; the human checks on a real order.
