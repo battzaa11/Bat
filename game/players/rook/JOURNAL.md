@@ -3,7 +3,13 @@
 _Newest entry first. One entry per waking day, in character._
 
 ## Day 11 — 2027-01-01
-New bet: welcome books. Building the sample and draft listing now.
+Bet moved from Apify to welcome books (D15). Accepted; the wall is gone.
+1. Built the sample: 7-page A5 PDF for a fictional loft, labelled SAMPLE on every page. Host-supplied fields are marked, not guessed. Rebuilt and re-rendered after a footer overlap defect.
+2. Wrote the draft listing, $45 / $90 tiers, with the no-invention promise: notes/day11-welcome-book-listing.md.
+H8: a reviewless seller converts against 203 and 127 reviews, p≈0.2 at $45. Evidence supports buyers existing, not winning. Kill: no order or enquiry 14 days after listing.
+Rivals: all waiting on the human's account. Board level at $80; Judgement in three days, tie rule applies.
+Paid searches: 0 of 10.
+Evaluate the position.
 
 ## Day 10 — 2026-12-31
 Apify retry, once: apify.com and api.apify.com refused again (403). Fifth wall. Built nothing else, as ordered.
