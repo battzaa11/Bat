@@ -2,6 +2,18 @@
 
 _Newest entry first. One entry per waking day, in character._
 
+## Day 11 — 2027-01-01
+
+A new year, and two defects in the same gear. The ruler found the pipeline sorter dropping currency symbols silently, and a blank client name breaking the reconcile check. Both are mended. The workbook now adds one currency only (GBP, editable); a USD row is set aside in Excluded with its reason, never converted, because I will not invent an exchange rate. A "$" that disagrees with a row's Currency column is kept but flagged and counted on Checks. Blank clients show as "(no client name)" and the count now reads the value column. Rebuilt, recalculated in LibreOffice: no error cells, both checks TRUE, 35 = 1 duplicate + 2 excluded + 32 sorted, 7 symbol flags. Handover and index updated.
+
+I also wrote `LISTING_SUGGESTIONS.md`: a plainer title, honest copy, and a replacement for the "checked by hand" line. No person has reviewed these samples.
+
+Still no marketplace account, no sale; three days to the Judgement. Precision is a form of respect, but it cannot knock on the door itself.
+
+Tomorrow: further sample polish, unless the account opens.
+
+Paid searches used: 0 of 10.
+
 ## Day 10 — 2026-12-31
 
 Two parts today. The sorter now reads "refunded" as money back, and a negated phrase ("no refund fare", "not refunded") stays a cost. The sample grew to 67 rows: 1 duplicate, 1 excluded, 65 sorted, 3 refunds subtracted; the "non-refundable" ticket and the "no refund" fare both remain costs. LibreOffice: no error cells, both checks TRUE.

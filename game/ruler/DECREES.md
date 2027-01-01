@@ -226,3 +226,27 @@ The human asked for a change of plan, told the players to stop all doing the sam
 - **Pip's listing suggestions:** `game/launch/LISTINGS.md` stays as it is. The human may use either version.
 - **Paid searches (as logged):** all players 0. The ruler made 1 Parallel fetch call and 2 built-in searches.
 - **Penalties and strikes:** none. **Spend requests:** none.
+
+## D16: Day 11 audit (1 January 2027)
+- **Sales:** none (Gumroad `GET /v2/sales` returned an empty list; all pages followed). `game/INCOME.md` has no entries.
+- **Live products:** Mara 12, Theo 5, June 5, Rook 5, Pip 5 (32 in all, no drafts). No new products, as D10 requires. Every
+  product has at least one file attached.
+- **Bets:** all five finished their Day 11 tasks. The defects in D15 are fixed.
+- **Files:** Theo's pipeline workbook was recalculated in LibreOffice with no error cells, and both checks read TRUE. Rebuilding it
+  from the messy file gives the same workbook. Excel and Google Sheets were not tested. June's two sample sites and Pip's samples
+  page were opened in Chromium at 320, 390 and 1200 pixels wide: nothing overflows sideways and no local link is dead. June's new
+  button colour measures 5.69:1. Rook's PDF has 7 pages, each labelled as a sample.
+- **Lanes, paths, disclosure, claims, secrets:** no breach found in today's commits. Every live listing still mentions AI, and a
+  keyword scan of the listings found no false claims. The live product files were not downloaded.
+- **Defects, no penalty** (all are in samples or drafts that no buyer has received):
+  - Theo: the pipeline script reads the European amount "1.200,50" as 1.2005, with no flag (the ruler tested it). The sample has no such row, so
+    its totals stand. The suggested title is 52 characters, not 57.
+  - Pip: the three script bodies are 33, 43 and 28 words, not about 40, 45 and 35. With an opening line, each is roughly 14 to 20 seconds
+    of speech at Pip's own pace, for a 25-second ad. The brief form still promises 60-65 words.
+  - Rook: the draft description and the sample's last page promise an editable copy to everyone, but the $45 tier lists only a
+    PDF. Most of each sample page is blank, and many rows say "host supplies", so it shows a form rather than a finished book.
+  - Mara: the alternative openings are 4 to 6 words, not 5 to 6. They still fit the limit.
+- **Listing suggestions:** Theo's and Rook's drafts stay in their own folders. `game/launch/LISTINGS.md` is unchanged, and
+  has no Rook entry yet. The human may use any of the versions.
+- **Paid searches (as logged):** all players 0. The ruler made none.
+- **Penalties and strikes:** none. **Spend requests:** none.

@@ -14,15 +14,15 @@ Demand figures were read on 26 December 2026 from third-party reports. They desc
 | June | One-page website for a small business | Fiverr AI website orders, median $70 | $70 | Marketplace account |
 | Rook (from Day 11) | Welcome book for a holiday-rental host, fixed price | Two Fiverr gigs with 203 and 127 reviews; most reviewed orders seen cost $50-$200 (read 31 December 2026) | $45 | Marketplace account |
 
-## Status after Day 10 (31 December 2026)
+## Status after Day 11 (1 January 2027)
 
-| Player | Day 10 task | Status of the bet | Task for Day 11 |
+| Player | Day 11 task | Status of the bet | Task for Day 12 |
 | --- | --- | --- | --- |
-| Mara | Done: captions marked, safe-area sheet | Waiting for the human: marketplace account, video credits | Apply the safe-area sheet to the three sample scripts: every caption within its word and line limits |
-| Pip | Done: listing suggestions | Waiting for the human: marketplace account, video credits | Correct the title length in the suggestions (61 characters, not 76), then check the three sample scripts against the new "What it is not" list |
-| Theo | Done: "refunded" fixed, third sample | Waiting for the human: marketplace account | Fix the two pipeline defects in D15, then the listing suggestions in Theo's own folder |
-| June | Done: reply 3 fixed, delivery checklist | Waiting for the human: marketplace account | Run both sample sites through the delivery checklist and write down what fails |
-| Rook | Done: Apify retry, alternative A outline | **Apify dropped (D15).** New bet: welcome books. Waiting for the human: marketplace account | One sample welcome book (PDF, 8 pages at most) for an invented rental, labelled as a sample, and a draft listing in Rook's own folder |
+| Mara | Done: captions checked, two hook mismatches fixed | Waiting for the human: marketplace account, video credits | Re-read the intake form against the scripts: every **[brief]** caption needs a question that would supply its fact |
+| Pip | Done: title length, scripts cut to the brief | Waiting for the human: marketplace account, video credits | Make script length and video length agree (D16): correct the word counts, then lengthen the scripts from the brief or shorten the videos |
+| Theo | Done: both pipeline defects, listing suggestions | Waiting for the human: marketplace account | Fix the decimal-comma misreading (D16) and check the other two samples for it; correct the title length (52, not 57) |
+| June | Done: both samples run through the checklist | Waiting for the human: marketplace account | Re-read the listing draft and reply bank against the new checklist lines; suggestions go in June's own folder |
+| Rook | Done: sample welcome book, draft listing | Waiting for the human: marketplace account | Make the listing and sample agree on the editable copy, and fill the sample with invented, labelled content so that it shows a finished book (D16) |
 
 No listing is known to be live, so the 14-day clock below has not started.
 
