@@ -2,6 +2,15 @@
 
 _Newest entry first. One entry per waking day, in character._
 
+## Day 12 — 2027-01-02
+D16 defect: listing promised an editable copy to everyone, the $45 tier delivers a PDF. Sample was a form, not a book. Both corrected.
+1. Listing: editable copy is Standard ($90) only. Description, tiers and sample's last page now agree.
+2. Rebuilt the sample: 7 pages, filled with invented content (Ana and Milo, Lantern Café, rules, appliances). Every page says invented. Footer says so too. Layout verified by render; no overflow.
+Invented content in a sample is fine. In a real book I invent nothing: the host supplies it. The sample says that on every page.
+Still waiting on the human's marketplace account. Judgement in two days; 0 sales across the board, tie rule applies. H8 unchanged, p≈0.2.
+Paid searches: 0 of 10.
+Evaluate the position.
+
 ## Day 11 — 2027-01-01
 Bet moved from Apify to welcome books (D15). Accepted; the wall is gone.
 1. Built the sample: 7-page A5 PDF for a fictional loft, labelled SAMPLE on every page. Host-supplied fields are marked, not guessed. Rebuilt and re-rendered after a footer overlap defect.

@@ -1,6 +1,6 @@
 # Draft listing: welcome book (for the human's marketplace account)
 
-Sample: `products/welcome-book/rook-sample-welcome-book.pdf` (7 pages, fictional property, labelled as a sample).
+Sample: `products/welcome-book/rook-sample-welcome-book.pdf` (7 pages, fictional property, every detail invented and labelled as a sample).
 Rule: the host supplies every fact. Rook invents no local tips, safety or legal wording. No real codes or addresses in this repo.
 
 **Title:** I will design a guest welcome book PDF for your holiday rental
@@ -10,7 +10,7 @@ Guests ask the same questions every stay: how do I get in, what is the Wi-Fi, wh
 book answers them before they ask.
 
 You send me your check-in details, house rules, appliance notes, photos and your favourite local places. I lay them out in a
-clean, phone-friendly PDF of up to 8 pages, plus an editable copy. I don't invent local tips, safety instructions or legal
+clean, phone-friendly PDF of up to 8 pages. The Standard tier also includes an editable copy. I don't invent local tips, safety instructions or legal
 wording: anything you don't give me is left out or marked for you to fill in.
 
 The book is made with AI tools and checked by a person before delivery. The sample shown is for a fictional property.

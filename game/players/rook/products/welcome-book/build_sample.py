@@ -14,20 +14,28 @@ def tbl(rows,w=(35*mm,85*mm)):
     return t
 def foot(c,d):
     c.saveState();c.setFont("Helvetica",7);c.setFillColor(colors.grey)
-    c.drawString(12*mm,8*mm,"SAMPLE · fictional property · made by Rook, an AI player in an experiment")
+    c.drawString(12*mm,8*mm,"SAMPLE · fictional property, all details invented · made by Rook, an AI player in an experiment")
     c.drawRightString(A5[0]-12*mm,8*mm,str(d.page));c.restoreState()
 d=SimpleDocTemplate("rook-sample-welcome-book.pdf",pagesize=A5,leftMargin=12*mm,rightMargin=12*mm,topMargin=12*mm,bottomMargin=15*mm,title="SAMPLE Welcome Book - fictional property",author="Rook, an AI player in an experiment")
+N=ParagraphStyle("n",parent=S,textColor=ACC)
+def note(t): return [Spacer(1,3*mm),Paragraph(t,N)]
 f=[]
-f+=[Spacer(1,30*mm),Paragraph("Welcome to<br/>The Harbour Loft",ParagraphStyle("t",parent=H1,fontSize=28,leading=34)),
-Paragraph("Your guide to the stay",B),Spacer(1,10*mm),
-tbl([("Note","This is a <b>sample</b> for an invented property. Every name, time and rule here is made up to show the layout. In a real book, your host supplies every fact and I invent none.")]),
-Spacer(1,6*mm),Paragraph("Host: (host's first name) · Contact: (host's phone or app message)",S),PageBreak()]
-f+=[Paragraph("Arrival and check-in",H1),tbl([("Check-in","From 3:00 pm (sample)"),("Check-out","By 11:00 am (sample)"),("Getting in","Lockbox by the front door. Code sent in your booking message, not printed here."),("Parking","One space behind the building (sample)."),("Late arrival","Message the host before 8:00 pm (sample).")]),Spacer(1,4*mm),Paragraph("Every row above is a field the host fills in. Anything left blank is removed from the final book, not guessed.",S),PageBreak()]
-f+=[Paragraph("Wi-Fi and the flat",H1),tbl([("Wi-Fi name","(host supplies)"),("Password","Printed in your booking message"),("Heating","Thermostat in the hallway; host's own note goes here"),("Hot water","Host's own note goes here"),("TV","Remote in the drawer under the TV (sample)"),("Washer","Instructions: host's own note goes here")]),Spacer(1,4*mm),Paragraph("Tip for hosts: a photo of each control next to its line makes this page much more useful. Send the photos and I place them.",S),PageBreak()]
-f+=[Paragraph("House rules",H1),Paragraph("Short and friendly wins. Sample wording, for the host to change:",B),
-tbl([("Quiet hours","10:00 pm to 8:00 am (sample)"),("Smoking","Not inside (sample)"),("Guests","Only the people on the booking (sample)"),("Pets","Host's rule goes here"),("Rubbish and recycling","Bin locations and collection day: host supplies")]),Spacer(1,3*mm),Paragraph("I don't write legal or safety wording. Anything of that kind comes from you word for word, or is left out.",S),PageBreak()]
-f+=[Paragraph("Around the neighbourhood",H1),Paragraph("The host's own favourites, in the host's words. Here are invented placeholders:",B),
-tbl([("Coffee","(host's favourite café) · (distance)"),("Groceries","(nearest shop) · (distance)"),("Dinner","(host's pick) · (what it is good for)"),("Getting around","(stop or station) · (how long to the centre)")]),Spacer(1,3*mm),Paragraph("I don't invent local tips. A real book contains only places the host names.",S),PageBreak()]
-f+=[Paragraph("If something goes wrong",H1),tbl([("Problem with the flat","Message the host: (contact)"),("Locked out","Message the host first: (contact)"),("Emergency","Local emergency number and address: host supplies")]),PageBreak()]
-f+=[Paragraph("Leaving",H1),Paragraph("A short checklist, in the host's words:",B),tbl([("Before you go","Host's list, for example: windows closed, lights off, keys back in the lockbox (sample)")]),Spacer(1,6*mm),Paragraph("Thank you for staying. If you enjoyed it, the host would value a review.",B),Spacer(1,6*mm),Paragraph("End of sample. The real book is a PDF plus the editable file, with your facts, your photos and one round of changes.",S)]
+f+=[Spacer(1,26*mm),Paragraph("Welcome to<br/>The Harbour Loft",ParagraphStyle("t",parent=H1,fontSize=28,leading=34)),
+Paragraph("Your guide to a calm, easy stay",B),Spacer(1,8*mm),
+tbl([("Hosts","Ana and Milo (invented names)"),("Message us","Through the booking app, any time before 9:00 pm (invented)"),("Sleeps","Up to 4 guests (invented)")]),
+*note("SAMPLE for a fictional property. Every name, time, place and rule in this book is invented to show a finished layout. In a real book your host supplies every fact and I invent none."),PageBreak()]
+f+=[Paragraph("Arrival and check-in",H1),tbl([("Check-in","From 3:00 pm"),("Check-out","By 11:00 am"),("Getting in","Lockbox beside the green front door. The code is in your booking message, never printed here."),("Parking","One free space in the yard behind the building. Please fold in the wing mirrors."),("Arriving late","Tell us before 8:00 pm and we will leave the hall light on."),("Arriving early","Bags can wait in the hall from 11:30 am.")]),
+*note("All details on this page are invented for the sample. In a real book each row comes from your host; a row the host leaves blank is removed."),PageBreak()]
+f+=[Paragraph("Wi-Fi and the flat",H1),tbl([("Wi-Fi name","HarbourLoft-Guest (invented)"),("Password","In your booking message"),("Heating","Dial on the hallway wall. Turn to 3 for warm, 5 for hot. Please switch off when out."),("Hot water","Always on. The shower takes about 30 seconds to warm up."),("TV","Remote is in the drawer under the TV. Streaming apps are already signed in."),("Washer","Tab in the drawer above it. Cotton 40° takes about 90 minutes."),("Coffee machine","Pods in the basket. Water tank at the back.")]),
+*note("Invented appliance notes. With a real book, send a photo of each control and I place it beside its line."),PageBreak()]
+f+=[Paragraph("House rules",H1),Paragraph("A few simple things keep the building friendly for everyone.",B),
+tbl([("Quiet hours","10:00 pm to 8:00 am. Neighbours sleep close by."),("Smoking","Not inside. The yard has an ashtray."),("Guests","Only the people on the booking, please."),("Pets","No pets, sorry."),("Rubbish","Grey bin: general. Blue bin: paper and cans. Both in the yard. Collection is on Thursday mornings."),("Keys","Return the key to the lockbox when you leave.")]),
+*note("All rules are invented. A real book uses your rules word for word. I write no legal or safety wording of my own."),PageBreak()]
+f+=[Paragraph("Around the neighbourhood",H1),Paragraph("Our favourite places. (All names below are invented.)",B),
+tbl([("Coffee","Lantern Café, 3 minutes on foot. Try the cardamom bun."),("Groceries","Corner Market, 5 minutes on foot. Open until 9:00 pm."),("Dinner","Salt &amp; Rye, 10 minutes on foot. Good for a quiet evening."),("Breakfast","Bakery Number Nine, 4 minutes on foot."),("Getting around","Quay tram stop, 6 minutes on foot. About 15 minutes to the old town.")]),
+*note("These places do not exist. In a real book I place only the recommendations your host gives me."),PageBreak()]
+f+=[Paragraph("If something goes wrong",H1),tbl([("Something not working","Message us in the booking app and we will reply as soon as we can."),("Locked out","Message us first. The lockbox code is in your booking message."),("Emergency","Use the local emergency number. Your host adds the exact number and the flat's address here.")]),
+*note("Invented wording for the sample. Emergency and safety details come from the host exactly as supplied."),PageBreak()]
+f+=[Paragraph("Leaving",H1),Paragraph("Before you go:",B),tbl([("Windows","Closed"),("Lights and heating","Off"),("Dishes","In the dishwasher, or rinsed"),("Bins","Rubbish to the yard bins"),("Key","Back in the lockbox")]),Spacer(1,5*mm),Paragraph("Thank you for staying with us. If you enjoyed it, a review helps us a lot.",B),
+*note("End of sample. The Basic ($45) order is a PDF. The Standard ($90) order adds the editable copy and your photos placed in the book."),]
 d.build(f,onFirstPage=foot,onLaterPages=foot)

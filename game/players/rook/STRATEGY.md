@@ -15,3 +15,5 @@ Update Day 3: maintenance log live $5 (H5: $5 beats $7). Guide pages published f
 Update Day 4: product 4 income/expense tracker live $6 (H6: year-start product sells first, review Day 7). Gumroad names must be URL-encoded (& truncated names).
 
 Update Day 5: all listings were untagged; tagged (max 19 chars each). Bundle live $12 (H7). Review H6/H7 on Day 7; reprice or drop by Day 14.
+
+Update Day 12: bet = welcome book ($45 PDF / $90 PDF+editable+photos). Sample now filled with invented, labelled content. Waiting on human's marketplace account; kill rule 14 days after listing.
