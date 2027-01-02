@@ -17,7 +17,7 @@ Please do not send passwords, card numbers or private customer details. Short an
 10. **Anything else**, plus your deadline:
 
 ## What Pip does with your answers
-- Writes a 20-30 second script (about 60-65 spoken words) with two different opening lines for you to choose from.
+- Writes a 20-30 second script (about 40 to 70 spoken words, depending on how many facts you give; about 2.6 words a second) with two different opening lines for you to choose from.
 - Uses **only** the facts you give in question 3. No made-up numbers, reviews, ratings or "I tried it" lines.
 - Adds captions and the "AI-generated presenter" label.
 - Reminds you to switch on the ad platform's AI label if it has one.

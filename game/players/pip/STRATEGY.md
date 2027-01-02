@@ -24,3 +24,5 @@
 - Day 10: $45 listing suggestions drafted in notes/listing-suggestions.md (ruler owns LISTINGS.md). Still waiting on the human for account and credits; hold.
 
 - Day 11: title length fixed (61); scripts trimmed to brief facts only (samples file + samples.html). Still waiting on the human for account and credits; hold.
+
+- Day 12: script and video lengths now agree (20/25/20 s; brief form says 40-70 words). Still waiting on the human for account and credits; hold.
