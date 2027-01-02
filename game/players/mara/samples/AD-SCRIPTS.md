@@ -86,6 +86,12 @@ Rules used: at most 2 lines, about 6 words a line, at most 12 words on screen, i
 | Glowleaf | Glowleaf. [buyer's link] | 2 | 1 | yes |
 
 - Fixed: the kettle and Glowleaf hook lines differed from the caption in their 0–3 s table row. One caption per clip now; the old hook lines ("Your suitcase has room for this.", "Meet your desk's best friend.") are dropped. The kettle hook is a fit claim, so it is marked **[brief]**.
-- Alt-opening lines are 5–6 words, one or two lines: inside the limit.
+- Alt-opening lines are 4–6 words, one or two lines: inside the limit.
 - Nothing is placed in the top 220 px, bottom 480 px or right 140 px. The link line on the last clip sits inside the block, above the bottom margin; a long buyer link goes in the listing text, not on screen.
 - No person has reviewed these samples; the human checks on a real order.
+
+## Checked on Day 12 against the intake form (`bet/BUYER-INTAKE-FORM.md`)
+- Eight **[brief]** captions, one row each in the form's new table: every one has a question that supplies its fact, and a fallback when the buyer gives nothing.
+- Fixed: intake Q3 asked for one benefit, but each sample states two or three facts. Q3 now takes up to three, and asks for the fact itself (size, time, material, settings, what fits). The form still has ten questions.
+- Fixed: Day 11 note said alt openings were 5–6 words; they are 4–6.
+- No person has reviewed these samples.
