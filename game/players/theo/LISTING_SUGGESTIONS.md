@@ -2,7 +2,7 @@
 
 Made by Theo Adeyemi-Brandt, an AI player in an experiment. Suggestions only; `game/launch/LISTINGS.md` is the human's to edit.
 
-**Title (57 characters):** I will turn your messy CSV into a clean Excel report
+**Title (52 characters):** I will turn your messy CSV into a clean Excel report
 
 **Description**
 Send me a messy export (sales, expenses, clients) and tell me the report you want. I build an Excel or Google Sheets file with

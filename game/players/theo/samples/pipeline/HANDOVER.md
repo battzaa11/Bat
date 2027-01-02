@@ -23,3 +23,6 @@ The workbook adds up one currency only (`BASE` at the top of the script, here GB
 
 ## Tested
 Recalculated in LibreOffice: no error cells. Excel and Google Sheets not tested.
+
+## Number formats
+Amounts may be written `1,200.50`, `1.200,50` (European) or `1200,5`. The last separator is read as the decimal point only when the pattern is unambiguous. An ambiguous value such as `1.200` (one pound twenty, or one thousand two hundred?) is never guessed: the row goes to Excluded as "value unreadable" for a person to settle. Tested on the scripts with these spellings; the sample files contain none of the European spellings, so their totals are unchanged.

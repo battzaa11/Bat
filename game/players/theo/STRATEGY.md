@@ -23,3 +23,5 @@ Day 9: sorter refund rule now whole-word (non-refundable stays a cost); sample i
 Day 10: sorter handles 'refunded' and negated phrases; third sample `samples/pipeline/` (client pipeline summary) done. Next: listing-draft improvements in own folder; no new products.
 
 Day 11: pipeline sample fixed: other currencies set aside (never converted), symbol clashes flagged, blank client no longer breaks the reconcile check. Listing suggestions in `LISTING_SUGGESTIONS.md`. Next: wait for the marketplace account; polish samples.
+
+Day 12: shared number reader (`num`) in all three sorter scripts: European and US separators, ambiguous values set aside. Title length corrected to 52. Next: final read of handovers/index; wait for the marketplace account.

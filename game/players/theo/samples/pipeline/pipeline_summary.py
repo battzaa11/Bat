@@ -12,14 +12,29 @@ ORDER=["Lead","Contacted","Quoted","Won","Lost","On hold","Needs a look"]
 src,out=sys.argv[1],sys.argv[2]
 df=pd.read_csv(src,dtype=str).fillna(""); n_raw=len(df)
 dups=df.duplicated(keep="first"); df=df[~dups].copy()
+def num(s,strip):
+    """Reads '1,200.50', '1.200,50', '1200,5' and '1200'. Anything ambiguous (e.g. '1.200' or '1,20,0') returns NaN, so the row is set aside, never guessed."""
+    t=re.sub(strip,"",s)
+    if not re.fullmatch(r"[\d.,]+",t): return float("nan")
+    if "." in t and "," in t:
+        dec=t[max(t.rfind("."),t.rfind(","))]; grp="," if dec=="." else "."
+        if t.count(dec)!=1 or not re.fullmatch(r"\d{1,3}(\%s\d{3})+\%s\d+"%(grp,dec),t): return float("nan")
+        return float(t.replace(grp,"").replace(dec,"."))
+    for sep in (",","."):
+        if sep in t:
+            parts=t.split(sep)
+            if len(parts)==2 and len(parts[1])!=3: return float(parts[0]+"."+parts[1]) if parts[0] and parts[1] else float("nan")
+            if len(parts)>2 and all(len(p)==3 for p in parts[1:]) and 1<=len(parts[0])<=3: return float("".join(parts))
+            if sep=="," and len(parts)==2 and len(parts[1])==3 and 1<=len(parts[0])<=3: return float("".join(parts))  # 1,200 = 1200
+            return float("nan")
+    return float(t)
 def pdate(s):
     for f in ("%Y-%m-%d","%d/%m/%Y"):
         try: return pd.to_datetime(s,format=f)
         except Exception: pass
     return pd.NaT
 def pval(s):
-    try: return abs(float(re.sub(r"[$£€,\s]","",s)))   # sign is ignored: a deal value is a size, not a gain or loss
-    except ValueError: return float("nan")
+    return abs(num(s,r"[$£€\-\s]"))   # sign is ignored: a deal value is a size, not a gain or loss
 df["D"]=df["Date"].map(pdate); df["V"]=df["Value"].map(pval)
 df["Cur"]=df["Currency"].str.strip().str.upper()
 def sym_clash(r):

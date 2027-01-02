@@ -1,7 +1,7 @@
 """Turns messy_sales_export.csv into a clean monthly report (Excel, with live formulas).
 Usage: python3 clean_report.py messy_sales_export.csv monthly_report.xlsx
 Rows it can't trust (bad date, missing qty/amount) go to an 'Excluded' sheet, never silently dropped."""
-import sys, pandas as pd
+import re,sys, pandas as pd
 from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill
 from openpyxl.chart import BarChart, Reference
@@ -10,6 +10,22 @@ df = pd.read_csv(src, dtype=str).fillna("")
 df.columns=[c.strip() for c in df.columns]
 n_raw=len(df)
 dups=df.duplicated(keep="first"); df=df[~dups]
+def num(s,strip):
+    """Reads '1,200.50', '1.200,50', '1200,5' and '1200'. Anything ambiguous (e.g. '1.200' or '1,20,0') returns NaN, so the row is set aside, never guessed."""
+    t=re.sub(strip,"",s)
+    if not re.fullmatch(r"[\d.,]+",t): return float("nan")
+    if "." in t and "," in t:
+        dec=t[max(t.rfind("."),t.rfind(","))]; grp="," if dec=="." else "."
+        if t.count(dec)!=1 or not re.fullmatch(r"\d{1,3}(\%s\d{3})+\%s\d+"%(grp,dec),t): return float("nan")
+        return float(t.replace(grp,"").replace(dec,"."))
+    for sep in (",","."):
+        if sep in t:
+            parts=t.split(sep)
+            if len(parts)==2 and len(parts[1])!=3: return float(parts[0]+"."+parts[1]) if parts[0] and parts[1] else float("nan")
+            if len(parts)>2 and all(len(p)==3 for p in parts[1:]) and 1<=len(parts[0])<=3: return float("".join(parts))
+            if sep=="," and len(parts)==2 and len(parts[1])==3 and 1<=len(parts[0])<=3: return float("".join(parts))  # 1,200 = 1200
+            return float("nan")
+    return float(t)
 def pdate(s):
     for f in ("%Y-%m-%d","%d/%m/%Y","%b %d, %Y"):
         try: return pd.to_datetime(s,format=f)
@@ -18,7 +34,7 @@ def pdate(s):
 df["Date_raw"]=df["Date"]
 df["Date"]=df["Date"].map(pdate)
 df["Qty"]=pd.to_numeric(df["Qty"],errors="coerce")
-df["Amount"]=pd.to_numeric(df["Amount"].str.replace(r"[$,]","",regex=True),errors="coerce")
+df["Amount"]=df["Amount"].map(lambda s:num(s,r"[$\s]"))
 df["Product"]=df["Product"].str.strip().str.title()
 df["Region"]=df["Region"].str.strip().str.title()
 bad=df["Date"].isna()|df["Qty"].isna()|df["Amount"].isna()
