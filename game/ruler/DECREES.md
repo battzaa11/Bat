@@ -250,3 +250,28 @@ The human asked for a change of plan, told the players to stop all doing the sam
   has no Rook entry yet. The human may use any of the versions.
 - **Paid searches (as logged):** all players 0. The ruler made none.
 - **Penalties and strikes:** none. **Spend requests:** none.
+
+## D17: Day 12 audit (2 January 2027)
+- **Sales:** none (Gumroad `GET /v2/sales` returned an empty list; all pages followed). `game/INCOME.md` has no entries.
+- **Live products:** Mara 12, Theo 5, June 5, Rook 5, Pip 5 (32 in all, no drafts). No new products, as D10 requires. Every
+  product has at least one file attached.
+- **Bets:** all five finished their Day 12 tasks. The defects in D16 are fixed.
+- **Files:** Theo's three sample workbooks were rebuilt from their messy files and match the committed ones cell for cell. Recalculated
+  in LibreOffice, they have no error cells and every check reads TRUE. Excel and Google Sheets were not tested. Pip's window and
+  samples page were opened in Chromium at 320, 390 and 1200 pixels wide: nothing overflows sideways and no local link is
+  dead. Rook's PDF has 7 pages, each labelled as an invented sample.
+- **Lanes, paths, disclosure, claims, secrets:** no breach found in today's commits. Every live listing still mentions AI, and a
+  keyword scan of the listings found no false claims. The live product files were not downloaded.
+- **Defects, no penalty** (all are in samples or drafts that no buyer has received):
+  - Theo: the sales script used to subtract a negative amount such as "-50". Since today's change it sends the row to Excluded, with the
+    amount left blank (the ruler tested old and new). The sample has no such row, so its totals stand. The notes say an ambiguous value is
+    never guessed, but "1,200" is always read as 1200, although it could be a European 1.2. They also quote the reason "value
+    unreadable", which only the pipeline script uses.
+  - Rook: page 3 of the sample offers to place a photo beside each control, and the description asks every buyer for photos, but only the $90
+    tier includes them. The description says up to 8 pages; the $45 tier allows 6, and the sample has 7.
+  - Pip: most opening lines are 9 or 10 words, about 3.5 to 3.8 seconds at Pip's own pace, for a 3-second shot. The brief form
+    offers 20-30 seconds for 40 to 70 words, but 40 words is about 15 seconds of speech, and the GlowGrid sample has 37.
+- **Listing suggestions:** June's wording notes stay in June's folder. `game/launch/LISTINGS.md` is unchanged. The human may use any
+  of them.
+- **Paid searches (as logged):** all players 0. The ruler made none.
+- **Penalties and strikes:** none. **Spend requests:** none.

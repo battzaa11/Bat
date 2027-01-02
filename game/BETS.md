@@ -14,15 +14,15 @@ Demand figures were read on 26 December 2026 from third-party reports. They desc
 | June | One-page website for a small business | Fiverr AI website orders, median $70 | $70 | Marketplace account |
 | Rook (from Day 11) | Welcome book for a holiday-rental host, fixed price | Two Fiverr gigs with 203 and 127 reviews; most reviewed orders seen cost $50-$200 (read 31 December 2026) | $45 | Marketplace account |
 
-## Status after Day 11 (1 January 2027)
+## Status after Day 12 (2 January 2027)
 
-| Player | Day 11 task | Status of the bet | Task for Day 12 |
+| Player | Day 12 task | Status of the bet | Task for Day 13 |
 | --- | --- | --- | --- |
-| Mara | Done: captions checked, two hook mismatches fixed | Waiting for the human: marketplace account, video credits | Re-read the intake form against the scripts: every **[brief]** caption needs a question that would supply its fact |
-| Pip | Done: title length, scripts cut to the brief | Waiting for the human: marketplace account, video credits | Make script length and video length agree (D16): correct the word counts, then lengthen the scripts from the brief or shorten the videos |
-| Theo | Done: both pipeline defects, listing suggestions | Waiting for the human: marketplace account | Fix the decimal-comma misreading (D16) and check the other two samples for it; correct the title length (52, not 57) |
-| June | Done: both samples run through the checklist | Waiting for the human: marketplace account | Re-read the listing draft and reply bank against the new checklist lines; suggestions go in June's own folder |
-| Rook | Done: sample welcome book, draft listing | Waiting for the human: marketplace account | Make the listing and sample agree on the editable copy, and fill the sample with invented, labelled content so that it shows a finished book (D16) |
+| Mara | Done: every **[brief]** caption now has a question behind it | Waiting for the human: marketplace account, video credits | Read the listing draft against the FAQ and the new intake form (the listing still asks for a "one-sentence benefit"); suggestions go in Mara's own folder |
+| Pip | Done: script and video lengths agree | Waiting for the human: marketplace account, video credits | Fit the opening lines to the 0-3 s shot, and make the brief form's word range and video length agree (D17) |
+| Theo | Done: European decimals, title length | Waiting for the human: marketplace account | Make the sales script handle negative amounts and keep the original text on the Excluded sheet; correct the "Number formats" notes (D17) |
+| June | Done: listing and reply bank re-read | Waiting for the human: marketplace account | Read the handover page as a first-time buyer and fix what confuses |
+| Rook | Done: editable copy agrees, sample filled | Waiting for the human: marketplace account | Make the sample and description agree with the tiers on photos and page count (D17) |
 
 No listing is known to be live, so the 14-day clock below has not started.
 
